@@ -1,0 +1,25 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S096697951000244X</prism:url><dc:identifier>doi:10.1016/j.intermet.2010.05.011</dc:identifier><eid>1-s2.0-S096697951000244X</eid><prism:doi>10.1016/j.intermet.2010.05.011</prism:doi><pii>S0966-9795(10)00244-X</pii><dc:title>Thermoelectric properties of p-type Bi0.5Sb1.5Te3 for solid-state cooling devices </dc:title><prism:publicationName>Intermetallics</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>09669795</prism:issn><prism:volume>18</prism:volume><prism:issueIdentifier>9</prism:issueIdentifier><prism:startingPage>1744</prism:startingPage><prism:endingPage>1749</prism:endingPage><prism:pageRange>1744-1749</prism:pageRange><prism:number>9</prism:number><dc:format>text/xml</dc:format><prism:coverDate>2010-09-30</prism:coverDate><prism:coverDisplayDate>September 2010</prism:coverDisplayDate><prism:copyright>Copyright © 2010 Elsevier Ltd. All rights reserved.</prism:copyright><prism:publisher>Elsevier Ltd.</prism:publisher><dc:creator>Park, K.</dc:creator><dc:creator>Nam, S.W.</dc:creator><dc:creator>Lim, C.H.</dc:creator><dc:description>
+                  The p-type Bi0.5Sb1.5Te3 sintered at 450 or 500°C with various powder sizes (&lt;45, 45–105, 106–150μm) was single phase with a rhombohedral structure 
+                        
+                           
+                              
+                                 (
+                                 
+                                    R
+                                    
+                                       3
+                                       ¯
+                                    
+                                    m
+                                 
+                                 )
+                              
+                           
+                        
+                     . The electrical and thermal conductivities of the Bi0.5Sb1.5Te3 sintered at 500°C were higher than those of the Bi0.5Sb1.5Te3 sintered at 450°C mainly because of a higher hole concentration. The Bi0.5Sb1.5Te3 fabricated with intermediate powders (45–105μm) in size had the highest hole concentration and the lowest porosity, resulting in the highest electrical conductivity. The Bi0.5Sb1.5Te3 sintered at 450°C with the smallest powder (&lt;45μm) in size showed the highest value of the Seebeck coefficient (240μV/K) mainly because of the lowest hole concentration (0.439×1025
+                     m−3). We obtained the highest figure-of-merit (2.82×10−3/K) for the Bi0.5Sb1.5Te3 sintered at 450°C with intermediate powders.
+               </dc:description><openaccess>0</openaccess><openaccessArticle>false</openaccessArticle><openaccessType/><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName/><openaccessSponsorType/><openaccessUserLicense/><dcterms:subject>A. Intermetallics</dcterms:subject><dcterms:subject>B. Electrical resistance and other electrical properties</dcterms:subject><dcterms:subject>B. Thermoelectric properties</dcterms:subject><dcterms:subject>C. Sintering</dcterms:subject><link href="https://api.elsevier.com/content/article/pii/S096697951000244X" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S096697951000244X" rel="scidir"/></coredata><scopus-id>77955469915</scopus-id><scopus-eid>2-s2.0-77955469915</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/77955469915" rel="abstract"/><originalText><xocs:doc><xocs:meta><xocs:open-access xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+   <xocs:oa-article-status is-open-access="0" is-open-archive="0"/>
+</xocs:open-access><xocs:available-online-date xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd" yyyymmdd="20100629">2010-06-29</xocs:available-online-date></xocs:meta></xocs:doc></originalText></full-text-retrieval-response>

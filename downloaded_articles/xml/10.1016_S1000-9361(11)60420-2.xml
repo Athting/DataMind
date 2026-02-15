@@ -1,0 +1,1240 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S1000936111604202</prism:url><dc:identifier>doi:10.1016/S1000-9361(11)60420-2</dc:identifier><eid>1-s2.0-S1000936111604202</eid><prism:doi>10.1016/S1000-9361(11)60420-2</prism:doi><pii>S1000-9361(11)60420-2</pii><dc:title>A Dual-driven Intelligent Combination Control of Heat Pipe Space Cooling System </dc:title><prism:publicationName>Chinese Journal of Aeronautics</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>10009361</prism:issn><prism:volume>25</prism:volume><prism:issueIdentifier>4</prism:issueIdentifier><prism:startingPage>566</prism:startingPage><prism:endingPage>574</prism:endingPage><prism:pageRange>566-574</prism:pageRange><prism:number>4</prism:number><dc:format>text/xml</dc:format><prism:coverDate>2012-08-31</prism:coverDate><prism:coverDisplayDate>August 2012</prism:coverDisplayDate><prism:copyright>Copyright © 2012 Chinese Journal of Aeronautics. Production and hosting by Elsevier B.V.</prism:copyright><prism:publisher>Chinese Journal of Aeronautics. Production and hosting by Elsevier B.V.</prism:publisher><dc:creator>LI, Yunze</dc:creator><dc:creator>LI, Mingmin</dc:creator><dc:creator>LEE, Kok Meng</dc:creator><dc:description>
+                  Effective thermal control systems are essential for reliable operation of spacecraft. A dual-driven intelligent combination control strategy is proposed to improve the temperate control and heat flux tracking effects. Both temperature regulation and heat flux tracking errors are employed to generate the final control action; their contributions are adaptively adjusted by a fuzzy fusing policy of control actions. To evaluate the control effects, describe a four-nodal mathematical model for analyzing the dynamic characteristics of the controlled heat pipe space cooling system (HP-SCS) consisting of an aluminum-ammonia heat pipe and a variable-emittance micro-electromechanical-system (MEMS) radiator. This dynamical model calculates the mass flow-rate and condensing pressure of the heat pipe working fluid directly from the systemic nodal temperatures, therefore, it is more suitable for control engineering applications. The closed-loop transient performances of four different control schemes have been numerically investigated. The results conclude that the proposed intelligent combination control scheme not only improves the thermal control effects but also benefits the safe operation of HP-SCS.
+               </dc:description><openaccess>1</openaccess><openaccessArticle>true</openaccessArticle><openaccessType>Full</openaccessType><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName>Beihang University</openaccessSponsorName><openaccessSponsorType>FundingBody</openaccessSponsorType><openaccessUserLicense>http://creativecommons.org/licenses/by-nc-nd/4.0/</openaccessUserLicense><dcterms:subject>heat pipe</dcterms:subject><dcterms:subject>space cooling system</dcterms:subject><dcterms:subject>dynamic modeling</dcterms:subject><dcterms:subject>intelligent combination control</dcterms:subject><dcterms:subject>micro-electromechanical-system</dcterms:subject><link href="https://api.elsevier.com/content/article/pii/S1000936111604202" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S1000936111604202" rel="scidir"/></coredata><scopus-id>84865603048</scopus-id><scopus-eid>2-s2.0-84865603048</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/84865603048" rel="abstract"/><originalText><xocs:doc xsi:schemaLocation="http://www.elsevier.com/xml/xocs/dtd http://null/schema/dtds/document/fulltext/xcr/xocs-article.xsd"><xocs:meta xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <xocs:content-family>serial</xocs:content-family>
+      <xocs:content-type>JL</xocs:content-type>
+      <xocs:cid>274151</xocs:cid>
+      <xocs:ssids>
+         <xocs:ssid type="alllist">291210</xocs:ssid>
+         <xocs:ssid type="subj">291776</xocs:ssid>
+         <xocs:ssid type="subj">291787</xocs:ssid>
+         <xocs:ssid type="content">31</xocs:ssid>
+         <xocs:ssid type="oa">90</xocs:ssid>
+      </xocs:ssids>
+      <xocs:srctitle>Chinese Journal of Aeronautics</xocs:srctitle>
+      <xocs:normalized-srctitle>CHINESEJOURNALAERONAUTICS</xocs:normalized-srctitle>
+      <xocs:orig-load-date yyyymmdd="20120829">2012-08-29</xocs:orig-load-date>
+      <xocs:available-online-date yyyymmdd="20120829">2012-08-29</xocs:available-online-date>
+      <xocs:ew-transaction-id>2015-02-20T12:58:19</xocs:ew-transaction-id>
+      <xocs:eid>1-s2.0-S1000936111604202</xocs:eid>
+      <xocs:pii-formatted>S1000-9361(11)60420-2</xocs:pii-formatted>
+      <xocs:pii-unformatted>S1000936111604202</xocs:pii-unformatted>
+      <xocs:doi>10.1016/S1000-9361(11)60420-2</xocs:doi>
+      <xocs:item-stage>S300</xocs:item-stage>
+      <xocs:item-version-number>S300.2</xocs:item-version-number>
+      <xocs:item-weight>HEAD-AND-TAIL</xocs:item-weight>
+      <xocs:hub-eid>1-s2.0-S1000936112X00062</xocs:hub-eid>
+      <xocs:timestamp yyyymmdd="20240101">2024-01-01T20:43:12.606796Z</xocs:timestamp>
+      <xocs:dco>0</xocs:dco>
+      <xocs:tomb>0</xocs:tomb>
+      <xocs:date-search-begin>20120801</xocs:date-search-begin>
+      <xocs:date-search-end>20120831</xocs:date-search-end>
+      <xocs:year-nav>2012</xocs:year-nav>
+      <xocs:indexeddate epoch="1346198400">2012-08-29T00:00:00Z</xocs:indexeddate>
+      <xocs:articleinfo>rawtext articleinfo articletitlenorm authfirstinitialnorm authfirstsurnamenorm cid cids contenttype copyright crossmark dateloaded dateloadedtxt datesearch datesort dateupdated dco docsubtype doctype doi eid ewtransactionid hubeid indexeddate issfirst issn issnnorm issuelist itemstage itemtransactionid itemweight oauserlicense openaccess openarchive pg pgfirst pglast pii piinorm pubdateend pubdatestart pubdatetxt pubyr sortorder srctitle srctitlenorm srctype ssids alllist content oa subj tomb volfirst volissue volumelist webpdf webpdfpagecount yearnav affil articletitle auth authfirstini authfull authkeywords authlast grantnumber grantsponsor primabst ref vitae</xocs:articleinfo>
+      <xocs:issns>
+         <xocs:issn-primary-formatted>1000-9361</xocs:issn-primary-formatted>
+         <xocs:issn-primary-unformatted>10009361</xocs:issn-primary-unformatted>
+      </xocs:issns>
+      <xocs:crossmark is-crossmark="0">false</xocs:crossmark>
+      <xocs:vol-first>25</xocs:vol-first>
+      <xocs:volume-list>
+         <xocs:volume>25</xocs:volume>
+      </xocs:volume-list>
+      <xocs:iss-first>4</xocs:iss-first>
+      <xocs:issue-list>
+         <xocs:issue>4</xocs:issue>
+      </xocs:issue-list>
+      <xocs:vol-iss-suppl-text>Volume 25, Issue 4</xocs:vol-iss-suppl-text>
+      <xocs:sort-order>9</xocs:sort-order>
+      <xocs:first-fp>566</xocs:first-fp>
+      <xocs:last-lp>574</xocs:last-lp>
+      <xocs:pages>
+         <xocs:first-page>566</xocs:first-page>
+         <xocs:last-page>574</xocs:last-page>
+      </xocs:pages>
+      <xocs:cover-date-orig>
+         <xocs:start-date>201208</xocs:start-date>
+      </xocs:cover-date-orig>
+      <xocs:cover-date-text>August 2012</xocs:cover-date-text>
+      <xocs:cover-date-start>2012-08-01</xocs:cover-date-start>
+      <xocs:cover-date-end>2012-08-31</xocs:cover-date-end>
+      <xocs:cover-date-year>2012</xocs:cover-date-year>
+      <xocs:document-type>article</xocs:document-type>
+      <xocs:document-subtype>fla</xocs:document-subtype>
+      <xocs:copyright-line>Copyright © 2012 Chinese Journal of Aeronautics. Production and hosting by Elsevier B.V.</xocs:copyright-line>
+      <xocs:normalized-article-title>ADUALDRIVENINTELLIGENTCOMBINATIONCONTROLHEATPIPESPACECOOLINGSYSTEM</xocs:normalized-article-title>
+      <xocs:normalized-first-auth-surname>LI</xocs:normalized-first-auth-surname>
+      <xocs:normalized-first-auth-initial>Y</xocs:normalized-first-auth-initial>
+      <xocs:references>
+         <xocs:ref-info refid="bib1">
+            <xocs:ref-normalized-surname>ZUO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2001</xocs:ref-pub-year>
+            <xocs:ref-first-fp>220</xocs:ref-first-fp>
+            <xocs:ref-last-lp>225</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>Z</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib2">
+            <xocs:ref-normalized-surname>NGUYEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2000</xocs:ref-pub-year>
+            <xocs:ref-first-fp>86</xocs:ref-first-fp>
+            <xocs:ref-last-lp>90</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>T</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib3">
+            <xocs:ref-normalized-surname>HOA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1099</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1108</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib4">
+            <xocs:ref-normalized-surname>BATURKIN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1109</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1117</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>V</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib5">
+            <xocs:ref-normalized-surname>BARANTSEVICH</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1119</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1123</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>V</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib6">
+            <xocs:ref-normalized-surname>OSIANDER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2004</xocs:ref-pub-year>
+            <xocs:ref-first-fp>525</xocs:ref-first-fp>
+            <xocs:ref-last-lp>531</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib7"/>
+         <xocs:ref-info refid="bib8">
+            <xocs:ref-normalized-surname>ELGENK</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1995</xocs:ref-pub-year>
+            <xocs:ref-first-fp>109</xocs:ref-first-fp>
+            <xocs:ref-last-lp>116</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>M</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib9"/>
+         <xocs:ref-info refid="bib10">
+            <xocs:ref-normalized-surname>BOWMAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1991</xocs:ref-pub-year>
+            <xocs:ref-first-fp>374</xocs:ref-first-fp>
+            <xocs:ref-last-lp>379</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>W</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib11"/>
+         <xocs:ref-info refid="bib12">
+            <xocs:ref-normalized-surname>SUMAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1633</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1646</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>B</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib13">
+            <xocs:ref-normalized-surname>SONAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>6006</xocs:ref-first-fp>
+            <xocs:ref-last-lp>6017</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>R</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib14"/>
+         <xocs:ref-info refid="bib15">
+            <xocs:ref-normalized-surname>ZUO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1998</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1473</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1484</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib16">
+            <xocs:ref-normalized-surname>HAISSIG</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2000</xocs:ref-pub-year>
+            <xocs:ref-first-fp>39</xocs:ref-first-fp>
+            <xocs:ref-last-lp>48</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib17">
+            <xocs:ref-normalized-surname>LI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>79</xocs:ref-first-fp>
+            <xocs:ref-last-lp>87</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>Y</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib18">
+            <xocs:ref-normalized-surname>WANG</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>280</xocs:ref-first-fp>
+            <xocs:ref-last-lp>287</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>W</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib19">
+            <xocs:ref-normalized-surname>LI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>943</xocs:ref-first-fp>
+            <xocs:ref-last-lp>954</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>H</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib20">
+            <xocs:ref-normalized-surname>MOON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-first-fp>548</xocs:ref-first-fp>
+            <xocs:ref-last-lp>554</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>U</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib21">
+            <xocs:ref-normalized-surname>GILMORE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>D</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>SPACECRAFTTHERMALCONTROLHANDBOOK</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib22"/>
+         <xocs:ref-info refid="bib23">
+            <xocs:ref-normalized-surname>LI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>597</xocs:ref-first-fp>
+            <xocs:ref-last-lp>606</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>Y</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib24">
+            <xocs:ref-normalized-surname>FAGHRI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1994</xocs:ref-pub-year>
+            <xocs:ref-first-fp>351</xocs:ref-first-fp>
+            <xocs:ref-last-lp>363</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib25">
+            <xocs:ref-normalized-surname>WEI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1</xocs:ref-first-fp>
+            <xocs:ref-last-lp>32</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>PRACTICALHANDBOOKREFRIGERATIONAIRCONDITIONINGENGINEERING</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib26">
+            <xocs:ref-normalized-surname>LUYBEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1990</xocs:ref-pub-year>
+            <xocs:ref-first-fp>231</xocs:ref-first-fp>
+            <xocs:ref-last-lp>238</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>W</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>PROCESSMODELINGSIMULATIONCONTROLFORCHEMICALENGINEERS</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib27">
+            <xocs:ref-normalized-surname>KOVACIC</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>75</xocs:ref-first-fp>
+            <xocs:ref-last-lp>110</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>Z</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>FUZZYCONTROLLERDESIGNTHEORYAPPLICATIONS</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+      </xocs:references>
+      <xocs:refkeys>
+         <xocs:refkey3>LIX2012X566</xocs:refkey3>
+         <xocs:refkey4lp>LIX2012X566X574</xocs:refkey4lp>
+         <xocs:refkey4ai>LIX2012X566XY</xocs:refkey4ai>
+         <xocs:refkey5>LIX2012X566X574XY</xocs:refkey5>
+      </xocs:refkeys>
+      <xocs:open-access>
+         <xocs:oa-article-status is-open-access="1" is-open-archive="0">Full</xocs:oa-article-status>
+         <xocs:oa-access-effective-date>2013-07-22T12:45:40Z</xocs:oa-access-effective-date>
+         <xocs:oa-sponsor>
+            <xocs:oa-sponsor-type>FundingBody</xocs:oa-sponsor-type>
+            <xocs:oa-sponsor-name>Beihang University</xocs:oa-sponsor-name>
+         </xocs:oa-sponsor>
+         <xocs:oa-user-license>http://creativecommons.org/licenses/by-nc-nd/4.0/</xocs:oa-user-license>
+         <xocs:oa-access-inherited-from winid="http://vtw.elsevier.com/content/oaw/10009361_UNBOUNDED_FB">OA-Window</xocs:oa-access-inherited-from>
+      </xocs:open-access>
+      <xocs:attachment-metadata-doc>
+         <xocs:attachment-set-type>item</xocs:attachment-set-type>
+         <xocs:pii-formatted>S1000-9361(11)60420-2</xocs:pii-formatted>
+         <xocs:pii-unformatted>S1000936111604202</xocs:pii-unformatted>
+         <xocs:eid>1-s2.0-S1000936111604202</xocs:eid>
+         <xocs:doi>10.1016/S1000-9361(11)60420-2</xocs:doi>
+         <xocs:cid>274151</xocs:cid>
+         <xocs:timestamp>2024-01-01T20:43:12.606796Z</xocs:timestamp>
+         <xocs:cover-date-start>2012-08-01</xocs:cover-date-start>
+         <xocs:cover-date-end>2012-08-31</xocs:cover-date-end>
+         <xocs:attachments>
+            <xocs:web-pdf>
+               <xocs:attachment-eid>1-s2.0-S1000936111604202-main.pdf</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1000936111604202/MAIN/application/pdf/a1ab7ea40736ad901de6276eee75d569/main.pdf</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1000936111604202/MAIN/application/pdf/a1ab7ea40736ad901de6276eee75d569/main.pdf</xocs:ucs-locator>
+               <xocs:filename>main.pdf</xocs:filename>
+               <xocs:extension>pdf</xocs:extension>
+               <xocs:pdf-optimized>true</xocs:pdf-optimized>
+               <xocs:filesize>506733</xocs:filesize>
+               <xocs:web-pdf-purpose>MAIN</xocs:web-pdf-purpose>
+               <xocs:web-pdf-page-count>9</xocs:web-pdf-page-count>
+               <xocs:web-pdf-images>
+                  <xocs:web-pdf-image>
+                     <xocs:attachment-eid>1-s2.0-S1000936111604202-main_1.png</xocs:attachment-eid>
+                     <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1000936111604202/PREVIEW/image/png/6cc45a9e754f5e49a2c01e205bc4c5cd/main_1.png</xocs:ucs-locator>
+                     <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1000936111604202/PREVIEW/image/png/6cc45a9e754f5e49a2c01e205bc4c5cd/main_1.png</xocs:ucs-locator>
+                     <xocs:filename>main_1.png</xocs:filename>
+                     <xocs:extension>png</xocs:extension>
+                     <xocs:filesize>47505</xocs:filesize>
+                     <xocs:pixel-height>849</xocs:pixel-height>
+                     <xocs:pixel-width>656</xocs:pixel-width>
+                     <xocs:attachment-type>IMAGE-WEB-PDF</xocs:attachment-type>
+                     <xocs:pdf-page-num>1</xocs:pdf-page-num>
+                  </xocs:web-pdf-image>
+               </xocs:web-pdf-images>
+            </xocs:web-pdf>
+         </xocs:attachments>
+      </xocs:attachment-metadata-doc>
+   </xocs:meta><xocs:rawtext xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">                          Contents lists available at ScienceDirect  Chinese Journal of Aeronautics  journal homepage: www.elsevier.com/locate/cja  Chinese Journal of Aeronautics 25 (2012) 566-574 A Dual-driven Intelligent Combination Control of Heat Pipe Space  Cooling System  LI Yunze a, * , LI Mingmin a , LEE Kok Meng b  a  School of Aeronautic Science and Engineering, Beihang University, Beijing 100191, China  b  George W. Woodruff School of Mechanical Engineering, Georgia Institute of Technology, Atlanta, GA 30332-0405, USA  Received 30 August 2011; revised 24 October 2011; accepted 4 November 2011  Abstract  Effective thermal control systems are essential for reliable operation of spacecraft. A dual-driven intelligent combination  control strategy is proposed to improve the temperate control and heat flux tracking effects. Both temperature regulation and heat  flux tracking errors are employed to generate the final control action; their contributions are adaptively adjusted by a fuzzy fus- ing policy of control actions. To evaluate the control effects, describe a four-nodal mathematical model for analyzing the dy- namic characteristics of the controlled heat pipe space cooling system (HP-SCS) consisting of an aluminum-ammonia heat pipe  and a variable-emittance micro-electromechanical-system (MEMS) radiator. This dynamical model calculates the mass flow-rate  and condensing pressure of the heat pipe working fluid directly from the systemic nodal temperatures, therefore, it is more suit- able for control engineering applications. The closed-loop transient performances of four different control schemes have been  numerically investigated. The results conclude that the proposed intelligent combination control scheme not only improves the  thermal control effects but also benefits the safe operation of HP-SCS.  Keywords: heat pipe; space cooling system; dynamic modeling; intelligent combination control; micro-electromechanical-system  1. Introduction 1   Heat pipes have been an effective solution for dissi- pating heat loads of large-package electronic compo- nents  [1]  (such as high quality cache, large HDD,  PCMCIA, and new generation mobile PCs  [2] ), where  power density has been rapidly increased to meet strin- gent requirements of emerging industries.  Since the  early 2000â€™s, the same trend can be seen in the field of  spacecraft thermal control technologies  [3-5] . For exam- ple, the ALCATEL SPACE in France developed its  own axially grooved heat pipes (made of aluminum  with ammonia as the working fluid) to meet new ther- mal-control requirements of future telecommunication                                                    *Corresponding author. Tel.: +86-10-82338778.  E-mail address: liyunze@buaa.edu.cn  Foundation item: National Natural Science Foundation of China  (50506003)    1000-9361      Â© 2012 Elsevier Ltd.  doi: 10.1016/S1000-9361(11)60420-2  and scientific satellites  [3] . In Project INTERBALL [4] ,  Kyiv Polytechnic Institute fabricated low-temperature  U-shaped heat pipes (with copper shells and capillary  structure of metal felt) for the thermal control systems  of microsatellites (Magion 4, 5). Heat pipes also play a  very important role in the thermal control of large  manned spacecraft like international space station (ISS),  where ammonia axial-grooved heat pipes (made of  aluminum alloy 6063) were designed and tested for the  solar battery drives of ISS  [5] . Most of these heat pipes  were developed as passive thermal control apparatus.  To accomplish many tasks that require active thermal  control with high precision, future space cooling sys- tems are expected to integrate heat pipes with the  newly emerged variable emittance radiators  [6-7] . The  success of these integrated heat pipe space cooling  system (HP-SCS), however, relies on well-designed  control policies that requires a good understanding of  its open-loop dynamical performances.  More and more investigators have focused on the  transient performances and operating characteristics of  Open access under CC BY-NC-ND license. No.4 LI Yunze et al. / Chinese Journal of Aeronautics 25(2012) 566-574 Â· 567 Â·    different heat pipe systems since the late 1980â€™s  [8-17] ,  which include both experimental approaches  [8-9]  as  well as numerical methods that provide an effective  means to simulate the heat pipe dynamics  [9-15] . Un- steady distributed models (commonly solved using a  finite-deference algorithm) were adopted by early re- searches  [9-11] , which are useful bases for analyzing   transient performances of micro-grooved heat pipes  [12]   and flat heat pipes  [13]  respectively. For control engi- neering practices, there are needs for simplified  mathematical models that can concisely capture the  system dynamics for real-time control of heat pipe  cooling systems. In Ref. [14], lumped-parameter dy- namic models (with experimental validation) were  proposed for the entire heat pipe and its nodal sections.  Another simplified thermal-network models were pro- posed in Ref. [15] to describe the transient behavior of  the heat pipes using 1st order, linear ordinary differen- tial equations.   The control of a HP-SCS with variable emittance ra- diators (VER) is an interesting topic that deserves fur- ther investigations. Compared to its counterparts, fuzzy  logics have several advantages including ease and ro- bustness for characterizing non-linear thermal systems.  Fuzzy controllers have been validated for control of  nonlinear thermal processes (like hydraulic heating  [16]   and thermoelectric cooling  [17] ), and for hybrid fuzzy-  PID control of more complex thermal objects (such as  boiler plant  [18] , turbine system  [19]  and glass melting  furnace  [20] ) by taking advantages of intelligent fuzzy  deducing to extend the classical PID technique for im- proving the system adaptability and robustness, and  ease practical implementation. Since heat transfer me- chanics within a heat pipe and at the surface of variable  emittance micro-electromechanical-system (MEMS)  radiator are typically nonlinear, controllers employing  fuzzy logic become promising candidates for effective  control of HP-SCS.  This paper presents an intelligent combination  control strategy where the control decision is driven  simultaneously by a pair of err signals (the temperature  control err of the object being cooled and the heat flux  tracking err of the radiator) to provide a direct yet  smoother control effect than the control scheme driven  by a single err signal (either temperature or by heat  flux). Finally, the closed-loop control performances are  numerically analysed and discussed.  2. Mathematical Model of Controlled HP-SCS  2.1. Descriptions of controlled system  Figure 1(a) shows the HP-SCS that consists of an  aluminum-ammonia heat pipe and a VER with a  MEMS louver array. The exhaust heat from the elec- tronic components inside the spacecraft is collected by  the evaporator section of the heat pipe, which is then  transferred to the VER commonly placed outside of the  spacecraft. The exhaust heat is finally dissipated into  the space environment by heat radiation; the MEMS  louver on the radiator provides a means to adjust its  cooling ability.  1) Heat pipe mechanism (see Fig. 1(b))  The aluminum-ammonia heat pipe considered here  comprises an evaporator section (ES), an adiabatic  section (AS) and a condenser section (CS). A tubular  wick (a capillary structure) is filled with liquid ammo- nia as a working fluid inside the aluminum container.  When the ES is heated by the external heat, the liquid  ammonia inside it changes from liquid to vapor, and  then rushes to the CS through the vapor cavum of heat  pipe. Heat leaves the heat pipe and the working fluid is  chilled into liquid at the CS. This chilled liquid work- ing fluid is pumped back to the ES by the capillary  structure.  2) Variable emittance MEMS radiator (see Fig. 1(c))  The cooling behavior of the VER is dominated by  heat radiation since there is no air outside the in-orbit  spacecraft. An MEMS louver array is mounted on the  radiator surface with high-emittance (HE-RS) to con- trol the leaving heat flux. When a louver cell in the  MEMS array is opened, the HE-RS under it is exposed  to the space environment; otherwise, the low-emittance  surface (LES) of the cover faces the space. Therefore,  the cooling ability of heat pipe cooling system can be  controlled by simply adjusting the number of opening  louver cells. We define the exposing degree   r  as the  ratio between the exposed area and the total area of  radiator surface.     Fig. 1  HP-SCS and its components.  Â· 568 Â· LI Yunze et al. / Chinese Journal of Aeronautics 25(2012) 566-574 No.4    The heat flux leaving the radiator can be approxi- mated by         44 r e rr h l r l rr ()QAT AT                 (1)   where   is the Stefan-Boltzmann constant, and   e  the  equivalent emittance of the radiator,   h  and   l  are the  emittance of the HE-RS and the MEMS louver cell  covering it, and A r  and T r  the total area and average  temperature of radiator surface.  2.2. Mathematical model  HP-SCS typically operate in a vacuum in-orbit en- vironment with cold background temperature (of lower  than 4 K in space)  [21] , a condition very different from  that at the earth surface. Complex thermal vacuum fa- cilities  [22]  or other equivalent physical simulators  [17]  are often required for any ground-based experiments  for simulating the space cooling behavior characterized  by Eq. (1). For a transient performance test, the dy- namic characteristics of the employed space simulators  must be specially considered and strictly controlled  [17] ,  usually more complex and difficult to be achieved than  that of the HP-SCS itself. Therefore, mathematical  modeling and numerical investigation are very impor- tant for understanding the close-loop transient per- formances of the HP-SCS before a ground-based or  real in-orbit-flying test is available.  Insightful assumptions are necessary in order to de- velop a relatively simple model without compromising  essential dynamical information  [23] . Two assumptions  are made in modeling the HP-SCS.  1) Modeling assumptions  At present, the power densities of the objects inside  modern spacecraft to be cooled reach the level of 20  W/cm 2   [4]  while the maximum blackbody heat dissipat- ing abilities at the radiator surface are only about 0.05  W/cm 2  at normal temperature of 300 K according to   Eq. (1). Large radiator areas and long CS in the heat  pipe are required to meet the requirements of the  in-orbit heat dissipating task. As a result, the thermal  inertia with the CS is much larger than that impacted  on the ES. Thus, according to the investigations in Ref.  [23], the relationship between the transient temperature  changes of the CS and those of the whole heat pipe can  be approximated by:     chp dd d dTT     (2)  where T c  is the condenser temperature, and T hp  the av- erage temperature of the CS and those of the entire  heat pipe respectively.  Moreover, the vapor density is much smaller than  that of the liquid inside the small working fluid volume  V wl  of the wick. The density variation of the saturated  liquid with temperature changes is also very small  [24] .  Additionally, the temperature changes with the entire  heat pipe and its ES and CS are slow (with settling  times usually much longer than several minutes based  on published results in Refs. [9]-[11] and Ref. [15]).  Therefore, the mass flow-rate imbalance caused by the  heat pipe temperature changes can be neglected as  compared to the cycling mass flow rate determined by  the cooling ability  [23] :            hpvlwllv l ivl i hp d d dd ThhVGG Qh h Q T                                (3)  where   l , h v  and h l  are the liquid density, vapor en- thalpy and liquid enthalpy of the working fluid at the  saturated state, G l  and G v  the liquid and vapor mass  flow-rates, Q i  is the input heat load. Thus, G l  and G v   inside the heat pipe approximately satisfy    lvhp GG G   (4)  where G hp  is the cycling mass flow-rate of the working  fluid in the heat pipe.  2) Dynamical temperature equations  Since the temperature dynamics of the heat pipe can  be modeled by either one or several lumped-parameter  nodes  [14-15,23-24] , the heat pipe is divided here into two  lumped-parameter nodes and the whole HP-SCS is  modeled as a four-nodal thermal network illustrated in   Fig. 2(a). The nodal temperatures of the object, the CS  and ES of the heat pipe and the radiator are governed  by their respective energy conservation equations giv- en in Eqs. (5)-(8):  A) For the absolute temperature of the cooled object  (with thermal capacity C ob ), T ob :    ob ob i ob e oe ()CT Q T T R        (5)  where T e  is the absolute temperature of ES, and R oe  the  thermal resistance between the object and ES.  B) For the ES (with thermal capacity C e ):    ee ob e oe hp v l () ()CT T T R G h h          (6)  C) Similarly, for the condenser temperature T c  of the  CS (with thermal capacity C c ):    cc hp v l c r cr ()()CT G h h T T R        (7)  where R cr  is the thermal resistance between the con- denser and radiator, the determination of C c  and C e  can  be referred to Ref. [14].  D) The temperature of the radiator (with thermal  capacity C r ) can be solved from    r r c r cr ex r ()CT T T R Q Q         (8)  where Q ex  is the part of external radiation heat load  from the sun and earth received by the radiator  [21] , the  dissipative heat Q r  from the radiator to space has been  given in Eq. (1).  3) Mass flow rate and condensing pressure algorithm  However, the calculation of the temperature tran- sient from Eqs. (5)-(8) requires the determination of  G hp . For this, we deduce the CS temperature by treating  the entire heat pipe as one node  [14]  so that the HP-SCS  dynamic model can be reduced to a three-node thermal  network (see Fig. 2(b)). With the Eq. (2), the CS   No.4 LI Yunze et al. / Chinese Journal of Aeronautics 25(2012) 566-574 Â· 569 Â·      Fig. 2  Thermal network models of HP-SCS.  temperature can be determined from the energy con- servation equation at the T c   node in the three-node  thermal network  [23] :        chp obcoc crcr hp 1 ()()TT T TR TTR C             (9)  where C hp  is the thermal capacity of the entire heat pipe,  and R oc  (R oc =R hp +R oe ) the thermal resistance between  the cooled object and CS. The substitution of Eq. (9)  into Eq. (7) yields a closed-form equation for comput- ing G hp  in terms of the transient nodal temperatures:      ob c cc hp v l hp oc hp cr ()1 1 TT CCT G hhC R C R                                 (10)  Using T c  as the representative temperature of the  working fluid since the CS may contain more fluid  than the ES, the saturated pressure p c  of the working  fluid inside the heat pipe is given by Eq. (11), a  curve-fit polynomial using data published in Ref. [23]  and Ref. [25]:     6 1 cc 1 ( 273.15) i i i pAT          (11)  where the coefficients A i  (i=1, 2, Ä‚, 6) for ammonia  as working fluid are listed in Table A1 in the Appen- dix.  3. Intelligent Combination Control Strategies  3.1. Block diagrams and control algorithms  The primary purpose of the spacecraft thermal con- trol is to keep the thermal balance between the heat  emission with cooled objects and the heat dissipation at  radiator surfaces, while maintaining the working tem- perature of the cooled object for a safe operation  [21] .  The temperature of the cooled object is the most  widely adopted controlled variable as it is easily meas- urable and perfect set-point control effects. However,  the temperature-driven controllers are not as sensitive  as the controllers directly driven by the heat flux track- ing err between the radiator and cooled object. Unfor- tunately, the latter cannot realize the set-point control  of the cooled object temperature.  To ensure the HP-SCS to have a good set-point tem- perature control with a fast and stable heat flux track- ing ability, we develop a temperature-heat intelligent  combination-control (TQ-ICC) scheme driven simul- taneously by the temperature controlling err and the  heat-flux tracking err to generate an optimized control  action as shown in Fig. 3(a).  As shown in Fig. 3(b), the proposed TQ-ICC con- sists of a dual-driven control unit and a fuzzy fusing  unit (FFU). The temperature control err e t  and the heat  flux tracking err e q  are fed to the dual-driven control  unit.  The two virtual controlling variable increments  (   rt  and    rq ) are produced by the temperature- driven  PID (T-PID) controllers and heat-flux-driven PID  (Q-PID) controllers, respectively.    Fig. 3  Intelligent combination control.  The T-PID is a temperature set-point controller  where its virtual increment rt    is calculated from the e t   between referenced and measured temperatures of the  cooled object:   t, t, 1 d,t s rt , p,t t , i,t s t, t, 1 t, 2 1 2 kk k kk k ee T T K TT eee                                   (12)   Similarly, the virtual increment    rq  of the Q-PID  controller is calculated from the e q  between the exhaust  heat of the cooled object and the cooling heat flux of  Â· 570 Â· LI Yunze et al. / Chinese Journal of Aeronautics 25(2012) 566-574 No.4    the radiator:  q, q, 1 d,q s rq, p,q q, i,q s q, q, 1 q, 2 1 2 kk k kk k ee T T K TT eee                                   (13)  In Eqs. (12)-(13), the subscripts, k, k 1 and k 2,  represent the values at  kth ,   (k 1)th and (k 2)th in- stants, and the subscripts t and  q indicate that the  proportional gain K p , integral time T i  and derivative  time T d  refer to the T-PID and Q-PID respectively, T s  is  the sampling period.  Finally, the actual controlling variable  r     (at the  current sampling time k) is determined by the follow- ing fusing law:    r, r, 1 rq, rt, (1 ) kkkk k k                     (14)  where  k   is the fusing factor and 01 k    .  The fusing factor k    provides a means to adjust the  relative contributions of  rt    and  rq    according to  the instantaneous control situation. Since the heat bal- ance is the major thermal control task, Q-PID is more  effective when e q  is large. On the other hand, the  set-point temperature control becomes more important  when e q  is small (note that small e q  does not mean a  small e t ). The fundamental policy for determining k   is  that large k   is assigned for large heat flux tracking err.  A graphic for a better understanding of the preliminary  fusing factor generating policy is given in Fig. 4.    Fig. 4  Control action fusing factor.  The parameter settings of the T-PID and Q-PID in  Eq. (12) and Eq. (13) can be respectively designed  using traditional tuning methods  [26]  by treating them as  independent PID controllers, since better independent  temperature control or heat flux tracking effects lead to  better combination control effect once the fusing factor  generating policy is given.   3.2. Fuzzy fusing unit (FFU)  The FFU shown in Fig. 3(b) consists of a fuzzifier, a  defuzzifier, a fuzzy inference engine and a fuzzy  rule-base for generating the linguistic fusing factors.  The fuzzy sets and linguistic values are summarized in  Table 1; to simplify analyses and programming, each  fuzzy set is given an analytical rank and a Gaussian  membership function (see Fig. 5).  Table 1  Fuzzy sets and their linguistic values  Fuzzy set Rank Linguistic value  NG  4 Negative great  NL  3 Negative large  NM  2 Negative medium  NS  1 Negative small  PG 4 Positive great PL  3 Positive large PM 2 Positive medium  PS  1 Positive small   Fig. 5  Membership functions for fuzzy sets.  Each fusing rule in the rule-base takes a general  form: if e q,k  is E i , then   k  is DE j(i) . E i  and DE j(i)  are the  fuzzy sets which represent linguistic values of e q,k  and   k    respectively; the subscript variables i, j(i) denote  the analytical ranks associated with these linguistic  values in Table 1.  Since a large fusing factor is required for large heat  flux tracking err while a small fusing factor is expected  in the situations of small tracking err, we construct the  fuzzy rules for the fusing of virtual control actions us- ing a rank-based rule-generating policy derived in:     22 ( ) nInt( [1 exp( )])ji i     (15)  where the output of the function nInt (x) is the nearest  integer number of the input x. In Eq. (15), the values of    and   are set to 4.0 and 1.5 which are chosen after a  series of numerical simulations. For this one-input sys- tem (e q,k  with nine fuzzy values), the fully populated  rule base has nine fusing rule combinations (see Table  2).  Table 2  Fuzzy fusing rules  E i  NG NL NM NS ZE PS PM PL PG PG PG      PG PG   PL    PL       PS  PS     DE j(i)     ZE                   The fusing factor from the fuzzy fusing rules is then  No.4 LI Yunze et al. / Chinese Journal of Aeronautics 25(2012) 566-574 Â· 571 Â·    given by the following defuzzification algorithm in the  form of    99  r, () () () 11 kjijiji i   ! !           (16)   where  r, ( )j i   and  ()j i !  are the representative discrete  element and membership degree of the output fuzzy set  () DE j i .  In fact, before using the fuzzy rules mentioned  above, the fuzzy fusing process on error and error in- crement should be conducted, in another word, the  membership degree of the output fuzzy set (E i , DE j(i) )  on given double input (error, error increment) is calcu- lated based on the function as is shown in Fig. 2. The  equation of the ! j(i)  is given by :    2 () =exp xka xk b    "          æ¾   æ¾¡  (17)  where k#{i, j}; x#{e, e c }, a is set to 0.25, and the  value of b could be regulated and is set to 0.125 here.  When x  exceed the range ( 1, 1), ! j(i)  is given by    ,4=1 1 , 4 =1 1 xx xx      $  % &amp; ' ( Ë„  Ë… Ë„  Ë…   (18)  The fuzzy generated fusing factor value for the dif- ferent heat flux tracking err is plotted in Fig. 4. Using  this intelligent fusing policy for the control action, the  Q-PID dominates the response of MEMS radiator  when e q  is large and the temperature-driven T-PID  governs the control action when e q  becomes small; thus,  the proposed TQ-ICC combines the advantages of both  the Q-PID and T-PID. Moreover, unlike traditional  split-range controllers, the TQ-ICC in any operating  situation whether the value of e q  is large or small, and  their contributions in Eq. (14) can be adaptively, stably  and continuously adjusted.   When designing an actual control system for the  HP-SCS focused in this paper, major tasks are to de- termine the parameters in Eqs. (13)-(15) and Eq. (17).  As what already stated in the descriptions of these  equations, the values of the patameters above are  reached through mumercial simulaton trials which are  recommended by Refs. [26]-[27].  4. Simulation Results and Discussions  4.1. System parameters and simulated cases  To evaluate the intelligent combination control ac- tion, four different control schemes are numerically  compared:   Scheme I  Single temperature-driven T-PID con- troller without the contributions of Q-PID and FFU.  Scheme II  Pure heat flux driven Q-PID controller  with no intervention from T-PID or FFU.  Scheme III  Combination control with the pre- liminary fusing law in Eq. (15), here denotes as  TQ-PCC.  Scheme IV  TQ-ICC with the fuzzy fusing law in  Eq. (16) and Table 2.  The parameters for the single input T-PID and  Q-PID in Schemes I and II are set at their  best-performance values founded by close-loop nu- merical simulation trials. For faith and reasonable  comparisons, the same groups of parameters are ap- plied to the corresponding T-PIDs and Q-PIDs inside  dual-driven TQ-PCC and TQ-ICC as shown in Table 3.  The values used in the simulated system and its work- ing fluid parameters are summarized in Table A2 and  Table A2 in the Appendix. A +10) step change with  the input heat load Q i  is fed to the above active con- trollers during numerical investigations.   Table 3  Parameters of simulated controllers  Parameter  Va l u e   (for Schemes  I, III and IV)  Parameter  Va l u e   (for Schemes II,  III and IV)  K p,t  1.5 K p,q   2.0  T i,t  15.0 T i,q  160.0  T d,t  0 T d,q  0.001  Note: sampling period, T S  =1.0 s, these values are for normalized in- put/output signals.  4.2. Intelligent combination control effects   Numerical results are graphed in Figs. 6-9, and the  quality indexes including settling time and overshoot  (denote as   and   respectively) for different responses  have been calculated from the numerical results and  compared in Table 4. The widely adopted single tem- perature-driven T-PID (in Scheme I) serves as a basis  for comparisons.  Table 4  Settling times and overshoots of closed-loop  responses  Scheme Ä‰ Scheme ÄŠ Scheme Ä‹ Scheme ÄŒ  Para- meter   * /s   *   /  I   /  I   /  I   /  I   /  I T ob  1 071 4.5 0.141 0.865 0.934 0.757 0.891 T r  947  1.2 0.034 0.786 0.471 0.627 0.245 T e  1 105 4.6 0.137 0.604 0.881 0.726 0.859 T c  886  0.8 0.036 0.821 0.472 0.708 0.226 Q r  837 9.5 0.149 0.817 0.499 0.878 0.397   r  888 6.2 0.141 0.827 0.534 0.594 0.301 P c  893 2.7 0.035 0.833 0.757 0.646 0.242 G hp  427 3.8 0.332 0.902 0.600 0.623 0.533 Note: 1) error band of   are 0.5 K for temperatures and 2) final value  for others;  2) units for   are â€˜Kâ€™ for temperatures and â€˜)â€™ for others.    Observations are summarized as follows:   1) Temperature and heat flux control effects  The added heat flux signal into the temperature con- trol system improves the control effects of TQ-ICC by  shortening settling times and reducing overshoots.  A) Although the Q-PID in Scheme II responds most   Â· 572 Â· LI Yunze et al. / Chinese Journal of Aeronautics 25(2012) 566-574 No.4      Fig. 6  Control effects on the temperatures of cooled object  and radiator.    Fig. 7  Heat flux tracking effects and exposing degree re- sponses.    Fig. 8  Reponses of heat pipe temperatures.    Fig. 9  Controlled hydraulic transient inside heat pipe.  No.4 LI Yunze et al. / Chinese Journal of Aeronautics 25(2012) 566-574 Â· 573 Â·    quickly (Q r  in Fig. 7(a)) with a settling time of only  14.1 ) of the base-case T-PID, it cannot control T ob  (in  Fig. 6(a)) at its reference value but with a final offset  of 4.29 K.  B) Both dual-driven combination controls in Sche-  mes III and IV achieve the objectives of temperature  control and heat flux tracking successfully. Compared  with the T-PID in Scheme I, the corresponding settling  times of T ob  are shortened to 86.5) and 75.7) by  TQ-PCC and TQ-ICC, while reducing the overshoots  of Q r  to 49.9) and 39.7) respectively.  C) The radiator temperatures (T r  in Fig. 6(b)) in all  Schemes (I to IV) drop to their new stable values, yet  the smallest temperature decrease is with Q-PID in  Scheme II (only about 0.7 K). The final decreases for  the other three schemes are the same (of about 5 K).  The overshoot of T r  under TQ-ICC is only 24.5) of  that with T-PID in Scheme I.  D) The smallest   r  change (in Fig. 7(b)) is only 11)  with the Q-PID in Scheme II while the final changes  for Schemes I, III and IV all are 17.6). The smallest  overshoot among the last three schemes is with the  proposed TQ-ICC, and the corresponding value is only  30.1) of the most widely adopted T-PID in Scheme I.  2) Heat pipe responses   The heat flux signals also reduce the temperature  and pressure oscillation in the heat pipe.   A) Although the ES temperatures (T e  in Fig. 8(a))  drop to the same final value (of 0.4 K lower than the  initial state) under Schemes I, III and IV, the overshoot  and settling time of proposed TQ-ICC are only 85.9)  and 72.6) of the corresponding values of the T-PID in  Scheme I. Similar improvements are found with the  changes of T c  in Fig. 8(b), and the overshoot of  TQ-ICC is only 22.6 ) of the base-case single T-PID.  B) For the condensing pressure (p c , in Fig. 9(a)), the  proposed TQ-ICC shortens pressure oscillation process  to 64.6) and reduces the overshoot to 24.2) of the  respective values of single T-PID. This is essential for  the safe operation of heat pipe in the vacuum space  environment.   C) The overshot and settling time of G hp  with pro- posed TQ-ICC are only 53.3) and 62.3) of the cor- responding values of the T-PID in Scheme I, while the  final increases of G hp  all are 7.6 ) ( in Fig. 9(b)) under  Schemes I, III and IV. Therefore the change of G hp  un- der TQ-ICC is more stable.  Since the pure Q-PID in Scheme II results in an un- expected temperature rise with T ob  and T e  in Fig. 6(a)  and Fig. 8(a) respectively, it is not suitable for the ap- plications where high-precision temperature control is  required.    5. Conclusions  This paper offers a detailed analysis and a method to  control a HP-SCS comprising of an aluminum-ammo-  nia heat pipe and a variable-emittance MEMS radiator.  1) A four-node dynamical model has been presented.  The model calculates the mass flow rate of the heat  pipe working fluid immediately from the systemic  nodal temperatures. This simplifies the transient analy- sis of the whole HP-SCS for control engineering ap- plications.  2) The intelligent combination control strategy  TQ-ICC improves the thermal control effects by add- ing a heat flux tracking err to the proposed dual driven  system and adaptive adjustment of the contributions  from the temperature controlling and heat flux tracking  errs.  3) Comparisons between the four simulated control  schemes support the fact that the proposed TQ-ICC  takes advantages of short settling time with small over- shoot as compared to traditional T-PID based control  (only 75.7) and 89.1) of the base-case T-PID for  T ob ).  Numerical results presented here are expected to be  valuable for control system design of a HP-SCS espe- cially when the over-expensive ground-based or real  in-orbit flying experiments are not available.  References  [1] Zuo Z J, North M T, Wert K L. High heat flux heat pipe  mechanism for cooling of electronics. IEEE Transac- tions on Components and Packaging Technologies 2001;  24(2): 220-225.   [2] Nguyen T, Mochizuki M, Mashiko K, et al. Advanced  cooling system using miniature heat pipes in mobile PC.  IEEE Transactions on Components and Packaging  Technologies 2000; 23(1): 86-90 .   [3] Hoa C, Demolder B, Alexandre A. Roadmap for de- veloping heat pipes for ALCATEL SPACEâ€™s satellites.  Applied Thermal Engineering 2003; 23(9): 1099-1108.   [4] Baturkin V, Zhuk S, Vojta J, et al. Elaboration of ther- mal control systems on heat pipes for microsatellites  Magion 4, 5 and BIRD. Applied Thermal Engineering  2003; 23(9): 1109-1117.  [5] Barantsevich V, Shabalkin V. Heat pipes for thermal  control of ISS solar battery drive. Applied Thermal En- gineering 2003; 23(9): 1119-1123.  [6] Osiander R, Firebaugh S L, Champion J L, et al. Mi- croelectromechanical devices for satellite thermal con- trol. IEEE Sensors Journal 2004; 4(4): 525-531.  [7] Farrar D, Schneider W, Osiander R, et al. Controlling  variable emittance (MEMS) coatings for space applica- tions. The Eighth Intersociety Conference on Thermal  and Thermomechanical Phenomena in Electronic Sys- tems, 2002; 1020-1024.   [8] El-Genk M S, Huang L, Tourniert J M. Transient ex- periments of an inclined copper-water heat pipe. Jour- nal of Thermophys and Heat Transfer 1995; 9(1):  109-116.  [9] Bowman J, Sweeten R. Numerical heat-pipe modeling.  24th AIAA Thermophysics Conference, 1989; 12-14.  [10] Bowman W J. Numerical modeling of heat-pipe tran- sients. Journal of Thermophys and Heat Transfer 1991;  5(3): 374-379.  [11] Chang W S, Leland J E. Finite difference simulation of  transient heat pipe operation. 27th Aerospace Sciences  Meeting, 1989.  [12] Suman B, De S, Gupta S D. Transient modeling of  Â· 574 Â· LI Yunze et al. / Chinese Journal of Aeronautics 25(2012) 566-574 No.4    micro-grooved heat pipe. International Journal of Heat  and Mass Transfer 2005; 48(8): 1633-1646.  [13] Sonan R, Harmand S, PellÃ©J, et al. Transient thermal  and hydrodynamic model of flat heat pipe for the cool- ing of electronics components. International Journal of  Heat and Mass Transfer 2008; 51(25-26): 6006-6017.  [14] Tilton D E, Chow L C, Mahefkey E T. Transient re- sponse of a liquid metal heat pipe subjected to external  thermal loading at the condenser. 4th AIAA and ASME,  Joint Thermophysics and Heat Transfer Conference,  1986.   [15] Zuo J, Faghri A. A network thermodynamic analysis of  the heat pipe. International Journal of Heat and Mass  Transfer 1998; 41(11): 1473-1484.  [16] Haissig C. Adaptive fuzzy temperature control for hy- dronic heating systems. IEEE Control Systems 2000;   20(2): 39-48.   [17] Li Y Z, Lee K M, Wang J. Analysis and Control of  Equivalent Physical Simulator for Nanosatellite Space  Radiator. IEEE/ASME Transactions on Mechatronics  2010; 15(1): 79-87.  [18] Wang W, Li H X, Zhang J. Intelligence-based hybrid  control for power plant boiler. IEEE Transactions on  Control Systems Technology 2002; 10(2): 280-287.  [19] Li H, Liu H, Cai W J, et al. A new coordinated control  strategy for boiler-turbine system of coal-fired power  plant. IEEE Transactions on Control Systems Technol- ogy 2005; 13(6): 943-954.  [20] Moon U C, Lee K Y. Hybrid algorithm with fuzzy sys- tem and conventional PI control for the temperature  control of TV glass furnace. IEEE Transactions on  Control Systems Technology 2003; 11(4): 548-554.  [21] Gilmore D G. Spacecraft thermal control handbook.  2nd ed. California: The Aerospace Press, 2002.  [22] Rouse J A, Corinth R L. Meeting todayâ€™s requirements  for large thermal vacuum test facilities. 4th Space  Simulation Conference, 1986, 112-130.  [23] Li Y Z, Wang Y Y, Lee K M. Dynamic modeling and  transient performance analysis of a LHP-MEMS ther- mal management system for spacecraft electronics.  IEEE Transactions on Components and Packaging  Technologies 2010; 33(3): 597-606.  [24] Faghri A, Harley C. Transient lumped heat pipe analy- sis. Heat Recovery Systems &amp; CHP 1994; 14(4):  351-363.  [25] Wei C B, Lu S X, Zhou Z Y. Practical handbook of  refrigeration and air-conditioning engineering. Beijing:  China Machine Press, 2006; 1-32. [in Chinese]  [26] Luyben W L. Process modeling, simulation and control  for chemical engineers. New York : McGraw-Hill Pub- lisbing Company, 1990; 231-238.  [27] Kovacic Z, Bogdan S. Fuzzy controller design theory  and applications. Boca Raton: Taylor &amp; Francis Group,  2006; 75-110.  Appendix  Table A1  Parameters of pressure equation of working  fluid  Parameter Value Parameter Value A 1 4.293 025Ã—10  1  A 4   1.558 870Ã—10  6 A 2   1.605 853Ã—10  2 A 5   2.940 981Ã—10  * A 3   2.351 689Ã—10  + A 6   1.322 185Ã—10  ,- Table A2  Simulated HP-SCS  Design working parameter Symbol Value  Cooling ability/W Q i  40  Cooled object temperature/K T ob  353.15  Radiator temperature/K T r  303.15  Heat pipe condensing temperature/K T c  309.15  System characteristic parameter Symbol Value  Thermal capacity of cooled object/(JÂ·K  1 )  C ob  45.2  Thermal capacity of radiator/(JÂ·K  1 )  C r  135.6  Thermal resistance of heat pipe/(KÂ·W  1 )  R hp  1.0  Thermal resistance between cooled object and  heat pipe/(KÂ·W  1 ) R oe  0.1  Thermal resistance between heat pipe and  radiator/(KÂ·W  1 ) R cr  0.15  Biographies:   LI Yunze received the Ph.D. degree in engineering thermal  physics from Tsinghua University in 2002. Currently, he is a  professor with the School of Aeronautic Science and Engi- neering, Beihang University, Beijing. His current major re- search interests include thermal control and energy manage- ment of aerospace systems.  E-mail: liyunze@buaa.edu.cn    LI Mingmin received the Master degree from the School of  Aeronautic Science and Engineering, Beihang University,  Beijing. Her major research interest is the heat control of the  onboard systems of advanced spacecraft.  E-mail: limingmin@buaa.edu.cn    LEE Kok Meng received the M.S. and Ph.D. degrees from  the Massachusetts Institute of Technology, Cambridge, in  1982 and 1985, respectively. Currently, he is a professor with  the Woodruff School of Mechanical Engineering, Georgia  Institute of Technology, Atlanta. His current research inter- ests include system dynamics control, robotics, automation,  and mechatronics.   E-mail: kokmeng.lee@me.gatech.edu   a liquid metal heat pipe subjected to external  thermal loading at the condenser. 4th AIAA and ASME,  Joint Thermophysics and Heat Transfer Conference,  1986.   [15] Zuo J, Faghri A. A network thermodynamic analysis of  the heat pipe. International Journal of Heat and Mass  Transfer 1998; 41(11): 1473-1484.  [16] Haissig C. Adaptive fuzzy temp</xocs:rawtext><xocs:serial-item xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <article xmlns="http://www.elsevier.com/xml/ja/dtd" docsubtype="fla" version="5.1" xml:lang="en">
+         <item-info>
+            <jid>CJA</jid>
+            <aid>60420</aid>
+            <ce:pii>S1000-9361(11)60420-2</ce:pii>
+            <ce:doi>10.1016/S1000-9361(11)60420-2</ce:doi>
+            <ce:copyright type="society" year="2012">Chinese Journal of Aeronautics</ce:copyright>
+         </item-info>
+         <head>
+            <ce:article-footnote>
+               <ce:note-para>Foundation item: <ce:grant-sponsor id="GS1" xlink:type="simple" xlink:role="http://www.elsevier.com/xml/linking-roles/grant-sponsor">National Natural Science Foundation of China</ce:grant-sponsor> 
+                  <ce:grant-number refid="GS1">(50506003)</ce:grant-number>
+               </ce:note-para>
+            </ce:article-footnote>
+            <ce:title>A Dual-driven Intelligent Combination Control of Heat Pipe Space Cooling System</ce:title>
+            <ce:author-group>
+               <ce:author biographyid="bio1">
+                  <ce:given-name>Yunze</ce:given-name>
+                  <ce:surname>LI</ce:surname>
+                  <ce:cross-ref refid="aff1">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+                  <ce:cross-ref refid="cor1">
+                     <ce:sup loc="post">*</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author biographyid="bio2">
+                  <ce:given-name>Mingmin</ce:given-name>
+                  <ce:surname>LI</ce:surname>
+                  <ce:cross-ref refid="aff1">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author biographyid="bio3">
+                  <ce:given-name>Kok Meng</ce:given-name>
+                  <ce:surname>LEE</ce:surname>
+                  <ce:cross-ref refid="aff2">
+                     <ce:sup loc="post">b</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:affiliation id="aff1">
+                  <ce:label>a</ce:label>
+                  <ce:textfn>School of Aeronautic Science and Engineering, Beihang University, Beijing 100191, China</ce:textfn>
+               </ce:affiliation>
+               <ce:affiliation id="aff2">
+                  <ce:label>b</ce:label>
+                  <ce:textfn>George W. Woodruff School of Mechanical Engineering, Georgia Institute of Technology, Atlanta, GA 30332-0405, USA</ce:textfn>
+               </ce:affiliation>
+               <ce:correspondence id="cor1">
+                  <ce:label>*</ce:label>
+                  <ce:text>Corresponding author. Tel.: +86-10-82338778</ce:text>
+               </ce:correspondence>
+            </ce:author-group>
+            <ce:date-received day="30" month="8" year="2011"/>
+            <ce:date-revised day="24" month="10" year="2011"/>
+            <ce:date-accepted day="4" month="11" year="2011"/>
+            <ce:abstract class="author"><ce:abstract-sec>
+                  <ce:simple-para id="spara10" view="all">Effective thermal control systems are essential for reliable operation of spacecraft. A dual-driven intelligent combination control strategy is proposed to improve the temperate control and heat flux tracking effects. Both temperature regulation and heat flux tracking errors are employed to generate the final control action; their contributions are adaptively adjusted by a fuzzy fusing policy of control actions. To evaluate the control effects, describe a four-nodal mathematical model for analyzing the dynamic characteristics of the controlled heat pipe space cooling system (HP-SCS) consisting of an aluminum-ammonia heat pipe and a variable-emittance micro-electromechanical-system (MEMS) radiator. This dynamical model calculates the mass flow-rate and condensing pressure of the heat pipe working fluid directly from the systemic nodal temperatures, therefore, it is more suitable for control engineering applications. The closed-loop transient performances of four different control schemes have been numerically investigated. The results conclude that the proposed intelligent combination control scheme not only improves the thermal control effects but also benefits the safe operation of HP-SCS.</ce:simple-para>
+               </ce:abstract-sec></ce:abstract>
+            <ce:keywords class="keyword">
+               <ce:section-title>Keywords</ce:section-title>
+               <ce:keyword>
+                  <ce:text>heat pipe</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>space cooling system</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>dynamic modeling</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>intelligent combination control</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>micro-electromechanical-system</ce:text>
+               </ce:keyword>
+            </ce:keywords>
+         </head>
+         <tail view="all">
+            <ce:bibliography id="bibl10" view="all">
+               <ce:section-title>References</ce:section-title>
+               <ce:bibliography-sec id="cebibsec10">
+                  <ce:bib-reference id="bib1">
+                     <ce:label>1</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>ZJ</ce:given-name>
+                                 <ce:surname>Zuo</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>MT</ce:given-name>
+                                 <ce:surname>North</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>KL</ce:given-name>
+                                 <ce:surname>Wert</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>High heat flux heat pipe mechanism for cooling of electronics</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>IEEE Transactions on Components and Packaging Technologies</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>24</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>2</sb:issue-nr>
+                              <sb:date>2001</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>220</sb:first-page>
+                              <sb:last-page>225</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib2">
+                     <ce:label>2</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>T</ce:given-name>
+                                 <ce:surname>Nguyen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M</ce:given-name>
+                                 <ce:surname>Mochizuki</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K</ce:given-name>
+                                 <ce:surname>Mashiko</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Advanced cooling system using miniature heat pipes in mobile PC</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>IEEE Transactions on Components and Packaging Technologies</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>23</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>1</sb:issue-nr>
+                              <sb:date>2000</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>86</sb:first-page>
+                              <sb:last-page>90</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib3">
+                     <ce:label>3</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C</ce:given-name>
+                                 <ce:surname>Hoa</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B</ce:given-name>
+                                 <ce:surname>Demolder</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A</ce:given-name>
+                                 <ce:surname>Alexandre</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Roadmap for developing heat pipes for ALCATEL SPACE's satellites</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Applied Thermal Engineering</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>23</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>9</sb:issue-nr>
+                              <sb:date>2003</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1099</sb:first-page>
+                              <sb:last-page>1108</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib4">
+                     <ce:label>4</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>V</ce:given-name>
+                                 <ce:surname>Baturkin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S</ce:given-name>
+                                 <ce:surname>Zhuk</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J</ce:given-name>
+                                 <ce:surname>Vojta</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Elaboration of thermal control systems on heat pipes for microsatellites Magion 4, 5 and BIRD</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Applied Thermal Engineering</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>23</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>9</sb:issue-nr>
+                              <sb:date>2003</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1109</sb:first-page>
+                              <sb:last-page>1117</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib5">
+                     <ce:label>5</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>V</ce:given-name>
+                                 <ce:surname>Barantsevich</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>V</ce:given-name>
+                                 <ce:surname>Shabalkin</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Heat pipes for thermal control of ISS solar battery drive</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Applied Thermal Engineering</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>23</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>9</sb:issue-nr>
+                              <sb:date>2003</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1119</sb:first-page>
+                              <sb:last-page>1123</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib6">
+                     <ce:label>6</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R</ce:given-name>
+                                 <ce:surname>Osiander</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>SL</ce:given-name>
+                                 <ce:surname>Firebaugh</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>JL</ce:given-name>
+                                 <ce:surname>Champion</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Microelectromechanical devices for satellite thermal control</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>IEEE Sensors Journal</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>4</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>4</sb:issue-nr>
+                              <sb:date>2004</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>525</sb:first-page>
+                              <sb:last-page>531</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib7">
+                     <ce:label>7</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Farrar D, Schneider W, Osiander R, et al. Controlling variable emittance (MEMS) coatings for space applications. The Eighth Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems, 2002; 1020-1024.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib8">
+                     <ce:label>8</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>MS</ce:given-name>
+                                 <ce:surname>El-Genk</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L</ce:given-name>
+                                 <ce:surname>Huang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>JM</ce:given-name>
+                                 <ce:surname>Tourniert</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Transient experiments of an inclined copper-water heat pipe</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Journal of Thermophys and Heat Transfer</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>9</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>1</sb:issue-nr>
+                              <sb:date>1995</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>109</sb:first-page>
+                              <sb:last-page>116</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib9">
+                     <ce:label>9</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Bowman J, Sweeten R. Numerical heat-pipe modeling. 24th AIAA Thermophysics Conference, 1989; 12–14.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib10">
+                     <ce:label>10</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>WJ</ce:given-name>
+                                 <ce:surname>Bowman</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Numerical modeling of heat-pipe transients</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Journal of Thermophys and Heat Transfer</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>5</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>3</sb:issue-nr>
+                              <sb:date>1991</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>374</sb:first-page>
+                              <sb:last-page>379</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib11">
+                     <ce:label>11</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Chang W S, Leland J E. Finite difference simulation of transient heat pipe operation. 27th Aerospace Sciences Meeting, 1989.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib12">
+                     <ce:label>12</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>B</ce:given-name>
+                                 <ce:surname>Suman</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S</ce:given-name>
+                                 <ce:surname>De</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>SD</ce:given-name>
+                                 <ce:surname>Gupta</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Transient modeling of micro-grooved heat pipe</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>International Journal of Heat and Mass Transfer</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>48</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>8</sb:issue-nr>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1633</sb:first-page>
+                              <sb:last-page>1646</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib13">
+                     <ce:label>13</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>R</ce:given-name>
+                                 <ce:surname>Sonan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S</ce:given-name>
+                                 <ce:surname>Harmand</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J</ce:given-name>
+                                 <ce:surname>Pellé</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Transient thermal and hydrodynamic model of flat heat pipe for the cooling of electronics components</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>International Journal of Heat and Mass Transfer</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>51</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>25–26</sb:issue-nr>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>6006</sb:first-page>
+                              <sb:last-page>6017</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib14">
+                     <ce:label>14</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Tilton D E, Chow L C, Mahefkey E T. Transient response of a liquid metal heat pipe subjected to external thermal loading at the condenser. 4th AIAA and ASME, Joint Thermophysics and Heat Transfer Conference, 1986.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib15">
+                     <ce:label>15</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J</ce:given-name>
+                                 <ce:surname>Zuo</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A</ce:given-name>
+                                 <ce:surname>Faghri</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>A network thermodynamic analysis of the heat pipe</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>International Journal of Heat and Mass Transfer</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>41</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>11</sb:issue-nr>
+                              <sb:date>1998</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1473</sb:first-page>
+                              <sb:last-page>1484</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib16">
+                     <ce:label>16</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C</ce:given-name>
+                                 <ce:surname>Haissig</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Adaptive fuzzy temperature control for hydronic heating systems</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>IEEE Control Systems</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>20</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>2</sb:issue-nr>
+                              <sb:date>2000</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>39</sb:first-page>
+                              <sb:last-page>48</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib17">
+                     <ce:label>17</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>YZ</ce:given-name>
+                                 <ce:surname>Li</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>KM</ce:given-name>
+                                 <ce:surname>Lee</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J</ce:given-name>
+                                 <ce:surname>Wang</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Analysis and Control of Equivalent Physical Simulator for Nanosatellite Space Radiator</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>IEEE/ASME Transactions on Mechatronics</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>15</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>1</sb:issue-nr>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>79</sb:first-page>
+                              <sb:last-page>87</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib18">
+                     <ce:label>18</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>W</ce:given-name>
+                                 <ce:surname>Wang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>HX</ce:given-name>
+                                 <ce:surname>Li</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J</ce:given-name>
+                                 <ce:surname>Zhang</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Intelligence-based hybrid control for power plant boiler</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>IEEE Transactions on Control Systems Technology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>10</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>2</sb:issue-nr>
+                              <sb:date>2002</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>280</sb:first-page>
+                              <sb:last-page>287</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib19">
+                     <ce:label>19</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>H</ce:given-name>
+                                 <ce:surname>Li</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H</ce:given-name>
+                                 <ce:surname>Liu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>WJ</ce:given-name>
+                                 <ce:surname>Cai</ce:surname>
+                              </sb:author>
+                              <sb:et-al/>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>A new coordinated control strategy for boiler-turbine system of coal-fired power plant</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>IEEE Transactions on Control Systems Technology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>13</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>6</sb:issue-nr>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>943</sb:first-page>
+                              <sb:last-page>954</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib20">
+                     <ce:label>20</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>UC</ce:given-name>
+                                 <ce:surname>Moon</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>KY</ce:given-name>
+                                 <ce:surname>Lee</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Hybrid algorithm with fuzzy system and conventional PI control for the temperature control of TV glass furnace</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>IEEE Transactions on Control Systems Technology</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>11</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>4</sb:issue-nr>
+                              <sb:date>2003</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>548</sb:first-page>
+                              <sb:last-page>554</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib21">
+                     <ce:label>21</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>DG</ce:given-name>
+                                 <ce:surname>Gilmore</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:title>
+                                 <sb:maintitle>Spacecraft thermal control handbook</sb:maintitle>
+                              </sb:title>
+                              <sb:edition>2nd ed.</sb:edition>
+                              <sb:date>2002</sb:date>
+                              <sb:publisher>
+                                 <sb:name>The Aerospace Press</sb:name>
+                                 <sb:location>California</sb:location>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib22">
+                     <ce:label>22</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Rouse J A, Corinth R L. Meeting today's requirements for large thermal vacuum test facilities. 4th Space Simulation Conference, 1986, 112-130.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib23">
+                     <ce:label>23</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>YZ</ce:given-name>
+                                 <ce:surname>Li</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>YY</ce:given-name>
+                                 <ce:surname>Wang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>KM</ce:given-name>
+                                 <ce:surname>Lee</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Dynamic modeling and transient performance analysis of a LHP-MEMS thermal management system for spacecraft electronics</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>IEEE Transactions on Components and Packaging Technologies</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>33</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>3</sb:issue-nr>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>597</sb:first-page>
+                              <sb:last-page>606</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib24">
+                     <ce:label>24</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A</ce:given-name>
+                                 <ce:surname>Faghri</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C</ce:given-name>
+                                 <ce:surname>Harley</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Transient lumped heat pipe analysis</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Heat Recovery Systems &amp; CHP</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>14</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>4</sb:issue-nr>
+                              <sb:date>1994</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>351</sb:first-page>
+                              <sb:last-page>363</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib25">
+                     <ce:label>25</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>CB</ce:given-name>
+                                 <ce:surname>Wei</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>SX</ce:given-name>
+                                 <ce:surname>Lu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>ZY</ce:given-name>
+                                 <ce:surname>Zhou</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:title>
+                                 <sb:maintitle>Practical handbook of refrigeration and air-conditioning engineering</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2006</sb:date>
+                              <sb:publisher>
+                                 <sb:name>China Machine Press</sb:name>
+                                 <sb:location>Beijing</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>1</sb:first-page>
+                              <sb:last-page>32</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                        <sb:comment>[in Chinese].</sb:comment>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib26">
+                     <ce:label>26</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>WL</ce:given-name>
+                                 <ce:surname>Luyben</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:title>
+                                 <sb:maintitle>Process modeling, simulation and control for chemical engineers</sb:maintitle>
+                              </sb:title>
+                              <sb:date>1990</sb:date>
+                              <sb:publisher>
+                                 <sb:name>McGraw-Hill Publisbing Company</sb:name>
+                                 <sb:location>New York</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>231</sb:first-page>
+                              <sb:last-page>238</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib27">
+                     <ce:label>1</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>Z</ce:given-name>
+                                 <ce:surname>Kovacic</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S</ce:given-name>
+                                 <ce:surname>Bogdan</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:title>
+                                 <sb:maintitle>Fuzzy controller design theory and applications</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2006</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Taylor &amp; Francis Group</sb:name>
+                                 <sb:location>Boca Raton</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>75</sb:first-page>
+                              <sb:last-page>110</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+               </ce:bibliography-sec>
+            </ce:bibliography>
+            <ce:biography id="bio1" view="all">
+               <ce:simple-para id="spara20" view="all">
+                  <ce:bold>Biographies:</ce:bold>
+               </ce:simple-para>
+               <ce:simple-para id="spara30" view="all">
+                  <ce:bold>LI Yunze</ce:bold> received the Ph.D. degree in engineering thermal physics from Tsinghua University in 2002. Currently, he is a professor with the School of Aeronautic Science and Engineering, Beihang University, Beijing. His current major research interests include thermal control and energy management of aerospace systems.</ce:simple-para>
+            </ce:biography>
+            <ce:biography id="bio2" view="all">
+               <ce:simple-para id="spara40" view="all">
+                  <ce:bold>LI Mingmin</ce:bold> received the Master degree from the School of Aeronautic Science and Engineering, Beihang University, Beijing. Her major research interest is the heat control of the onboard systems of advanced spacecraft.</ce:simple-para>
+            </ce:biography>
+            <ce:biography id="bio3" view="all">
+               <ce:simple-para id="spara50" view="all">
+                  <ce:bold>LEE Kok Meng</ce:bold> received the M.S. and Ph.D. degrees from the Massachusetts Institute of Technology, Cambridge, in 1982 and 1985, respectively. Currently, he is a professor with the Woodruff School of Mechanical Engineering, Georgia Institute of Technology, Atlanta. His current research interests include system dynamics control, robotics, automation, and mechatronics.</ce:simple-para>
+            </ce:biography>
+         </tail>
+      </article>
+   </xocs:serial-item></xocs:doc></originalText></full-text-retrieval-response>

@@ -1,0 +1,36 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S1359645415002517</prism:url><dc:identifier>doi:10.1016/j.actamat.2015.04.011</dc:identifier><eid>1-s2.0-S1359645415002517</eid><prism:doi>10.1016/j.actamat.2015.04.011</prism:doi><pii>S1359-6454(15)00251-7</pii><dc:title>State of the art Ag50-
+               
+                  x
+               Sb
+                  x
+               Se50-
+               
+                  y
+               Te
+                  y
+                alloys: Their high zT values, microstructures and related phase equilibria </dc:title><prism:publicationName>Acta Materialia</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>13596454</prism:issn><prism:volume>93</prism:volume><prism:startingPage>38</prism:startingPage><prism:endingPage>45</prism:endingPage><prism:pageRange>38-45</prism:pageRange><dc:format>text/xml</dc:format><prism:coverDate>2015-07-31</prism:coverDate><prism:coverDisplayDate>July 2015</prism:coverDisplayDate><prism:copyright>Copyright © 2015 Acta Materialia Inc. Published by Elsevier Ltd. All rights reserved.</prism:copyright><prism:publisher>Acta Materialia Inc. Published by Elsevier Ltd.</prism:publisher><dc:creator>Wu, Hsin-jay</dc:creator><dc:creator>Lan, Tian-Wey</dc:creator><dc:creator>Chen, Sinn-wen</dc:creator><dc:creator>Chen, Yang-Yuan</dc:creator><dc:creator>Day, Tristan</dc:creator><dc:creator>Snyder, G. Jeffery</dc:creator><dc:description>
+                  Turning waste heat into electricity using thermoelectric materials supports the crucial goals of the sustainable development. Two ternary chalcogenide compounds, the AgSbTe2 and AgSbSe2, are viewed as prospective candidates for mid-temperature waste heat recovery (600–800K). Alloying between the cubic AgSbTe2 and AgSbSe2 yields to the very high zT peak value of 1.4 in Ag25Sb25Se10Te40 and Ag25Sb25Se5Te45 at 680K, which are nearly 40% and 250% higher than those of undoped AgSbTe2 (zT
+                     ∼1) and AgSbSe2 (zT
+                     ∼0.4). The relations between the phase stability, the carrier concentration and the electronic/thermal transport property are understood by conducting comprehensive study along the pseudo-binary AgSbSe2–AgSbTe2 system with varying values of x and y in Ag50-
+                     
+                        x
+                     Sb
+                        x
+                     Se50-
+                     
+                        y
+                     Te
+                        y
+                      (25⩽
+                     x
+                     ⩽30, y
+                     ⩽50).
+               </dc:description><openaccess>0</openaccess><openaccessArticle>false</openaccessArticle><openaccessType/><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName/><openaccessSponsorType/><openaccessUserLicense/><dcterms:subject>Thermoelectric</dcterms:subject><dcterms:subject>AgSbTe2
+                  </dcterms:subject><dcterms:subject>AgSbSe2
+                  </dcterms:subject><dcterms:subject>Phase diagrams</dcterms:subject><dcterms:subject>
+                     zT
+                  </dcterms:subject><link href="https://api.elsevier.com/content/article/pii/S1359645415002517" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S1359645415002517" rel="scidir"/></coredata><scopus-id>84929453160</scopus-id><scopus-eid>2-s2.0-84929453160</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/84929453160" rel="abstract"/><originalText><xocs:doc><xocs:meta><xocs:open-access xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+   <xocs:oa-article-status is-open-access="0" is-open-archive="0"/>
+</xocs:open-access><xocs:available-online-date xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd" yyyymmdd="20150427">2015-04-27</xocs:available-online-date></xocs:meta></xocs:doc></originalText></full-text-retrieval-response>

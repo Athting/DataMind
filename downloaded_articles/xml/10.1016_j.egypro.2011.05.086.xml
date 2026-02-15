@@ -1,0 +1,481 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S1876610211014974</prism:url><dc:identifier>doi:10.1016/j.egypro.2011.05.086</dc:identifier><eid>1-s2.0-S1876610211014974</eid><prism:doi>10.1016/j.egypro.2011.05.086</prism:doi><pii>S1876-6102(11)01497-4</pii><dc:title>Comparison of two methods of improving dehumidification in air conditioning systems: Hybrid system (refrigeration cycle –rotary desiccant) and heat exchanger cycle </dc:title><prism:publicationName>Energy Procedia</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>18766102</prism:issn><prism:volume>6</prism:volume><prism:startingPage>759</prism:startingPage><prism:endingPage>768</prism:endingPage><prism:pageRange>759-768</prism:pageRange><dc:format>text/xml</dc:format><prism:coverDate>2011-12-31</prism:coverDate><prism:coverDisplayDate>2011</prism:coverDisplayDate><prism:copyright>Copyright © 2011 Published by Elsevier Ltd.</prism:copyright><prism:publisher>Published by Elsevier Ltd.</prism:publisher><prism:issueName>Impact of Integrated Clean Energy on the Future of the Mediterranean Environment?</prism:issueName><dc:creator>Sayegh, Marderos Aar</dc:creator><dc:creator>Hammad, Mohammad</dc:creator><dc:creator>Faraa, Zakwan</dc:creator><dc:description>
+                  The objective of this research is evaluating and comparing two methods of improving dehumidification in air conditioning systems. The two methods are the hybrid system: (refrigeration cycle – rotary desiccant) and the heat exchanger cycle. The impact of the desiccant performance on the hybrid system performance was studied. The impact of the heat exchanger efficiency on the performance of heat exchanger cycle was studied. Hybrid system, heat exchanger cycle, and conventional refrigeration cycle were compared at different design air flow rates and different air conditions. It was found that the hybrid system and the heat exchanger cycle can achieve lower SHR and dew point temperature than those of the conventional cooling system. On general, the hybrid system can achieve lower SHR and dew point than those of the heat exchanger cycle. Although the heat exchanger cycle can achieve lower SHR and dew point than those of the conventional cooling system, the coefficient of performance and the cooling effect of the heat exchanger cycle are lower than those of the conventional cooling system, because the temperature of the cooling coil of the heat exchanger cycle is lower than that of the conventional cooling system. The coefficient of performance and the cooling effect of the hybrid system are close to those of the conventional cooling system, because the temperature of the cooling coil of the hybrid system is close to that of the conventional cooling system.
+               </dc:description><openaccess>1</openaccess><openaccessArticle>true</openaccessArticle><openaccessType>Full</openaccessType><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName/><openaccessSponsorType>ElsevierWaived</openaccessSponsorType><openaccessUserLicense>http://creativecommons.org/licenses/by-nc-nd/3.0/</openaccessUserLicense><dcterms:subject>Dehumidification</dcterms:subject><dcterms:subject>Desiccant cooling</dcterms:subject><dcterms:subject>Dehumidifier</dcterms:subject><dcterms:subject>Desiccant</dcterms:subject><dcterms:subject>Air-conditioning</dcterms:subject><link href="https://api.elsevier.com/content/article/pii/S1876610211014974" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S1876610211014974" rel="scidir"/></coredata><scopus-id>79960214388</scopus-id><scopus-eid>2-s2.0-79960214388</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/79960214388" rel="abstract"/><originalText><xocs:doc xsi:schemaLocation="http://www.elsevier.com/xml/xocs/dtd http://null/schema/dtds/document/fulltext/xcr/xocs-article.xsd"><xocs:meta xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <xocs:content-family>serial</xocs:content-family>
+      <xocs:content-type>JL</xocs:content-type>
+      <xocs:cid>277910</xocs:cid>
+      <xocs:ssids>
+         <xocs:ssid type="alllist">291210</xocs:ssid>
+         <xocs:ssid type="subj">291711</xocs:ssid>
+         <xocs:ssid type="subj">291731</xocs:ssid>
+         <xocs:ssid type="subj">291877</xocs:ssid>
+         <xocs:ssid type="subj">291892</xocs:ssid>
+         <xocs:ssid type="content">31</xocs:ssid>
+         <xocs:ssid type="oa">90</xocs:ssid>
+      </xocs:ssids>
+      <xocs:srctitle>Energy Procedia</xocs:srctitle>
+      <xocs:normalized-srctitle>ENERGYPROCEDIA</xocs:normalized-srctitle>
+      <xocs:orig-load-date yyyymmdd="20110614">2011-06-14</xocs:orig-load-date>
+      <xocs:available-online-date yyyymmdd="20110614">2011-06-14</xocs:available-online-date>
+      <xocs:ew-transaction-id>2014-11-25T09:57:09</xocs:ew-transaction-id>
+      <xocs:eid>1-s2.0-S1876610211014974</xocs:eid>
+      <xocs:pii-formatted>S1876-6102(11)01497-4</xocs:pii-formatted>
+      <xocs:pii-unformatted>S1876610211014974</xocs:pii-unformatted>
+      <xocs:doi>10.1016/j.egypro.2011.05.086</xocs:doi>
+      <xocs:item-stage>S300</xocs:item-stage>
+      <xocs:item-version-number>S300.4</xocs:item-version-number>
+      <xocs:item-weight>HEAD-AND-TAIL</xocs:item-weight>
+      <xocs:hub-eid>1-s2.0-S1876610211X0005X</xocs:hub-eid>
+      <xocs:timestamp yyyymmdd="20240102">2024-01-02T00:43:09.921686Z</xocs:timestamp>
+      <xocs:dco>0</xocs:dco>
+      <xocs:tomb>0</xocs:tomb>
+      <xocs:date-search-begin>20110101</xocs:date-search-begin>
+      <xocs:date-search-end>20111231</xocs:date-search-end>
+      <xocs:year-nav>2011</xocs:year-nav>
+      <xocs:indexeddate epoch="1308009600">2011-06-14T00:00:00Z</xocs:indexeddate>
+      <xocs:articleinfo>rawtext articleinfo articletitlenorm authfirstinitialnorm authfirstsurnamenorm cid cids confdate confeditor confloc contenttype copyright crossmark dateloaded dateloadedtxt datesearch datesort dateupdated dco docsubtype doctype doi eid ewtransactionid hubeid indexeddate issn issnnorm itemstage itemtransactionid itemweight oauserlicense openaccess openarchive pg pgfirst pglast pii piinorm pubdateend pubdatestart pubdatetxt pubyr sortorder srctitle srctitlenorm srctype ssids alllist content oa subj suppl tomb vol volfirst volissue volumelist webpdf webpdfpagecount yearnav affil articletitle auth authfirstini authfull authkeywords authlast primabst ref</xocs:articleinfo>
+      <xocs:issns>
+         <xocs:issn-primary-formatted>1876-6102</xocs:issn-primary-formatted>
+         <xocs:issn-primary-unformatted>18766102</xocs:issn-primary-unformatted>
+      </xocs:issns>
+      <xocs:crossmark is-crossmark="0">false</xocs:crossmark>
+      <xocs:vol-first>6</xocs:vol-first>
+      <xocs:volume-list>
+         <xocs:volume>6</xocs:volume>
+      </xocs:volume-list>
+      <xocs:suppl>C</xocs:suppl>
+      <xocs:vol-iss-suppl-text>Volume 6</xocs:vol-iss-suppl-text>
+      <xocs:sort-order>87</xocs:sort-order>
+      <xocs:first-fp>759</xocs:first-fp>
+      <xocs:last-lp>768</xocs:last-lp>
+      <xocs:pages>
+         <xocs:first-page>759</xocs:first-page>
+         <xocs:last-page>768</xocs:last-page>
+      </xocs:pages>
+      <xocs:cover-date-orig>
+         <xocs:start-date>2011</xocs:start-date>
+      </xocs:cover-date-orig>
+      <xocs:cover-date-text>2011</xocs:cover-date-text>
+      <xocs:cover-date-start>2011-01-01</xocs:cover-date-start>
+      <xocs:cover-date-end>2011-12-31</xocs:cover-date-end>
+      <xocs:cover-date-year>2011</xocs:cover-date-year>
+      <xocs:title-editors-groups>
+         <xocs:title-editors-group>
+            <ce:title>Impact of Integrated Clean Energy on the Future of the Mediterranean Environment?</ce:title>
+            <xocs:conference-info>
+               <xocs:venue>Beirut, Lebanon</xocs:venue>
+               <xocs:conference-date-text>14–16 April 2011</xocs:conference-date-text>
+               <xocs:date-range>
+                  <xocs:start-date>20110414</xocs:start-date>
+                  <xocs:end-date>20110416</xocs:end-date>
+               </xocs:date-range>
+            </xocs:conference-info>
+            <ce:editors>
+               <ce:author-group>
+                  <ce:author>
+                     <ce:given-name>Chafic</ce:given-name>
+                     <ce:surname>Salame</ce:surname>
+                  </ce:author>
+               </ce:author-group>
+               <ce:author-group>
+                  <ce:author>
+                     <ce:given-name>Hassan</ce:given-name>
+                     <ce:surname>El Charif</ce:surname>
+                  </ce:author>
+               </ce:author-group>
+               <ce:author-group>
+                  <ce:author>
+                     <ce:given-name>Fouad</ce:given-name>
+                     <ce:surname>El Hajj Hassan</ce:surname>
+                  </ce:author>
+               </ce:author-group>
+               <ce:author-group>
+                  <ce:author>
+                     <ce:given-name>Mario</ce:given-name>
+                     <ce:surname>El Tahchi</ce:surname>
+                  </ce:author>
+               </ce:author-group>
+            </ce:editors>
+         </xocs:title-editors-group>
+      </xocs:title-editors-groups>
+      <xocs:document-type>article</xocs:document-type>
+      <xocs:document-subtype>fla</xocs:document-subtype>
+      <xocs:copyright-line>Copyright © 2011 Published by Elsevier Ltd.</xocs:copyright-line>
+      <xocs:normalized-article-title>COMPARISONTWOMETHODSIMPROVINGDEHUMIDIFICATIONINAIRCONDITIONINGSYSTEMSHYBRIDSYSTEMREFRIGERATIONCYCLEROTARYDESICCANTHEATEXCHANGERCYCLE</xocs:normalized-article-title>
+      <xocs:normalized-first-auth-surname>SAYEGH</xocs:normalized-first-auth-surname>
+      <xocs:normalized-first-auth-initial>M</xocs:normalized-first-auth-initial>
+      <xocs:references>
+         <xocs:ref-info refid="bib0005"/>
+         <xocs:ref-info refid="bib0010">
+            <xocs:ref-normalized-surname>AMRANE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2003</xocs:ref-pub-year>
+            <xocs:ref-first-fp>28</xocs:ref-first-fp>
+            <xocs:ref-last-lp>31</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib0015"/>
+         <xocs:ref-info refid="bib0020"/>
+         <xocs:ref-info refid="bib0025">
+            <xocs:ref-normalized-surname>HENDERSON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2002</xocs:ref-pub-year>
+            <xocs:ref-first-fp>546</xocs:ref-first-fp>
+            <xocs:ref-last-lp>555</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>H</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib0030"/>
+         <xocs:ref-info refid="bib0035"/>
+         <xocs:ref-info refid="bib0040">
+            <xocs:ref-normalized-surname>GATELY</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1992</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1293</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1302</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>D</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib0045"/>
+         <xocs:ref-info refid="bib0050">
+            <xocs:ref-normalized-surname>KOSAR</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>48</xocs:ref-first-fp>
+            <xocs:ref-last-lp>58</xocs:ref-last-lp>
+         </xocs:ref-info>
+         <xocs:ref-info refid="bib0055"/>
+         <xocs:ref-info refid="bib0060"/>
+         <xocs:ref-info refid="bib0065"/>
+         <xocs:ref-info refid="bib0070"/>
+         <xocs:ref-info refid="bib0075"/>
+      </xocs:references>
+      <xocs:refkeys>
+         <xocs:refkey3>SAYEGHX2011X759</xocs:refkey3>
+         <xocs:refkey4lp>SAYEGHX2011X759X768</xocs:refkey4lp>
+         <xocs:refkey4ai>SAYEGHX2011X759XM</xocs:refkey4ai>
+         <xocs:refkey5>SAYEGHX2011X759X768XM</xocs:refkey5>
+      </xocs:refkeys>
+      <xocs:open-access>
+         <xocs:oa-article-status is-open-access="1" is-open-archive="0">Full</xocs:oa-article-status>
+         <xocs:oa-access-effective-date>2013-07-25T14:01:17Z</xocs:oa-access-effective-date>
+         <xocs:oa-user-license>http://creativecommons.org/licenses/by-nc-nd/3.0/</xocs:oa-user-license>
+         <xocs:oa-access-inherited-from winid="http://vtw.elsevier.com/content/oaw/GEN_UNBOUNDED_ESWaived">OA-Window</xocs:oa-access-inherited-from>
+         <xocs:oa-sponsor>
+            <xocs:oa-sponsor-type>ElsevierWaived</xocs:oa-sponsor-type>
+         </xocs:oa-sponsor>
+      </xocs:open-access>
+      <xocs:open-research/>
+      <xocs:third-party>
+         <xocs:third-party-status>0</xocs:third-party-status>
+      </xocs:third-party>
+      <xocs:copyright-info>
+         <xocs:cp-license-lines>
+            <xocs:cp-license-line lang="en"/>
+         </xocs:cp-license-lines>
+         <xocs:cp-notices>
+            <xocs:cp-notice lang="en"/>
+         </xocs:cp-notices>
+      </xocs:copyright-info>
+      <xocs:attachment-metadata-doc>
+         <xocs:attachment-set-type>item</xocs:attachment-set-type>
+         <xocs:pii-formatted>S1876-6102(11)01497-4</xocs:pii-formatted>
+         <xocs:pii-unformatted>S1876610211014974</xocs:pii-unformatted>
+         <xocs:eid>1-s2.0-S1876610211014974</xocs:eid>
+         <xocs:doi>10.1016/j.egypro.2011.05.086</xocs:doi>
+         <xocs:cid>277910</xocs:cid>
+         <xocs:timestamp>2024-01-02T00:43:09.921686Z</xocs:timestamp>
+         <xocs:cover-date-start>2011-01-01</xocs:cover-date-start>
+         <xocs:cover-date-end>2011-12-31</xocs:cover-date-end>
+         <xocs:attachments>
+            <xocs:web-pdf>
+               <xocs:attachment-eid>1-s2.0-S1876610211014974-main.pdf</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1876610211014974/MAIN/application/pdf/aa242cc2bcba79f68e3d1bb36e546d44/main.pdf</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1876610211014974/MAIN/application/pdf/aa242cc2bcba79f68e3d1bb36e546d44/main.pdf</xocs:ucs-locator>
+               <xocs:filename>main.pdf</xocs:filename>
+               <xocs:extension>pdf</xocs:extension>
+               <xocs:pdf-optimized>true</xocs:pdf-optimized>
+               <xocs:filesize>1023763</xocs:filesize>
+               <xocs:web-pdf-purpose>MAIN</xocs:web-pdf-purpose>
+               <xocs:web-pdf-page-count>10</xocs:web-pdf-page-count>
+               <xocs:web-pdf-images>
+                  <xocs:web-pdf-image>
+                     <xocs:attachment-eid>1-s2.0-S1876610211014974-main_1.png</xocs:attachment-eid>
+                     <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S1876610211014974/PREVIEW/image/png/7499e461b85cdd3e62158c360ef50411/main_1.png</xocs:ucs-locator>
+                     <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S1876610211014974/PREVIEW/image/png/7499e461b85cdd3e62158c360ef50411/main_1.png</xocs:ucs-locator>
+                     <xocs:filename>main_1.png</xocs:filename>
+                     <xocs:extension>png</xocs:extension>
+                     <xocs:filesize>49539</xocs:filesize>
+                     <xocs:pixel-height>849</xocs:pixel-height>
+                     <xocs:pixel-width>656</xocs:pixel-width>
+                     <xocs:attachment-type>IMAGE-WEB-PDF</xocs:attachment-type>
+                     <xocs:pdf-page-num>1</xocs:pdf-page-num>
+                  </xocs:web-pdf-image>
+               </xocs:web-pdf-images>
+            </xocs:web-pdf>
+         </xocs:attachments>
+      </xocs:attachment-metadata-doc>
+   </xocs:meta><xocs:rawtext xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">Available online at www.sciencedirect.com   Comparison of two methods of improving dehumidification in  air conditioning systems: hybrid system (refrigeration cycle â€“  rotary desiccant) and heat exchanger cycle  Marderos Aar SAYEGH*, Mohammad HAMMAD, Zakwan FARAA Department of Power Engineering, Faculty of Mechanical Engineering, University of Aleppo, Aleppo, Syria Abstract    The objective of this research is evaluating and comparing two methods of improving dehumidification in air  conditioning systems. The two methods are the hybrid system: (refrigeration cycle â€“ rotary desiccant) and the heat  exchanger cycle. The impact of the desiccant performance on the hybrid system performance was studied. The impact  of the heat exchanger efficiency on the performance of heat exchanger cycle was studied. Hybrid system, heat  exchanger cycle, and conventional refrigeration cycle were compared at different design air flow rates and different air  conditions. It was found that the hybrid system and the heat exchanger cycle can achieve lower SHR and dew point  temperature than those of  the conventional cooling system. On general, the hybrid system can achieve lower SHR and  dew point than those of the heat exchanger cycle. Although the heat exchanger cycle can achieve lower SHR and dew  point than those of  the conventional cooling system, the coefficient of performance and the cooling effect of the heat  exchanger cycle are lower than those of  the conventional cooling system, because the temperature of the cooling coil  of the heat exchanger cycle is lower than that of the conventional cooling system. The coefficient of performance and  the cooling effect of the hybrid system are close to those of  the conventional cooling system, because the temperature  of the cooling coil of the hybrid system is close to that of the conventional cooling system.    Â© 2011 Published by Elsevier Ltd.     Keywords: Dehumidification; Desiccant cooling; Dehumidifier; Desiccant; Air-conditioning.  1. Introduction    Traditional air conditioning systems for comfort cooling commonly rely on the dehumidification  capabilities of vapour compression cooling coils. Depending on the application, the mismatch between  building latent load and equipment latent capacity can increase the humidity in the conditioned space [1].                                                            * Corresponding author : Tel.:+963944870345;      fax: +963212679101 E-mail address: arasateg@scs-net.org  MEDGREEN 2011-LB 1876â€“6102  2011 Published by Elsevier Ltd. doi:10.1016/j.egypro.2011.05.086 Energy Procedia 6 (2011) 759â€“768 Open access under CC BY-NC-ND license. Open access under CC BY-NC-ND license. 760  Marderos Aar SAYEGH et al. / Energy Procedia 6 (2011) 759â€“768 Nomenclature    : Bypass Factor [-]     : cooling effect [  /   ] .  COP     : coefficient of performance [-].  COP        : COP at specified rating conditions [-].  f    ,   : capacity correction factor based on temperature [-].  f    ,   : capacity correction factor based on air mass flow rate  [-].  f    ,   : COP correction factor based on temperature  [-].  f    ,! : COP correction factor based on air mass flow rate  [-].  " #  : combined heat and mass potential, i=1,2  [-].   h $%&amp;  : saturated air enthalpy corresponding to the apparatus dew point ['(/ )* +, ] .  h -,.  : evaporator inlet air enthalpy [/0/ 12 3,4 ] .  h 5,6  : evaporator outlet air enthalpy [78/ 9: ;,&lt; ] .  = &gt;?  : system inlet air enthalpy [@A/ BC D,E ] .  = FGH  : system outlet air enthalpy [IJ/ KL] .  m : mass air flow rate [MN/ O] .  Q PQR,STUVW  : cooling capacity at specified rating conditions [kW].  Q XYZ  : total cooling capacity [kW].  m: process mass air flowrate [kg/ s].  NTU : number of transfer units [-].   NTU [\]^_  : the value of NTU at the rated flow rate [-].  SHR : sensible heat ratio [-].  ` a,    : temperature of entering air stream at the first side of the heat exchanger [ ].     ,    : temperature of entering air stream at the second side of the heat exchanger [ ].     ,     : temperature of exiting air stream from the first side of the heat exchanger [ ].   T  ,   : air temperature entering the condenser [ ].  T  ,  ,   : evaporator entering wet bulb temperature [ ].  W  : energy consumed by the compressor [kW].  w  ,   : evaporator inlet humidity ratio [kg  ,  / kg  ,  ].  w  ,   : evaporator outlet humidity ratio [kg  ,  / kg  ,  ].    Greek symbols   ! " :  # $  efficiency of the rotary desiccant wheel i =1,2 [-].  % &amp;' : Effectiveness of heat exchanger [-].     Amrane et al. [2] Has analyzed hundreds of reports of manufacturers of unitary air conditioning  equipments. The data indicates that on average, the sensible heat ratio (SHR) is on the order of 0.7 at ARI  conditions. HVAC systems are typically designed to ensure that they meet indoor comfort conditions at  peak cooling loads. These systems, however, may not be able to provide adequate dehumidification during  low load periods [3]. At partial-load operating conditions which occur for a majority of system operating  hours, many commercial buildings require higher ratios of latent cooling up to 40, 50 and even 60 percent,  Some buildings will require latent cooling only, without sensible cooling [4]. In addition, because  conventional air conditioning equipment provides dehumidification as a consequence of satisfying sensible  cooling loads, the space humidity level is not directly controlled. As result the space humidity level  can  drift out the acceptable range [5].      ANSI/ASHRAE Standard 62-2001 have recommended relative humidity inside the conditioned space  should be within the area between the 30 ... 60%, in order to reduce the organisms that cause diseases [6],  and the U.S. Environmental Protection Agency (EPA) has confirmed that the fundamental solution to  Marderos Aar SAYEGH et al. / Energy Procedia 6 (2011) 759â€“768 761 reduce the growth of fungi and mold is to control moisture, and for that interior relative humidity should  be kept always less than 60% [7]. The failure to properly remove the moisture is a common problem in  many facilities, hotels, libraries, schools ... etc. [2]. In addition to the need to adjust the internal moisture in  the air conditioning for thermal comfort there is a lot of industrial applications that need low relative  humidity.     The most common method employed to improve the removal of moisture in the air conditioning systems  are excessive cooling and re-heating with conventional energy, re-heating with condenser heat, and heat  exchanger cycle [8]. The simplest way of that methods is the excessive cooling and re-heating with  conventional energy, but that way leads to: increasing the size of equipments, increasing in energy  consumption as a result of excessive cooling, and increasing in energy consumption as a result of re- heating. The using of condenser heat in re-heating method can get rid of the problem of increased energy  consumption resulting from the re-heating, but the other two problems remain [8].     Heat exchanger cycle uses a heat exchanger to precool return air before it enters the cooling coil to  reheat the supply air after it leaves the coil. This process lowers the dew-point temperature of the supply  air and shifts some coil capacity from sensible to latent effect. The relatively new method of improving the  removal of moisture in the air-conditioning systems is the hybrid system (refrigeration Cycle â€“ rotary  desiccant wheel), which was studied in this research. It is a special case of hybrid systems in which the  rotary desiccant is linked to refrigeration cycle. In the hybrid system, a rotary desiccant wheel is pleased  between the supply and return air. It also takes the heat exchanger cycle concept one step further by using  the moisture cycling desiccant material to also premoisten the return air to the coil by transferring water  vapour from the nearly saturated cool air exiting the coil.     The importance of this research are is to evaluate the performance of the hybrid system (refrigeration  Cycle â€“ rotary desiccant wheel) and the heat exchanger cycle and compare them in terms of its ability to  reduce the values of SHR and dew points temperatures.    2. Systems description 2.1.Heat exchanger cycle   The return air is precooled by the heat exchanger prior to entering the cooling coil. This is represented by  state point 1 to state point 2. This causes the air to be closer to saturation and allows the cooling coil to  perform increased dehumidification. As the air leaves the cooling coil, it passes though the heat exchanger  and is heated (state point 1 to state point 2). The work of the coil is shown by the process from state point 2  to state point 3 [9]. As shown in Figure 1.       Fig. 1 schematic diagram and pychrometric processes of heat exchanger cycle    2.2. The hybrid system: refrigeration cycle - rotary desiccant   762  Marderos Aar SAYEGH et al. / Energy Procedia 6 (2011) 759â€“768    Figure 2 shows schematic diagram and pychrometric process of the hybrid system. State point 1 is the air  that returns from the conditioned space to the system. A desiccant is used to remove moisture from the  high humidity air exiting the cooling coil at 3. This sorption of moisture dries the supply air and it follows  the line between state point 3 to state point 4 (process side of rotary desiccant wheel). The moisture taken  from the supply air by the desiccant is re-evaporated into the return air prior to it reaching the cooling coil.  This is represented by state point 1 to state point 2 (regeneration side of rotary desiccant wheel). The work  of the coil is shown by the process from state point 2 to state point 3 [10].           Fig. 2 schematic diagram and pychrometric processes of the hybrid System  3. Mathematical models  3.1. The Mathematical model of refrigeration cycle     The model for the conventional cooling system is modelled using an approach similar to that  incorporated in ASHRAEâ€™s HVAC Toolkit [11]. The total cooling capacity Q ()* , and coefficient of  performance COP +,-  are calculated by applying correction factors to values specified at rating conditions.     . /01 = 2 345,6789: .; &lt;=&gt;,? @A B,CD,E ,F G,H I.J KLM,N (O/ P QRSTU )                                                                             (1)                  Where Q VWX  is the cooling capacity for the unit in steady state with the current operating conditions and  Q YZ[,\]^_`  is the cooling capacity at specified rating conditions, f a  ,   is the capacity correction factor  based on temperature, f    ,   is the capacity correction factor based on air mass flow rate.  The COP for the unit in steady state with the current operating conditions  [12]:    1/         =1/          .     ,      , !," ,# $,% &amp;.' ()*,+ (,/- ./012 )                                                               (2)     where COP 34567  is the COP at specified rating conditions, 8 9:;,&lt;  is the COP correction factor based on  temperature, and = &gt;?@,A is the COP correction factor based on air mass flow rate.  The correction factors are based upon correlations of the following form. [12]:    B C D E FGH,I JK L,MN,O ,P Q,R STU V WX Y .Z [,\],^ _` a    ,  ,         .   ,          ,         .   ,  ,  .   ,    !"#,$ %&amp; ',(),* ,+ ,,- ./0 1 23 4 .5 6,78,9 :; &lt; = &gt;,?@,A B CD E .F G,H IJ K L M,N O PQ R .S T,UV,W .X Y,Z [ \]^,_ (`/a       )      ( /        ).(      /        ).(         (!/" #$%&amp;' ))) ( )*+, (-/. /0123 )45 6 7(8/ 9 :;&lt;=&gt; ).(? @ A(B/C DEFGH ).(I J KL M (N/O PQRST ))) U V W                                                           (3)      Marderos Aar SAYEGH et al. / Energy Procedia 6 (2011) 759â€“768 763 The model for estimating sensible heat ratio utilizes the concept of  Bypass Factor (BF) [13].    XY = Z [,\ ]^ _`a    ,         =    ,            ,                                                                                                                                   (4)     Where h  ,   and h  ,   are the evaporator inlet and outlet air enthalpy, respectively, and w  ,   and w  ,!  are the  evaporator inlet and outlet humidity ratio, respectively, and h "#$  is the saturated air enthalpy  corresponding to the apparatus dew point.  The bypass factor can be determined from the heat transfer characteristics of a specific evaporator coil.     %&amp; = '() (*+,-)                                                                                                                                        (5)   ./0 = 123 45678 /(9/ : ;&lt;=&gt;? )                                                                                                                   (6)    Where NTU is the number of transfer units, NTUrated is the value of NTU at the rated flow rate.     = @AB = = C,D * (= E,F * = G,H )/ (1*IJ)                                                                                                          (7)    [13]:determined as  can beand temperature  he outlet air humidity ratioT     K L,M = NO.P Q,R + (1 *ST).U VWX                                                                                                                (8)    Y Z,[ = \].^ _,` + (1*a ).                                                                                                                        (9)    3.2. The rotary desiccant wheel     The rotary desiccant mathematical model uses simplified non-linear combined potential functions of air  temperature and humidity ratio as [14]:        = *2865/    .   + 4.344   .     (10)       =    .   / 6360* 1.127   .      (11) Where T is air temperature [K] , and w is relative humidity [kg !," / kg #,$ ].   The above combined potentials for the inlet conditions of the process and the regeneration air streams can  be easily estimated. The combined potentials for the outlet process air stream are then attained from the  following rotary desiccant efficiencies [14].   % &amp; ' =(( )*,+ * - ./,0 )/ (1 23,4 * 6 78,9 (2)   : ; &lt; =(= &gt;?,@ * B CD,E )/ (F GH,I * K LM,N 13 Where % O P  and % Q R  represent the regenerative F S  and F T  potential efficiencies, respectively. Three pairs of  (% U V ,% W X ) values were selected. They were (0.05,0.95), (0.08,0.8) and (0.1,0.7), referring to good (GDP),  medium (MDP) and poor (PDP) rotary desiccant performance, respectively [15].       3.3. The heat exchanger Effectiveness of heat exchanger:     % YZ =(t [,\]^ * t _,` a )/ (t  ,   * t  ,   14   Where     ,    and    ,    are the temperature of entering air stream at the first side and the second side of the  heat exchanger [ ], respectively, and     ,      is the temperature of exiting air stream from the first side of  the heat exchanger [ ].   764  Marderos Aar SAYEGH et al. / Energy Procedia 6 (2011) 759â€“768   4. Performance evaluation and comparison of the systems  4.1. Study assumptions The following simplifying assumptions are made: 1- Medium rotary desiccant performance (%     =0.08, %     =0.8).   2- Heat exchanger effectiveness %    =0.45.   3- Air flow m = 1 [kg / s] value was considered to be constant during the entire study.   4- Standard ARI rating conditions are assumed: condenser inlet temperature of 35 , evaporator inlet  temperature of 27 , and evaporator inlet wet bulb temperature of 19.4 . The default value for the rated  SHR is 0.75. For the prototypical unit with these specifications, the rated bypass factor is 0.261 and the  rated NTU is 1.35. The rated flow rate per unit cooling capacity is 765[    / =/      !" ]   The table 1 shows coefficients of correction factor correlations for conventional cooling system.    The table 1 .coefficients of correction factor correlations for conventional cooling system [12].     # $  0.8679054 % &amp;  0.1169362  ' ( 0.01424592 ) *  0.02849328  + , 5.543641.10 -.  / 0  *4.11156.10 12   3 4  *0.00755748 5 6  0.02141082  7 8  3.3048.10 9:  ; &lt;  1.61028.10 =&gt;   ? @  *1.91808.10 AB  C D  *6.79104.10 EF   G H  0.4727859 I J  1.0079484  K L  1.2433414 M N  0.3454413  O P  *1.0387055 Q R  *0.6922891  S T  0.3225781 U V  0.3388994    5. Results and discussion    Computer programs were prepared by using MATLAB environment to evaluate the performance and to  plot the performance maps for each of the conventional cooling system, hybrid system and heat exchanger  cycle. The three cycles were compared on the base of the most important performance parameters which  are the coefficient of performance, the cooling effect and the sensible heat ratio.   cooling effect:  The    WX = = YZ[ * = \]                                                                                                                                         (15)    . [^_/ `a] are the system inlet and outlet air enthalpy, respectively =       =    ,  Where  The coefficient of performance:         =  .  /                                                                                                                             (16)  Where W  is the energy consumed by the compressor [kW],  m: the process mass air flowrate [kg/ s].   SHR is calculated for the system as a whole:         =(=(     ,      ) * =     )/ (=    * =     )                                                                                            (17)                      5.1. Impact of the desiccant performance on the hybrid system performance      The performance of the hybrid system was evaluated in three cases of the performance of the rotary  desiccant wheel, which are good, medium, and poor. Table (2) gives the values of the performance  Marderos Aar SAYEGH et al. / Energy Procedia 6 (2011) 759â€“768 765 parameters of the hybrid system in the three former cases. By comparing the three cases, it is found that  improving of the performance of the rotary desiccant leads to lower SHR and dew point temperature, while  the cooling effect and the coefficient of performance are not influenced a lot.     Table (2) the values of the performance parameters of the hybrid system with good (GDP), medium (MDP) and poor (PDP) rotary  desiccant performance    Studied Case C. E [ k J/ k g ] COP SH R Su p p l y Temper atur e t4 [ ] Su p p l y d ew  p o i n t Temper atur e td4[ ] First Case: GDP 17.857 3.441 0.434 19.4 9.3 Second Case: MDP 17.818 3.432 0.483 18.6 10 Third Case: PDP 17.814 3.426 0.514 18.1 10.4 5.2. Impact of the heat exchanger efficiency on the heat exchanger cycle performance    The effect of the effectiveness of the heat exchanger on the performance of the heat exchanger cycle was  studied, as shown in Figure 3. It can be observed that with increasing the effectiveness of the heat  exchanger, SHR and dew point temperature decrease. SHR decreases from 0.71 to 0.432 and the dew point  temperature decreases from 12.9  to 10.1  with increasing the effectiveness of the heat exchanger from  0% to 60%, respectively. However, the cooling effect and the coefficient of performance decrease with  increasing  the effectiveness of the heat exchanger, the cooling effect decreases from 17.776 [ ! / "#] to  16.13[$% / &amp;'] and the coefficient of performance decreases from 3.45 to 3.33 with increasing the  effectiveness of the heat exchanger from 0% to 60%, respectively. But with increasing the effectiveness  the heat exchanger, the supply temperature increases. At zero effectiveness of the heat exchanger, the  supply temperature is 14.7  and increases to become 20.1  at 60% effectiveness of the heat exchanger.       Fig. 3 the performance map of heat exchanger cycle with increasing the effectiveness of  the heat exchanger    766  Marderos Aar SAYEGH et al. / Energy Procedia 6 (2011) 759â€“768 5.3. Comparison of the systems 5.3.1. Design air flow rate of the refrigeration cycle     Conventional cooling system, hybrid system and heat exchanger cycle were compared at three design air  flow rates wich were selected to maintain air mass flow rate of  ( =1[)*/ +] .  1 - Design air flow rate is 425[, - / =/ ./0 123 ], rated cooling capacity is 4 567,89:;&lt; = 25.645[=&gt;] , and  rated flowrate is ? @ABCD = 5602[E F / =].  2 - Design air flow rate is 595[G H / =/ IJK LMN ], rated cooling capacity is O PQR,STUVW = 18.317[XY] ,  and  rated flowrate is Z [\]^_ = 4004[` a / =].  3 - Design air flow rate is 765[    / =/         ], rated cooling capacity is      ,      = 14.247[  ] , and  rated flow rate is         = 4004[    / =].  Figure 4 depicts the performance of conventional cooling system, hybrid system and heat exchanger cycle  at different air flow rates. It is found that with decreasing the air flow rate, SHR and the dew point  temperature of the conventional cooling system decrease. The heat exchanger cycle and the hybrid system  achieve lower SHR and dew point temperature than those of the conventional cooling system at all air flow  rates. The SHR of the hybrid system and the heat exchanger cycle are very close at 425[    / =/   ! "#$ ]   design air flowrate, but with increasing the air flow rate, the hybrid system achieves a lower SHR than that  of the heat exchanger cycle. The hybrid system achieves a lower dew point temperature than that of the  heat exchanger cycle at all air flow rates and the difference is nearly 1 . The coefficient of performance  of the three systems decreases with decreasing the air flow rate. The coefficient of performance of the  hybrid system is close to that of the conventional cooling system. The coefficient of performance of the  heat exchanger cycle is the lowest among those of the three systems, because the heat exchanger cycle  operates at lower temperatures of the cooling coil than those of the conventional cooling system, while the  hybrid system works at temperatures of the cooling coil which is close to those of the conventional cooling  system.      Fig. 4 the performance  map of conventional cooling system, hybrid system and heat exchanger cycle at different air flow rates  Marderos Aar SAYEGH et al. / Energy Procedia 6 (2011) 759â€“768 767 5.3.2.The air conditions    The conventional cooling system, hybrid system and heat exchanger cycle were compared at different air  conditions entering to those systems. In the first case, the air temperature was kept constant at 27   and  the relative humidity was changed between 30% ... 70%. In the second case, the relative humidity was kept  constant at 50% and the air temperature was changed between 22  ... 32 .      Figure 5. (a) illustrates the performance maps of the conventional cooling system, hybrid system and  heat exchanger cycle with changing the air temperature. In general, the hybrid system and the heat  exchanger cycle achieve lower SHR and dew point temperature compared to the conventional cooling  system. SHR and dew point temperature of the three systems increase with increasing the air temperature.  Hybrid system achieves a lower SHR than that of the heat exchanger cycle, where the difference is  between 3% ... 5%, while the difference in the dew point temperature is found to be approximately 1 .  The difference in the coefficient of performance and the cooling effect between the hybrid and the  conventional cooling systems is slight, while the coefficient of performance and the cooling effect of  the  heat exchanger cycle are lower than those of  the former two systems.       Fig. 5. (a) Performance maps of  the conventional cooling system, the hybrid system and the heat exchanger cycle with changing the  air temperature; (b) Performance maps of  the conventional cooling system, the hybrid system and the heat exchanger cycle with  changing the relative humidity.     Figure 5. (b) shows the performance maps of the conventional cooling system, hybrid system and heat  exchanger cycle with changing the relative humidity.The hybrid system and the heat exchanger cycle have  more capability to achieve lower SHR and dew point temperature compared with those of  the  conventional cooling system. SHR decreases and the point dew temperature increases in the three systems  with increasing the relative humidity. The hybrid system can achieve a lower SHR and dew point  temperature than those of the heat exchanger cycle when the relative humidity is low, but with increasing  768  Marderos Aar SAYEGH et al. / Energy Procedia 6 (2011) 759â€“768 the relative humidity, the difference between the two systems decreases. Concerning, the cooling effect  and the coefficient of performance, there is a slight difference between the conventional cooling system  and the hybrid system. The coefficient of performance of the hybrid system is higher than that of the heat  exchanger cycle, but the difference does not exceed 0.1. The cooling effect in the hybrid system is higher  than that of the heat exchanger cycle where the difference is between 1.2 %&amp; / '( at relative humidity of  30% and 0.7 )* / +, at relative humidity of 70%.    6. The conclusions From the various studies described above it is possible to draw the following general conclusions:  1 â€“ Improving the performance of the rotary desiccant in hybrid system leads to decreasing SHR and dew  point temperature, while the cooling effect and the coefficient of performance are not influenced a lot.   2 - Increasing the effectiveness of the heat exchanger in the heat exchanger cycle results in decrease of  SHR and dew point temperature, but it also leads to decrease of the coefficient of performance and the  cooling effect.   3 - Hybrid system and heat exchanger cycle can achieve significantly lower SHR and dew point  temperature than those of the conventional cooling system.  4 - Generally the hybrid system can achieve SHR and dew point temperature lower than heat exchanger  cycle.   5 - The heat exchanger cycle achieves lower SHR and dew point temperature than those of the  conventional cooling system, but the coefficient of performance and the cooling effect decrease, because  the cooling coil of the heat exchanger cycle works at lower temperatures than those of the conventional  cooling system, while the hybrid system has coefficient of performance and cooling effect very close to  those of the conventional cooling  system, because the cooling  coil the hybrid system works at  temperatures close to those of  the conventional cooling system.   6 â€“ The hybrid system will be better able to achieve lower SHR and dew point temperature than the heat  exchanger cycle when the relative humidity is low, but with increasing the relative humidity, the difference  between the two systems reduces.   7 - The hybrid system achieves lower SHR and dew point temperature than those of the heat exchanger  cycle with changing the air temperature, i.e. the difference between the two systems is not much affected  by the temperature change.   The references [1] Brandemuehl M. J. Humidity control options. Interim report for ASHRAE 1121-RP. 2000.  [2] Amrane K.,. Hourahan G.C and Potts G.  Latent performance of unitary equipment. ASHRAE Journal 2003; 45: 28â€“31.  [3] Hawaii Guidelines for Energy Efficient Buildings. Dehumidification guidelines. www.archenergy.com /library/general//  chapter7_dehumid_030604.pdf. 2004.  [4] Bas E. Indoor air quality: A guide for facility managers. Second edition. Fairmont press; 2004.  [5] Henderson H.I, Walburger A.C, Sand J.R.. The impact of desiccant dehumidification on classroom humidity level. ASHRAE Transaction 2002; 108:546-555.  [6] ANSI/ASHRAE Standard 62-2001Ventilation for Acceptable Indoor Air Quality, ASHRAE, Atlanta, GA. 2001.  [7] www.epa.gov/iaq/molds.  [8] Gately D.P.. Designing for comfortable cooling season humidity in hotels. ASHRAE Transaction1992; 98(2):1293â€“1302.  [9] GATLEY D.P. Dehumidification Enhancements for 100-Percent-Outside-Air AHUs. Part 2. HPAC Engineering â€¢ October 2000: 51-59. [10] Kosar. Dehumidification system enhancements. ASHRAE journal 2006; 48: 48-58.  [11] Brandemuehl. M.J., S. Gabel. and I. Andresen. HVAC2 Toolkit: Algorithms and subroutines for secondary HVAC system  energy calculations. Atlanta: American Society of Heating, Refrigerating and Air-conditioning Engineers., Inc. 1993.  [12] Smith V. A. and Braun J. Demand-Controlled Ventilation Assessment. Technical report P-500-03-096-A8. October 2003.  [13] Mercer K.B and Braun J. E. Evaluation of a Ventilation Heat Pump for Small Commercial Buildings. ASHRAE Transactions: Symposia. 2005.  890-900.  [14] Kang T. S, MaclaineCross I. L. High performance solid desiccant open cooling cycles. J. Solar Energy Engineering 1989;   111:176â€“183.  [15] Leersum  J. An analytical examination of three open cycle cooling systems. J. Solar Energy Engineering1984; 106: 312-321.      f the hybrid system is higher than that</xocs:rawtext><xocs:serial-item xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <article xmlns="http://www.elsevier.com/xml/ja/dtd" version="5.1" xml:lang="en" docsubtype="fla">
+         <item-info>
+            <jid>EGYPRO</jid>
+            <aid>1388</aid>
+            <ce:pii>S1876-6102(11)01497-4</ce:pii>
+            <ce:doi>10.1016/j.egypro.2011.05.086</ce:doi>
+            <ce:copyright type="unknown" year="2011"/>
+         </item-info>
+         <head>
+            <ce:title>Comparison of two methods of improving dehumidification in air conditioning systems: Hybrid system (refrigeration cycle –rotary desiccant) and heat exchanger cycle</ce:title>
+            <ce:author-group>
+               <ce:author>
+                  <ce:given-name>Marderos Aar</ce:given-name>
+                  <ce:surname>Sayegh</ce:surname>
+                  <ce:cross-ref refid="cor0005">
+                     <ce:sup loc="post">⁎</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author>
+                  <ce:given-name>Mohammad</ce:given-name>
+                  <ce:surname>Hammad</ce:surname>
+               </ce:author>
+               <ce:author>
+                  <ce:given-name>Zakwan</ce:given-name>
+                  <ce:surname>Faraa</ce:surname>
+               </ce:author>
+               <ce:affiliation>
+                  <ce:textfn>Department of Power Engineering, Faculty of Mechanical Engineering, University of Aleppo, Aleppo, Syria</ce:textfn>
+               </ce:affiliation>
+               <ce:correspondence id="cor0005">
+                  <ce:label>⁎</ce:label>
+                  <ce:text>Corresponding author. Tel.: +963944870345; fax: +963212679101.</ce:text>
+               </ce:correspondence>
+            </ce:author-group>
+            <ce:abstract class="author"><ce:abstract-sec>
+                  <ce:simple-para id="spar0005" view="all">The objective of this research is evaluating and comparing two methods of improving dehumidification in air conditioning systems. The two methods are the hybrid system: (refrigeration cycle – rotary desiccant) and the heat exchanger cycle. The impact of the desiccant performance on the hybrid system performance was studied. The impact of the heat exchanger efficiency on the performance of heat exchanger cycle was studied. Hybrid system, heat exchanger cycle, and conventional refrigeration cycle were compared at different design air flow rates and different air conditions. It was found that the hybrid system and the heat exchanger cycle can achieve lower SHR and dew point temperature than those of the conventional cooling system. On general, the hybrid system can achieve lower SHR and dew point than those of the heat exchanger cycle. Although the heat exchanger cycle can achieve lower SHR and dew point than those of the conventional cooling system, the coefficient of performance and the cooling effect of the heat exchanger cycle are lower than those of the conventional cooling system, because the temperature of the cooling coil of the heat exchanger cycle is lower than that of the conventional cooling system. The coefficient of performance and the cooling effect of the hybrid system are close to those of the conventional cooling system, because the temperature of the cooling coil of the hybrid system is close to that of the conventional cooling system.</ce:simple-para>
+               </ce:abstract-sec></ce:abstract>
+            <ce:keywords class="keyword">
+               <ce:section-title>Keywords</ce:section-title>
+               <ce:keyword>
+                  <ce:text>Dehumidification</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>Desiccant cooling</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>Dehumidifier</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>Desiccant</ce:text>
+               </ce:keyword>
+               <ce:keyword>
+                  <ce:text>Air-conditioning</ce:text>
+               </ce:keyword>
+            </ce:keywords>
+         </head>
+         <tail view="all">
+            <ce:bibliography id="bibl0005" view="all">
+               <ce:section-title>References</ce:section-title>
+               <ce:bibliography-sec id="bibs0005">
+                  <ce:bib-reference id="bib0005">
+                     <ce:label>[1]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Brandemuehl M. J. Humidity control options. Interim report for ASHRAE 1121-RP. 2000.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0010">
+                     <ce:label>[2]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Amrane</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.C.</ce:given-name>
+                                 <ce:surname>Hourahan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.</ce:given-name>
+                                 <ce:surname>Potts</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Latent performance of unitary equipment</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>ASHRAE Journal</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>45</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2003</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>28</sb:first-page>
+                              <sb:last-page>31</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0015">
+                     <ce:label>[3]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Hawaii Guidelines for Energy Efficient Buildings. Dehumidification guideline. s www.archenergy.com /library/general//chapter7_dehumid_030604.pdf. 2004.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0020">
+                     <ce:label>[4]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Bas E. Indoor air quality: A guide for facility managers. Second edition. Fairmont press; 2004.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0025">
+                     <ce:label>[5]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>H.I.</ce:given-name>
+                                 <ce:surname>Henderson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.C.</ce:given-name>
+                                 <ce:surname>Walburger</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.R.</ce:given-name>
+                                 <ce:surname>Sand</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>The impact of desiccant dehumidification on classroom humidity leveAl. S HRAE Transaction</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>108</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2002</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>546</sb:first-page>
+                              <sb:last-page>555</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0030">
+                     <ce:label>[6]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>ANSI/ASHRAE Standard 62-2001Ventilation for Acceptable Indoor Air Quality, ASHRAE, Atlanta, GA. 2001.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0035">
+                     <ce:label>[7]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>www.epa.gov/iaq/molds.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0040">
+                     <ce:label>[8]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>D.P.</ce:given-name>
+                                 <ce:surname>Gately</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Designing for comfortable cooling season humidity in hotelsA</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>SHRAE Transaction</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>98</sb:volume-nr>
+                              </sb:series>
+                              <sb:issue-nr>2</sb:issue-nr>
+                              <sb:date>1992</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1293</sb:first-page>
+                              <sb:last-page>1302</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0045">
+                     <ce:label>[9]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>GATLEY D.P. Dehumidification Enhancements for 100-Percent-Outside-Air AHUs. Part 2. HPACE ngineering· October 2000: 51-59.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0050">
+                     <ce:label>[10]</ce:label>
+                     <sb:reference>
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:surname>Kosar</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Dehumidification system enhancementsA</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>SHRAE journal</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>48</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>48</sb:first-page>
+                              <sb:last-page>58</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0055">
+                     <ce:label>[11]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Brandemuehl. M.J., S. Gabel. and I. Andresen. HVAC2 Toolkit: Algorithms and subroutines for secondary HVAC system energy calculations. Atlanta: American Society of Heating, Refrigerating and Air-conditioning Engineers., Inc. 1993.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0060">
+                     <ce:label>[12]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Smith V. A. and Braun J. Demand-Controlled Ventilation Assessment. Technical report P-500-03-096-A8. October 2003.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0065">
+                     <ce:label>[13]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Mercer K.B. and Braun J. E. Evaluation of a Ventilation Heat Pump for Small Commercial BuildingsA. SHRAE Transactions: Symposia. 2005. 890-900.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0070">
+                     <ce:label>[14]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Kang T. S, MaclaineCross I. L. High performance solid desiccant open cooling cycl.esJ. Solar Energy Engineering 1989; 111:176-183.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bib0075">
+                     <ce:label>[15]</ce:label>
+                     <ce:other-ref>
+                        <ce:textref>Leersum J. An analytical examination of three open cycle cooling systemsJ. Solar Energy Engineering1984; 106: 312-321.</ce:textref>
+                     </ce:other-ref>
+                  </ce:bib-reference>
+               </ce:bibliography-sec>
+            </ce:bibliography>
+         </tail>
+      </article>
+   </xocs:serial-item></xocs:doc></originalText></full-text-retrieval-response>

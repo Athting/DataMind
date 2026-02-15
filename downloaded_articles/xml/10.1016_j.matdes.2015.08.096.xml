@@ -1,0 +1,2578 @@
+<full-text-retrieval-response xmlns="http://www.elsevier.com/xml/svapi/article/dtd" xmlns:bk="http://www.elsevier.com/xml/bk/dtd" xmlns:cals="http://www.elsevier.com/xml/common/cals/dtd" xmlns:ce="http://www.elsevier.com/xml/common/dtd" xmlns:ja="http://www.elsevier.com/xml/ja/dtd" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:sa="http://www.elsevier.com/xml/common/struct-aff/dtd" xmlns:sb="http://www.elsevier.com/xml/common/struct-bib/dtd" xmlns:tb="http://www.elsevier.com/xml/common/table/dtd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xocs="http://www.elsevier.com/xml/xocs/dtd" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><coredata><prism:url>https://api.elsevier.com/content/article/pii/S0264127515303452</prism:url><dc:identifier>doi:10.1016/j.matdes.2015.08.096</dc:identifier><eid>1-s2.0-S0264127515303452</eid><prism:doi>10.1016/j.matdes.2015.08.096</prism:doi><pii>S0264-1275(15)30345-2</pii><dc:title>Influence of PCA on thermoelectric properties and hardness of nanostructured Ba–Cu–Si clathrates </dc:title><prism:publicationName>Materials &amp; Design</prism:publicationName><prism:aggregationType>Journal</prism:aggregationType><pubType>fla</pubType><prism:issn>02641275</prism:issn><prism:volume>87</prism:volume><prism:startingPage>883</prism:startingPage><prism:endingPage>890</prism:endingPage><prism:pageRange>883-890</prism:pageRange><dc:format>text/xml</dc:format><prism:coverDate>2015-12-15</prism:coverDate><prism:coverDisplayDate>15 December 2015</prism:coverDisplayDate><prism:copyright>Copyright © 2015 Published by Elsevier Ltd.</prism:copyright><prism:publisher>Published by Elsevier Ltd.</prism:publisher><dc:creator>Zolriasatein, A.</dc:creator><dc:creator>Yan, X.</dc:creator><dc:creator>Bauer, E.</dc:creator><dc:creator>Rogl, P.</dc:creator><dc:creator>Shokuhfar, A.</dc:creator><dc:creator>Paschen, S.</dc:creator><dc:description>
+                  Nanostructuring has been considered an effective approach to enhance the thermoelectric (TE) performance of materials by reducing their lattice thermal conductivity. In the present study, we show the influence of a process control agent (PCA) for ball milling, Stearic acid (SA), on the nano- and microstructure and thermoelectric properties of type-I clathrates in the Ba–Cu–Si system, which are promising candidates for TE applications. The SA effectively reduces cold welding and prevents particle agglomeration during ball milling. Consequently, it increases the powder yield and the milling efficiency. Smaller grain/crystallite sizes are obtained in the as-milled powders than without SA. Importantly, the SA forms nano-layers around the clathrate particles, which inhibit the grain growth during the hot pressing process used for powder compaction. Therefore, smaller grain sizes are also obtained in the hot-pressed samples. They show increased hardness and reduced thermal conductivity but also increased electrical resistivity. However, as the phonon transport is more strongly degraded than the charge transport, we observe 15% enhancement in the dimensionless thermoelectric figure of merit ZT by adding the PCA.
+               </dc:description><openaccess>1</openaccess><openaccessArticle>true</openaccessArticle><openaccessType>Full</openaccessType><openArchiveArticle>false</openArchiveArticle><openaccessSponsorName/><openaccessSponsorType>Author</openaccessSponsorType><openaccessUserLicense>http://creativecommons.org/licenses/by/4.0/</openaccessUserLicense><dcterms:subject>Nanostructured materials</dcterms:subject><dcterms:subject>Clathrates</dcterms:subject><dcterms:subject>Mechanical milling</dcterms:subject><dcterms:subject>Thermoelectric properties</dcterms:subject><dcterms:subject>Hardness</dcterms:subject><dcterms:subject>Microstructure</dcterms:subject><link href="https://api.elsevier.com/content/article/pii/S0264127515303452" rel="self"/><link href="https://www.sciencedirect.com/science/article/pii/S0264127515303452" rel="scidir"/></coredata><objects><object ref="fx1" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="125" size="18467">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-fx1.sml?httpAccept=%2A%2F%2A</object><object ref="gr1" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="172" height="164" size="17241">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr1.sml?httpAccept=%2A%2F%2A</object><object ref="gr10" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="65" size="9560">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr10.sml?httpAccept=%2A%2F%2A</object><object ref="gr11" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="99" size="10507">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr11.sml?httpAccept=%2A%2F%2A</object><object ref="gr2" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="121" size="13726">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr2.sml?httpAccept=%2A%2F%2A</object><object ref="gr3" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="178" height="164" size="13965">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr3.sml?httpAccept=%2A%2F%2A</object><object ref="gr4" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="158" size="38453">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr4.sml?httpAccept=%2A%2F%2A</object><object ref="gr5" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="213" height="164" size="27657">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr5.sml?httpAccept=%2A%2F%2A</object><object ref="gr6" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="115" size="24432">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr6.sml?httpAccept=%2A%2F%2A</object><object ref="gr7" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="162" size="24304">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr7.sml?httpAccept=%2A%2F%2A</object><object ref="gr8" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="98" size="9713">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr8.sml?httpAccept=%2A%2F%2A</object><object ref="gr9" category="thumbnail" type="IMAGE-THUMBNAIL" multimediatype="GIF image file" mimetype="image/gif" width="219" height="65" size="10471">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr9.sml?httpAccept=%2A%2F%2A</object><object ref="fx1" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="351" height="200" size="26492">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-fx1.jpg?httpAccept=%2A%2F%2A</object><object ref="gr1" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="358" height="342" size="31555">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr1.jpg?httpAccept=%2A%2F%2A</object><object ref="gr10" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="713" height="212" size="39135">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr10.jpg?httpAccept=%2A%2F%2A</object><object ref="gr11" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="625" height="282" size="37012">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr11.jpg?httpAccept=%2A%2F%2A</object><object ref="gr2" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="624" height="344" size="49259">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr2.jpg?httpAccept=%2A%2F%2A</object><object ref="gr3" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="358" height="329" size="30482">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr3.jpg?httpAccept=%2A%2F%2A</object><object ref="gr4" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="625" height="452" size="110168">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr4.jpg?httpAccept=%2A%2F%2A</object><object ref="gr5" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="625" height="480" size="60303">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr5.jpg?httpAccept=%2A%2F%2A</object><object ref="gr6" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="714" height="375" size="98990">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr6.jpg?httpAccept=%2A%2F%2A</object><object ref="gr7" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="358" height="265" size="38514">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr7.jpg?httpAccept=%2A%2F%2A</object><object ref="gr8" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="625" height="279" size="31403">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr8.jpg?httpAccept=%2A%2F%2A</object><object ref="gr9" category="standard" type="IMAGE-DOWNSAMPLED" multimediatype="JPEG image file" mimetype="image/jpeg" width="712" height="210" size="45319">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-gr9.jpg?httpAccept=%2A%2F%2A</object><object ref="si1" category="thumbnail" type="ALTIMG" multimediatype="GIF image file" mimetype="image/gif" width="59" height="29" size="1059">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-si1.gif?httpAccept=%2A%2F%2A</object><object ref="am" category="standard" type="AAM-PDF" multimediatype="Acrobat PDF file" mimetype="application/pdf" size="1024319">https://api.elsevier.com/content/object/eid/1-s2.0-S0264127515303452-am.pdf?httpAccept=%2A%2F%2A</object></objects><scopus-id>84944256973</scopus-id><scopus-eid>2-s2.0-84944256973</scopus-eid><link href="https://api.elsevier.com/content/abstract/scopus_id/84944256973" rel="abstract"/><originalText><xocs:doc xsi:schemaLocation="http://www.elsevier.com/xml/xocs/dtd http://null/schema/dtds/document/fulltext/xcr/xocs-article.xsd"><xocs:meta xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <xocs:content-family>serial</xocs:content-family>
+      <xocs:content-type>JL</xocs:content-type>
+      <xocs:cid>313059</xocs:cid>
+      <xocs:ssids>
+         <xocs:ssid type="alllist">291210</xocs:ssid>
+         <xocs:ssid type="subj">291777</xocs:ssid>
+         <xocs:ssid type="subj">291884</xocs:ssid>
+         <xocs:ssid type="content">31</xocs:ssid>
+         <xocs:ssid type="oa">90</xocs:ssid>
+      </xocs:ssids>
+      <xocs:srctitle>Materials &amp; Design</xocs:srctitle>
+      <xocs:normalized-srctitle>MATERIALSDESIGN</xocs:normalized-srctitle>
+      <xocs:orig-load-date yyyymmdd="20150822">2015-08-22</xocs:orig-load-date>
+      <xocs:available-online-date yyyymmdd="20150822">2015-08-22</xocs:available-online-date>
+      <xocs:vor-load-date yyyymmdd="20150901">2015-09-01</xocs:vor-load-date>
+      <xocs:vor-available-online-date yyyymmdd="20150901">2015-09-01</xocs:vor-available-online-date>
+      <xocs:ew-transaction-id>2015-11-04T21:33:23</xocs:ew-transaction-id>
+      <xocs:eid>1-s2.0-S0264127515303452</xocs:eid>
+      <xocs:pii-formatted>S0264-1275(15)30345-2</xocs:pii-formatted>
+      <xocs:pii-unformatted>S0264127515303452</xocs:pii-unformatted>
+      <xocs:doi>10.1016/j.matdes.2015.08.096</xocs:doi>
+      <xocs:item-stage>S300</xocs:item-stage>
+      <xocs:item-version-number>S300.1</xocs:item-version-number>
+      <xocs:item-weight>FULL-TEXT</xocs:item-weight>
+      <xocs:hub-eid>1-s2.0-S0264127515X00207</xocs:hub-eid>
+      <xocs:timestamp yyyymmdd="20240229">2024-02-29T06:16:16.438738Z</xocs:timestamp>
+      <xocs:dco>0</xocs:dco>
+      <xocs:tomb>0</xocs:tomb>
+      <xocs:date-search-begin>20151215</xocs:date-search-begin>
+      <xocs:year-nav>2015</xocs:year-nav>
+      <xocs:indexeddate epoch="1440255454">2015-08-22T14:57:34.796962Z</xocs:indexeddate>
+      <xocs:articleinfo>absattachment articleinfo articletitlenorm authfirstinitialnorm authfirstsurnamenorm cid cids contenttype copyright crossmark dateloaded dateloadedtxt datesearch datesort dateupdated dco docsubtype doctype doi eid ewtransactionid fundingbodyid hubeid indexeddate issn issnnorm itemstage itemtransactionid itemweight oauserlicense openaccess openarchive pg pgfirst pglast pii piinorm pubdatestart pubdatetxt pubyr sortorder sponsoredaccesstype srctitle srctitlenorm srctype ssids alllist content oa subj subheadings suppl tomb volfirst volissue volumelist webpdf webpdfpagecount yearnav figure body mmlmath acknowledge affil articletitle auth authfirstini authfull authkeywords authlast grantnumber grantsponsor grantsponsorid highlightsabst orcid primabst ref specialabst</xocs:articleinfo>
+      <xocs:issns>
+         <xocs:issn-primary-formatted>0264-1275</xocs:issn-primary-formatted>
+         <xocs:issn-primary-unformatted>02641275</xocs:issn-primary-unformatted>
+      </xocs:issns>
+      <xocs:sponsored-access-type>UNLIMITED</xocs:sponsored-access-type>
+      <xocs:funding-body-id>NONE</xocs:funding-body-id>
+      <xocs:crossmark is-crossmark="1">true</xocs:crossmark>
+      <xocs:vol-first>87</xocs:vol-first>
+      <xocs:volume-list>
+         <xocs:volume>87</xocs:volume>
+      </xocs:volume-list>
+      <xocs:suppl>C</xocs:suppl>
+      <xocs:vol-iss-suppl-text>Volume 87</xocs:vol-iss-suppl-text>
+      <xocs:sort-order>101</xocs:sort-order>
+      <xocs:first-fp>883</xocs:first-fp>
+      <xocs:last-lp>890</xocs:last-lp>
+      <xocs:pages>
+         <xocs:first-page>883</xocs:first-page>
+         <xocs:last-page>890</xocs:last-page>
+      </xocs:pages>
+      <xocs:cover-date-orig>
+         <xocs:start-date>20151215</xocs:start-date>
+      </xocs:cover-date-orig>
+      <xocs:cover-date-text>15 December 2015</xocs:cover-date-text>
+      <xocs:cover-date-start>2015-12-15</xocs:cover-date-start>
+      <xocs:cover-date-year>2015</xocs:cover-date-year>
+      <xocs:document-type>article</xocs:document-type>
+      <xocs:document-subtype>fla</xocs:document-subtype>
+      <xocs:copyright-line>Copyright © 2015 Published by Elsevier Ltd.</xocs:copyright-line>
+      <xocs:normalized-article-title>INFLUENCEPCATHERMOELECTRICPROPERTIESHARDNESSNANOSTRUCTUREDBACUSICLATHRATES</xocs:normalized-article-title>
+      <xocs:normalized-first-auth-surname>ZOLRIASATEIN</xocs:normalized-first-auth-surname>
+      <xocs:normalized-first-auth-initial>A</xocs:normalized-first-auth-initial>
+      <xocs:item-toc>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>1</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Introduction</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>2</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Experimental</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Sample preparation</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Characterization and structural analysis</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.3</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Hardness and density</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>2.4</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Physical property measurements</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>3</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Results and discussion</xocs:item-toc-section-title>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.1</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Powder yield</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.2</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Phase and structure characterization</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.3</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Microstructure characterization</xocs:item-toc-section-title>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.3.1</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Microstructure of milled powders</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.3.2</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Microstructure of bulk samples</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.4</xocs:item-toc-label>
+               <xocs:item-toc-section-title>Hardness and density</xocs:item-toc-section-title>
+            </xocs:item-toc-entry>
+            <xocs:item-toc-entry ref-elem="ce:sections">
+               <xocs:item-toc-label>3.5</xocs:item-toc-label>
+               <xocs:item-toc-section-title>TE properties</xocs:item-toc-section-title>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.5.1</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Electrical properties</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.5.2</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Thermal conductivity</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+               <xocs:item-toc-entry ref-elem="ce:sections">
+                  <xocs:item-toc-label>3.5.3</xocs:item-toc-label>
+                  <xocs:item-toc-section-title>Figure of merit (<ce:italic>ZT</ce:italic>)</xocs:item-toc-section-title>
+               </xocs:item-toc-entry>
+            </xocs:item-toc-entry>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:sections">
+            <xocs:item-toc-label>4</xocs:item-toc-label>
+            <xocs:item-toc-section-title>Conclusions</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:acknowledgment">
+            <xocs:item-toc-section-title>Acknowledgments</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+         <xocs:item-toc-entry ref-elem="ce:bibliography">
+            <xocs:item-toc-section-title>References</xocs:item-toc-section-title>
+         </xocs:item-toc-entry>
+      </xocs:item-toc>
+      <xocs:references>
+         <xocs:ref-info refid="rf0005">
+            <xocs:ref-normalized-surname>URBAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2004</xocs:ref-pub-year>
+            <xocs:ref-first-fp>143</xocs:ref-first-fp>
+            <xocs:ref-last-lp>150</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0010">
+            <xocs:ref-normalized-surname>BELINFERRE</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>E</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>BASICSTHERMODYNAMICSPHASETRANSITIONSINCOMPLEXINTERMETALLICS</xocs:ref-normalized-srctitle>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0155">
+            <xocs:ref-normalized-surname>PASCHEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>365</xocs:ref-first-fp>
+            <xocs:ref-last-lp>384</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>COMPLEXMETALLICALLOYSFUNDAMENTALAPPLICATIONS</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>RECENTPROGRESSINDEVELOPMENTTHERMOELECTRICMATERIALSCOMPLEXCRYSTALSTRUCTURES</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0160">
+            <xocs:ref-normalized-surname>PASCHEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>MECHANICALPROPERTIESCOMPLEXINTERMETALLICS</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>THERMOELECTRICMATERIALS</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0165">
+            <xocs:ref-normalized-surname>NOLAS</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>G</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0030">
+            <xocs:ref-normalized-surname>YAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>165127</xocs:ref-first-fp>
+            <xocs:ref-last-lp>165137</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>X</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0035">
+            <xocs:ref-normalized-surname>ROUDEBUSH</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1176</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1185</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0040">
+            <xocs:ref-normalized-surname>TSUJII</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1293</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1303</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>N</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0045">
+            <xocs:ref-normalized-surname>ROUDEBUSH</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>102</xocs:ref-first-fp>
+            <xocs:ref-last-lp>108</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0050">
+            <xocs:ref-normalized-surname>ANNO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>94</xocs:ref-first-fp>
+            <xocs:ref-last-lp>104</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>H</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0055">
+            <xocs:ref-normalized-surname>LIU</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>271</xocs:ref-first-fp>
+            <xocs:ref-last-lp>276</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>L</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0060">
+            <xocs:ref-normalized-surname>YAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1634</xocs:ref-first-fp>
+            <xocs:ref-last-lp>1639</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>X</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0065">
+            <xocs:ref-normalized-surname>ALAM</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>190</xocs:ref-first-fp>
+            <xocs:ref-last-lp>212</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>H</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0070">
+            <xocs:ref-normalized-surname>LAN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>357</xocs:ref-first-fp>
+            <xocs:ref-last-lp>376</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>Y</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0075">
+            <xocs:ref-normalized-surname>CHEN</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>535</xocs:ref-first-fp>
+            <xocs:ref-last-lp>549</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>Z</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0170">
+            <xocs:ref-normalized-surname>DATTA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-normalized-initial>A</xocs:ref-normalized-initial>
+            <xocs:ref-normalized-srctitle>CRCHANDBOOKTHERMOELECTRICSENERGYHARVESTINGMATERIALSPREPARATIONCHARACTERIZATION</xocs:ref-normalized-srctitle>
+            <xocs:ref-normalized-article-title>BOTTOMUPAPPROACHBULKTHERMOELECTRICMATERIALSNANOSCALEDOMAINSCHAPTER14</xocs:ref-normalized-article-title>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0085">
+            <xocs:ref-normalized-surname>SURYANARAYANA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2001</xocs:ref-pub-year>
+            <xocs:ref-first-fp>1</xocs:ref-first-fp>
+            <xocs:ref-last-lp>184</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0090">
+            <xocs:ref-normalized-surname>SON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>168</xocs:ref-first-fp>
+            <xocs:ref-last-lp>174</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>J</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0095">
+            <xocs:ref-normalized-surname>KATSUYAMA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>99</xocs:ref-first-fp>
+            <xocs:ref-last-lp>103</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0100">
+            <xocs:ref-normalized-surname>SATO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2014</xocs:ref-pub-year>
+            <xocs:ref-first-fp>455</xocs:ref-first-fp>
+            <xocs:ref-last-lp>459</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>N</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0105">
+            <xocs:ref-normalized-surname>KUO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2010</xocs:ref-pub-year>
+            <xocs:ref-first-fp>687</xocs:ref-first-fp>
+            <xocs:ref-last-lp>690</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0110">
+            <xocs:ref-normalized-surname>ZHANG</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>183</xocs:ref-first-fp>
+            <xocs:ref-last-lp>189</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>Q</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0115">
+            <xocs:ref-normalized-surname>LU</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>1999</xocs:ref-pub-year>
+            <xocs:ref-first-fp>279</xocs:ref-first-fp>
+            <xocs:ref-last-lp>283</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>L</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0120">
+            <xocs:ref-normalized-surname>MACHIO</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2011</xocs:ref-pub-year>
+            <xocs:ref-first-fp>149</xocs:ref-first-fp>
+            <xocs:ref-last-lp>153</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0125">
+            <xocs:ref-normalized-surname>KULBACHINSKII</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2012</xocs:ref-pub-year>
+            <xocs:ref-first-fp>64</xocs:ref-first-fp>
+            <xocs:ref-last-lp>70</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>V</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0130">
+            <xocs:ref-normalized-surname>JAW</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2001</xocs:ref-pub-year>
+            <xocs:ref-first-fp>165</xocs:ref-first-fp>
+            <xocs:ref-last-lp>168</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>K</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0135">
+            <xocs:ref-normalized-surname>KLEINER</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>362</xocs:ref-first-fp>
+            <xocs:ref-last-lp>366</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>S</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0175">
+            <xocs:ref-normalized-surname>SAADA</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2005</xocs:ref-pub-year>
+            <xocs:ref-first-fp>146</xocs:ref-first-fp>
+            <xocs:ref-last-lp>149</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>G</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0140">
+            <xocs:ref-normalized-surname>NANDIHALLI</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2013</xocs:ref-pub-year>
+            <xocs:ref-first-fp>25</xocs:ref-first-fp>
+            <xocs:ref-last-lp>30</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>N</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0145">
+            <xocs:ref-normalized-surname>CONDRON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2006</xocs:ref-pub-year>
+            <xocs:ref-first-fp>4939</xocs:ref-first-fp>
+            <xocs:ref-last-lp>4945</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+         <xocs:ref-info refid="rf0150">
+            <xocs:ref-normalized-surname>CONDRON</xocs:ref-normalized-surname>
+            <xocs:ref-pub-year>2008</xocs:ref-pub-year>
+            <xocs:ref-first-fp>8204</xocs:ref-first-fp>
+            <xocs:ref-last-lp>8212</xocs:ref-last-lp>
+            <xocs:ref-normalized-initial>C</xocs:ref-normalized-initial>
+         </xocs:ref-info>
+      </xocs:references>
+      <xocs:refkeys>
+         <xocs:refkey3>ZOLRIASATEINX2015X883</xocs:refkey3>
+         <xocs:refkey4lp>ZOLRIASATEINX2015X883X890</xocs:refkey4lp>
+         <xocs:refkey4ai>ZOLRIASATEINX2015X883XA</xocs:refkey4ai>
+         <xocs:refkey5>ZOLRIASATEINX2015X883X890XA</xocs:refkey5>
+      </xocs:refkeys>
+      <xocs:open-access>
+         <xocs:oa-article-status is-open-access="1" is-open-archive="0">Full</xocs:oa-article-status>
+         <xocs:oa-access-effective-date>2015-08-25T09:13:03Z</xocs:oa-access-effective-date>
+         <xocs:oa-sponsor>
+            <xocs:oa-sponsor-type>Author</xocs:oa-sponsor-type>
+         </xocs:oa-sponsor>
+         <xocs:oa-user-license>http://creativecommons.org/licenses/by/4.0/</xocs:oa-user-license>
+      </xocs:open-access>
+      <xocs:self-archiving>
+         <xocs:sa-embargo-status>UnderEmbargo</xocs:sa-embargo-status>
+         <xocs:sa-start-date>2017-09-01T00:00:00Z</xocs:sa-start-date>
+         <xocs:sa-user-license>http://creativecommons.org/licenses/by-nc-nd/4.0/</xocs:sa-user-license>
+      </xocs:self-archiving>
+      <xocs:attachment-metadata-doc>
+         <xocs:attachment-set-type>item</xocs:attachment-set-type>
+         <xocs:pii-formatted>S0264-1275(15)30345-2</xocs:pii-formatted>
+         <xocs:pii-unformatted>S0264127515303452</xocs:pii-unformatted>
+         <xocs:eid>1-s2.0-S0264127515303452</xocs:eid>
+         <xocs:doi>10.1016/j.matdes.2015.08.096</xocs:doi>
+         <xocs:cid>313059</xocs:cid>
+         <xocs:timestamp>2024-02-29T06:16:16.438738Z</xocs:timestamp>
+         <xocs:cover-date-start>2015-12-15</xocs:cover-date-start>
+         <xocs:sponsored-access-type>UNLIMITED</xocs:sponsored-access-type>
+         <xocs:funding-body-id>NONE</xocs:funding-body-id>
+         <xocs:attachments>
+            <xocs:web-pdf>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-main.pdf</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/MAIN/application/pdf/c4b6796d9229a71b3dfedde9c7d4bf78/main.pdf</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/MAIN/application/pdf/c4b6796d9229a71b3dfedde9c7d4bf78/main.pdf</xocs:ucs-locator>
+               <xocs:filename>main.pdf</xocs:filename>
+               <xocs:extension>pdf</xocs:extension>
+               <xocs:pdf-optimized>true</xocs:pdf-optimized>
+               <xocs:filesize>1836172</xocs:filesize>
+               <xocs:web-pdf-purpose>MAIN</xocs:web-pdf-purpose>
+               <xocs:web-pdf-page-count>8</xocs:web-pdf-page-count>
+               <xocs:web-pdf-images>
+                  <xocs:web-pdf-image>
+                     <xocs:attachment-eid>1-s2.0-S0264127515303452-main_1.png</xocs:attachment-eid>
+                     <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/PREVIEW/image/png/a7e6c45868e3ce0d9e9719d52bb78cf9/main_1.png</xocs:ucs-locator>
+                     <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/PREVIEW/image/png/a7e6c45868e3ce0d9e9719d52bb78cf9/main_1.png</xocs:ucs-locator>
+                     <xocs:filename>main_1.png</xocs:filename>
+                     <xocs:extension>png</xocs:extension>
+                     <xocs:filesize>59136</xocs:filesize>
+                     <xocs:pixel-height>849</xocs:pixel-height>
+                     <xocs:pixel-width>656</xocs:pixel-width>
+                     <xocs:attachment-type>IMAGE-WEB-PDF</xocs:attachment-type>
+                     <xocs:pdf-page-num>1</xocs:pdf-page-num>
+                  </xocs:web-pdf-image>
+               </xocs:web-pdf-images>
+            </xocs:web-pdf>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-fx1.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/fx1/THUMBNAIL/image/gif/68eab92113a64ac1ac9d550f2a2cae0a/fx1.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/fx1/THUMBNAIL/image/gif/68eab92113a64ac1ac9d550f2a2cae0a/fx1.sml</xocs:ucs-locator>
+               <xocs:file-basename>fx1</xocs:file-basename>
+               <xocs:abstract-attachment>true</xocs:abstract-attachment>
+               <xocs:filename>fx1.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>18467</xocs:filesize>
+               <xocs:pixel-height>125</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr1.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr1/THUMBNAIL/image/gif/ed1bb72b9df9e309fdfc37b7a2272bc3/gr1.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr1/THUMBNAIL/image/gif/ed1bb72b9df9e309fdfc37b7a2272bc3/gr1.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>17241</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>172</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr10.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr10/THUMBNAIL/image/gif/69c9a105e484ad9d6c44523b16a41260/gr10.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr10/THUMBNAIL/image/gif/69c9a105e484ad9d6c44523b16a41260/gr10.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr10</xocs:file-basename>
+               <xocs:filename>gr10.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>9560</xocs:filesize>
+               <xocs:pixel-height>65</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr11.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr11/THUMBNAIL/image/gif/32689a359d5a788c9f528c6084bf0a82/gr11.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr11/THUMBNAIL/image/gif/32689a359d5a788c9f528c6084bf0a82/gr11.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr11</xocs:file-basename>
+               <xocs:filename>gr11.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>10507</xocs:filesize>
+               <xocs:pixel-height>99</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr2.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr2/THUMBNAIL/image/gif/dd1ddb561bc44d219317bab5a15eba12/gr2.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr2/THUMBNAIL/image/gif/dd1ddb561bc44d219317bab5a15eba12/gr2.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>13726</xocs:filesize>
+               <xocs:pixel-height>121</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr3.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr3/THUMBNAIL/image/gif/0e3697c61ee3c16d1bc49ac9ba727a4d/gr3.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr3/THUMBNAIL/image/gif/0e3697c61ee3c16d1bc49ac9ba727a4d/gr3.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr3</xocs:file-basename>
+               <xocs:filename>gr3.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>13965</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>178</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr4.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr4/THUMBNAIL/image/gif/5806c1e03d5b295aade0716638b84c32/gr4.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr4/THUMBNAIL/image/gif/5806c1e03d5b295aade0716638b84c32/gr4.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr4</xocs:file-basename>
+               <xocs:filename>gr4.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>38453</xocs:filesize>
+               <xocs:pixel-height>158</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr5.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr5/THUMBNAIL/image/gif/08e24e6f47200531957479efad224181/gr5.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr5/THUMBNAIL/image/gif/08e24e6f47200531957479efad224181/gr5.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr5</xocs:file-basename>
+               <xocs:filename>gr5.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>27657</xocs:filesize>
+               <xocs:pixel-height>164</xocs:pixel-height>
+               <xocs:pixel-width>213</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr6.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr6/THUMBNAIL/image/gif/779df84cf2967d449dde3a2dacb6066b/gr6.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr6/THUMBNAIL/image/gif/779df84cf2967d449dde3a2dacb6066b/gr6.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr6</xocs:file-basename>
+               <xocs:filename>gr6.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>24432</xocs:filesize>
+               <xocs:pixel-height>115</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr7.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr7/THUMBNAIL/image/gif/0ecbc29a4fe8571e2a6313b78afd125f/gr7.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr7/THUMBNAIL/image/gif/0ecbc29a4fe8571e2a6313b78afd125f/gr7.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr7</xocs:file-basename>
+               <xocs:filename>gr7.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>24304</xocs:filesize>
+               <xocs:pixel-height>162</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr8.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr8/THUMBNAIL/image/gif/d428d6ff2f595186ad900eace8196722/gr8.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr8/THUMBNAIL/image/gif/d428d6ff2f595186ad900eace8196722/gr8.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr8</xocs:file-basename>
+               <xocs:filename>gr8.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>9713</xocs:filesize>
+               <xocs:pixel-height>98</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr9.sml</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr9/THUMBNAIL/image/gif/caba399f45cfb5269bc93dc14c58ee51/gr9.sml</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr9/THUMBNAIL/image/gif/caba399f45cfb5269bc93dc14c58ee51/gr9.sml</xocs:ucs-locator>
+               <xocs:file-basename>gr9</xocs:file-basename>
+               <xocs:filename>gr9.sml</xocs:filename>
+               <xocs:extension>sml</xocs:extension>
+               <xocs:filesize>10471</xocs:filesize>
+               <xocs:pixel-height>65</xocs:pixel-height>
+               <xocs:pixel-width>219</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-THUMBNAIL</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-fx1.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/fx1/DOWNSAMPLED/image/jpeg/6a9726e97c5936989fc5cc72152546fb/fx1.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/fx1/DOWNSAMPLED/image/jpeg/6a9726e97c5936989fc5cc72152546fb/fx1.jpg</xocs:ucs-locator>
+               <xocs:file-basename>fx1</xocs:file-basename>
+               <xocs:abstract-attachment>true</xocs:abstract-attachment>
+               <xocs:filename>fx1.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>26492</xocs:filesize>
+               <xocs:pixel-height>200</xocs:pixel-height>
+               <xocs:pixel-width>351</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr1.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr1/DOWNSAMPLED/image/jpeg/89497fd65e85a33e1f12cde144bb4179/gr1.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr1/DOWNSAMPLED/image/jpeg/89497fd65e85a33e1f12cde144bb4179/gr1.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr1</xocs:file-basename>
+               <xocs:filename>gr1.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>31555</xocs:filesize>
+               <xocs:pixel-height>342</xocs:pixel-height>
+               <xocs:pixel-width>358</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr10.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr10/DOWNSAMPLED/image/jpeg/d62cd6a21de76dbb956b4e130c391267/gr10.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr10/DOWNSAMPLED/image/jpeg/d62cd6a21de76dbb956b4e130c391267/gr10.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr10</xocs:file-basename>
+               <xocs:filename>gr10.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>39135</xocs:filesize>
+               <xocs:pixel-height>212</xocs:pixel-height>
+               <xocs:pixel-width>713</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr11.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr11/DOWNSAMPLED/image/jpeg/34cfbf466e833e324e9ccdea9d6a2699/gr11.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr11/DOWNSAMPLED/image/jpeg/34cfbf466e833e324e9ccdea9d6a2699/gr11.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr11</xocs:file-basename>
+               <xocs:filename>gr11.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>37012</xocs:filesize>
+               <xocs:pixel-height>282</xocs:pixel-height>
+               <xocs:pixel-width>625</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr2.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr2/DOWNSAMPLED/image/jpeg/5982eb3b5a3eb1440e2afd051aa35859/gr2.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr2/DOWNSAMPLED/image/jpeg/5982eb3b5a3eb1440e2afd051aa35859/gr2.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr2</xocs:file-basename>
+               <xocs:filename>gr2.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>49259</xocs:filesize>
+               <xocs:pixel-height>344</xocs:pixel-height>
+               <xocs:pixel-width>624</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr3.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr3/DOWNSAMPLED/image/jpeg/c55cbb2b6c0c8e29929df8de2721e083/gr3.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr3/DOWNSAMPLED/image/jpeg/c55cbb2b6c0c8e29929df8de2721e083/gr3.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr3</xocs:file-basename>
+               <xocs:filename>gr3.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>30482</xocs:filesize>
+               <xocs:pixel-height>329</xocs:pixel-height>
+               <xocs:pixel-width>358</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr4.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr4/DOWNSAMPLED/image/jpeg/a778463137ab4c424852b65db2051060/gr4.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr4/DOWNSAMPLED/image/jpeg/a778463137ab4c424852b65db2051060/gr4.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr4</xocs:file-basename>
+               <xocs:filename>gr4.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>110168</xocs:filesize>
+               <xocs:pixel-height>452</xocs:pixel-height>
+               <xocs:pixel-width>625</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr5.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr5/DOWNSAMPLED/image/jpeg/fca0034cf7aea2cced324ef42336c02d/gr5.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr5/DOWNSAMPLED/image/jpeg/fca0034cf7aea2cced324ef42336c02d/gr5.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr5</xocs:file-basename>
+               <xocs:filename>gr5.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>60303</xocs:filesize>
+               <xocs:pixel-height>480</xocs:pixel-height>
+               <xocs:pixel-width>625</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr6.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr6/DOWNSAMPLED/image/jpeg/fb0580df2168555b9f0103e85e055ca7/gr6.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr6/DOWNSAMPLED/image/jpeg/fb0580df2168555b9f0103e85e055ca7/gr6.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr6</xocs:file-basename>
+               <xocs:filename>gr6.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>98990</xocs:filesize>
+               <xocs:pixel-height>375</xocs:pixel-height>
+               <xocs:pixel-width>714</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr7.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr7/DOWNSAMPLED/image/jpeg/98aa119c1dbf7ffc6473e7d09536f017/gr7.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr7/DOWNSAMPLED/image/jpeg/98aa119c1dbf7ffc6473e7d09536f017/gr7.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr7</xocs:file-basename>
+               <xocs:filename>gr7.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>38514</xocs:filesize>
+               <xocs:pixel-height>265</xocs:pixel-height>
+               <xocs:pixel-width>358</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr8.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr8/DOWNSAMPLED/image/jpeg/1caaad465b3ffd55ea2a7392fbba87a7/gr8.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr8/DOWNSAMPLED/image/jpeg/1caaad465b3ffd55ea2a7392fbba87a7/gr8.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr8</xocs:file-basename>
+               <xocs:filename>gr8.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>31403</xocs:filesize>
+               <xocs:pixel-height>279</xocs:pixel-height>
+               <xocs:pixel-width>625</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-gr9.jpg</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/gr9/DOWNSAMPLED/image/jpeg/97abbffb50e558c430158a2a0c7c833d/gr9.jpg</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/gr9/DOWNSAMPLED/image/jpeg/97abbffb50e558c430158a2a0c7c833d/gr9.jpg</xocs:ucs-locator>
+               <xocs:file-basename>gr9</xocs:file-basename>
+               <xocs:filename>gr9.jpg</xocs:filename>
+               <xocs:extension>jpg</xocs:extension>
+               <xocs:filesize>45319</xocs:filesize>
+               <xocs:pixel-height>210</xocs:pixel-height>
+               <xocs:pixel-width>712</xocs:pixel-width>
+               <xocs:attachment-type>IMAGE-DOWNSAMPLED</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-si1.gif</xocs:attachment-eid>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/pii:S0264127515303452/STRIPIN/image/gif/acbae04c57c5c223000815bb95cfc087/si1.gif</xocs:ucs-locator>
+               <xocs:ucs-locator>https://s3.amazonaws.com/prod-ucs-content-store-us-east/content/pii:S0264127515303452/STRIPIN/image/gif/acbae04c57c5c223000815bb95cfc087/si1.gif</xocs:ucs-locator>
+               <xocs:file-basename>si1</xocs:file-basename>
+               <xocs:filename>si1.gif</xocs:filename>
+               <xocs:extension>gif</xocs:extension>
+               <xocs:filesize>1059</xocs:filesize>
+               <xocs:pixel-height>29</xocs:pixel-height>
+               <xocs:pixel-width>59</xocs:pixel-width>
+               <xocs:attachment-type>ALTIMG</xocs:attachment-type>
+            </xocs:attachment>
+            <xocs:attachment>
+               <xocs:attachment-eid>1-s2.0-S0264127515303452-am.pdf</xocs:attachment-eid>
+               <xocs:file-basename>am</xocs:file-basename>
+               <xocs:filename>am.pdf</xocs:filename>
+               <xocs:extension>pdf</xocs:extension>
+               <xocs:filesize>1024319</xocs:filesize>
+               <xocs:attachment-type>AAM-PDF</xocs:attachment-type>
+               <xocs:ucs-locator>https://s3-eu-west-1.amazonaws.com/prod-ucs-content-store-eu-west/content/egi:1047W7C6JZD/MAIN/application/pdf/2eb68ed6f5e59bed3911942ee8ab5454/am.pdf</xocs:ucs-locator>
+            </xocs:attachment>
+         </xocs:attachments>
+      </xocs:attachment-metadata-doc>
+   </xocs:meta><xocs:serial-item xmlns:xoe="http://www.elsevier.com/xml/xoe/dtd">
+      <article xmlns="http://www.elsevier.com/xml/ja/dtd" version="5.4" docsubtype="fla" xml:lang="en">
+         <item-info>
+            <jid>JMADE</jid>
+            <aid>504</aid>
+            <ce:pii>S0264-1275(15)30345-2</ce:pii>
+            <ce:doi>10.1016/j.matdes.2015.08.096</ce:doi>
+            <ce:copyright type="unknown" year="2015"/>
+         </item-info>
+         <ce:floats>
+            <ce:figure id="f0010">
+               <ce:label>Fig. 1</ce:label>
+               <ce:caption id="ca0005">
+                  <ce:simple-para id="sp0010" view="all">Powder yield variation with the SA content. Inset: Images of containers and balls after 5<ce:hsp sp="0.25"/>h of milling, for 0 and 3 mass% of SA.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr1" id="lk0005"/>
+            </ce:figure>
+            <ce:figure id="f0015">
+               <ce:label>Fig. 2</ce:label>
+               <ce:caption id="ca0010">
+                  <ce:simple-para id="sp0015" view="all">XRD patterns of (a) as-milled powders with different amounts of SA and (b) the corresponding hot-pressed samples.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr2" id="lk0010"/>
+            </ce:figure>
+            <ce:figure id="f0020">
+               <ce:label>Fig. 3</ce:label>
+               <ce:caption id="ca0015">
+                  <ce:simple-para id="sp0020" view="all">Mean crystallite size versus the SA content for as-milled powders and hot-pressed samples.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr3" id="lk0015"/>
+            </ce:figure>
+            <ce:figure id="f0025">
+               <ce:label>Fig. 4</ce:label>
+               <ce:caption id="ca0020">
+                  <ce:simple-para id="sp0025" view="all">SEM micrographs of powders milled with different amounts of SA: (a) 0 mass% (b) 1 mass% (c) 2 mass% and (d) 3 mass%.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr4" id="lk0020"/>
+            </ce:figure>
+            <ce:figure id="f0030">
+               <ce:label>Fig. 5</ce:label>
+               <ce:caption id="ca0025">
+                  <ce:simple-para id="sp0030" view="all">TEM images of (a), an agglomerated cluster of powders milled without SA; (b), powders milled with 3 mass% of SA; (c) and (d), higher magnifications of (b). SA layers can be seen around nanoparticles as indicated by yellow arrows.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr5" id="lk0025"/>
+            </ce:figure>
+            <ce:figure id="f0035">
+               <ce:label>Fig. 6</ce:label>
+               <ce:caption id="ca0030">
+                  <ce:simple-para id="sp0035" view="all">Microstructure of fractured (top) and polished (bottom) surfaces of hot-pressed samples of different SA content.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr6" id="lk0030"/>
+            </ce:figure>
+            <ce:figure id="f0040">
+               <ce:label>Fig. 7</ce:label>
+               <ce:caption id="ca0035">
+                  <ce:simple-para id="sp0040" view="all">Microstructure of the hot-pressed sample with 3 mass% of SA.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr7" id="lk0035"/>
+            </ce:figure>
+            <ce:figure id="f0045">
+               <ce:label>Fig. 8</ce:label>
+               <ce:caption id="ca0040">
+                  <ce:simple-para id="sp0045" view="all">Effect of the SA content on the relative density (a) and the hardness (b) of the hot-pressed samples.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr8" id="lk0040"/>
+            </ce:figure>
+            <ce:figure id="f0050">
+               <ce:label>Fig. 9</ce:label>
+               <ce:caption id="ca0045">
+                  <ce:simple-para id="sp0050" view="all">Temperature dependent TE properties for hot-pressed samples. (a) Electrical resistivity, (b) Seebeck coefficient, (c) power factor.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr9" id="lk0045"/>
+            </ce:figure>
+            <ce:figure id="f0055">
+               <ce:label>Fig. 10</ce:label>
+               <ce:caption id="ca0050">
+                  <ce:simple-para id="sp0055" view="all">Thermal conductivity as a function of temperature for hot-pressed samples of different SA contents. (a) Total thermal conductivity, (b) electronic contribution and (c) lattice contribution.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr10" id="lk0050"/>
+            </ce:figure>
+            <ce:figure id="f0060">
+               <ce:label>Fig. 11</ce:label>
+               <ce:caption id="ca0055">
+                  <ce:simple-para id="sp0060" view="all">(a) Figure of merit <ce:italic>ZT</ce:italic> as a function of temperature for hot-pressed samples with different SA contents. (b) <ce:italic>ZT</ce:italic> as a function of the SA content at <ce:italic>T</ce:italic>
+                     <ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>450<ce:hsp sp="0.25"/>°C.</ce:simple-para>
+               </ce:caption>
+               <ce:link locator="gr11" id="lk0055"/>
+            </ce:figure>
+         </ce:floats>
+         <head>
+            <ce:title id="ti0005">Influence of PCA on thermoelectric properties and hardness of nanostructured Ba–Cu–Si clathrates</ce:title>
+            <ce:author-group id="ag0005">
+               <ce:author id="au0005">
+                  <ce:given-name>A.</ce:given-name>
+                  <ce:surname>Zolriasatein</ce:surname>
+                  <ce:cross-ref refid="af0005" id="cf0005">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+                  <ce:cross-ref refid="af0010" id="cf0010">
+                     <ce:sup loc="post">b</ce:sup>
+                  </ce:cross-ref>
+               </ce:author>
+               <ce:author id="au0010">
+                  <ce:given-name>X.</ce:given-name>
+                  <ce:surname>Yan</ce:surname>
+                  <ce:cross-ref refid="af0005" id="cf0015">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+                  <ce:cross-ref refid="cr0005" id="cf0020">
+                     <ce:sup loc="post">⁎</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:author id="au0015">
+                  <ce:given-name>E.</ce:given-name>
+                  <ce:surname>Bauer</ce:surname>
+                  <ce:cross-ref refid="af0005" id="cf0025">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+               </ce:author>
+               <ce:author id="au0020">
+                  <ce:given-name>P.</ce:given-name>
+                  <ce:surname>Rogl</ce:surname>
+                  <ce:cross-ref refid="af0015" id="cf0030">
+                     <ce:sup loc="post">c</ce:sup>
+                  </ce:cross-ref>
+               </ce:author>
+               <ce:author id="au0025">
+                  <ce:given-name>A.</ce:given-name>
+                  <ce:surname>Shokuhfar</ce:surname>
+                  <ce:cross-ref refid="af0010" id="cf0035">
+                     <ce:sup loc="post">b</ce:sup>
+                  </ce:cross-ref>
+               </ce:author>
+               <ce:author id="au0030" orcid="0000-0002-3796-0713">
+                  <ce:given-name>S.</ce:given-name>
+                  <ce:surname>Paschen</ce:surname>
+                  <ce:cross-ref refid="af0005" id="cf0040">
+                     <ce:sup loc="post">a</ce:sup>
+                  </ce:cross-ref>
+                  <ce:cross-ref refid="cr0005" id="cf0045">
+                     <ce:sup loc="post">⁎</ce:sup>
+                  </ce:cross-ref>
+                  
+               </ce:author>
+               <ce:affiliation id="af0005">
+                  <ce:label>a</ce:label>
+                  <ce:textfn id="tn0005">Institute of Solid State Physics, Vienna University of Technology, Vienna, Austria</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>Institute of Solid State Physics</sa:organization>
+                     <sa:organization>Vienna University of Technology</sa:organization>
+                     <sa:city>Vienna</sa:city>
+                     <sa:country>Austria</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:affiliation id="af0010">
+                  <ce:label>b</ce:label>
+                  <ce:textfn id="tn0010">Faculty of Materials Science and Engineering, K. N. Toosi University of Technology, Tehran, Iran</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>Faculty of Materials Science and Engineering</sa:organization>
+                     <sa:organization>K. N. Toosi University of Technology</sa:organization>
+                     <sa:state>Tehran</sa:state>
+                     <sa:country>Iran</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:affiliation id="af0015">
+                  <ce:label>c</ce:label>
+                  <ce:textfn id="tn0015">Institute of Physical Chemistry, University of Vienna, Vienna, Austria</ce:textfn>
+                  <sa:affiliation>
+                     <sa:organization>Institute of Physical Chemistry</sa:organization>
+                     <sa:organization>University of Vienna</sa:organization>
+                     <sa:city>Vienna</sa:city>
+                     <sa:country>Austria</sa:country>
+                  </sa:affiliation>
+               </ce:affiliation>
+               <ce:correspondence id="cr0005">
+                  <ce:label>⁎</ce:label>
+                  <ce:text id="tx0005">Corresponding authors at: Wiedner Hauptstr. 8–10, 1040 Vienna, Austria.</ce:text>
+                  <sa:affiliation>
+                     <sa:address-line>Wiedner Hauptstr. 8–10</sa:address-line>
+                     <sa:city>Vienna</sa:city>
+                     <sa:postal-code>1040</sa:postal-code>
+                     <sa:country>Austria</sa:country>
+                  </sa:affiliation>
+               </ce:correspondence>
+            </ce:author-group>
+            <ce:date-received day="10" month="1" year="2015"/>
+            <ce:date-revised day="31" month="3" year="2015"/>
+            <ce:date-accepted day="19" month="8" year="2015"/>
+            <ce:abstract id="ab0005" view="all" class="author"><ce:abstract-sec id="as0005" view="all">
+                  <ce:simple-para id="sp0005" view="all">Nanostructuring has been considered an effective approach to enhance the thermoelectric (TE) performance of materials by reducing their lattice thermal conductivity. In the present study, we show the influence of a process control agent (PCA) for ball milling, Stearic acid (SA), on the nano- and microstructure and thermoelectric properties of type-I clathrates in the Ba–Cu–Si system, which are promising candidates for TE applications. The SA effectively reduces cold welding and prevents particle agglomeration during ball milling. Consequently, it increases the powder yield and the milling efficiency. Smaller grain/crystallite sizes are obtained in the as-milled powders than without SA. Importantly, the SA forms nano-layers around the clathrate particles, which inhibit the grain growth during the hot pressing process used for powder compaction. Therefore, smaller grain sizes are also obtained in the hot-pressed samples. They show increased hardness and reduced thermal conductivity but also increased electrical resistivity. However, as the phonon transport is more strongly degraded than the charge transport, we observe 15% enhancement in the dimensionless thermoelectric figure of merit <ce:italic>ZT</ce:italic> by adding the PCA.</ce:simple-para>
+               </ce:abstract-sec></ce:abstract>
+            <ce:abstract class="graphical" id="ab0010" view="all">
+               <ce:section-title id="st0010">Graphical abstract</ce:section-title>
+               <ce:abstract-sec id="as0010" view="all">
+                  <ce:simple-para id="sp0065" view="all">
+                     <ce:display>
+                        <ce:figure id="f0005">
+                           <ce:link locator="fx1" id="lk0060"/>
+                        </ce:figure>
+                     </ce:display>
+                  </ce:simple-para>
+               </ce:abstract-sec>
+            </ce:abstract>
+            
+            <ce:keywords id="ks0005" view="all" class="keyword">
+               <ce:section-title id="st0020">Keywords</ce:section-title>
+               <ce:keyword id="kw0035">
+                  <ce:text id="tx0010">Nanostructured materials</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0040">
+                  <ce:text id="tx0015">Clathrates</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0045">
+                  <ce:text id="tx0020">Mechanical milling</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0050">
+                  <ce:text id="tx0025">Thermoelectric properties</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0055">
+                  <ce:text id="tx0030">Hardness</ce:text>
+               </ce:keyword>
+               <ce:keyword id="kw0060">
+                  <ce:text id="tx0035">Microstructure</ce:text>
+               </ce:keyword>
+            </ce:keywords>
+         </head>
+         <body view="all">
+            <ce:sections>
+               <ce:section id="s0005" view="all">
+                  <ce:label>1</ce:label>
+                  <ce:section-title id="st0025">Introduction</ce:section-title>
+                  <ce:para id="p0005" view="all">Among intermetallic phases, structurally complex phases referred to as complex metallic alloys (CMA) are recently attracting great attention. CMA possess large unit cells containing tens to hundreds of atoms, high structural complexity and large lattice parameters <ce:cross-refs refid="bb0005 bb0010" id="cf0050">[1,2]</ce:cross-refs>. Intermetallic clathrates are CMA in which heavy elements are located in cavities formed by lighter framework atoms. Their structural features make them promising for thermoelectric (TE) application <ce:cross-ref refid="bb0015" id="cf0055">[3]</ce:cross-ref>.</ce:para>
+                  <ce:para id="p0195" view="all">TE materials can convert temperature into electric field gradients. As such they are candidate materials for power generators that convert heat wasted in numerous processes such as automotive exhaust, industrial processes, or electricity generation back to electricity and thus increase the overall energy efficiency. The efficiency of a TE material is generally benchmarked by its dimensionless thermoelectric figure of merit:<ce:display>
+                        <ce:formula id="fo0005">
+                           <ce:label>(1)</ce:label>
+                           <mml:math altimg="si1.gif" overflow="scroll">
+                              <mml:mi>Z</mml:mi>
+                              <mml:mi>T</mml:mi>
+                              <mml:mo>=</mml:mo>
+                              <mml:mfrac>
+                                 <mml:mrow>
+                                    <mml:msup>
+                                       <mml:mi>S</mml:mi>
+                                       <mml:mn>2</mml:mn>
+                                    </mml:msup>
+                                    <mml:mi>σ</mml:mi>
+                                    <mml:mi>T</mml:mi>
+                                 </mml:mrow>
+                                 <mml:mi>κ</mml:mi>
+                              </mml:mfrac>
+                           </mml:math>
+                        </ce:formula>
+                     </ce:display>where <ce:italic>S</ce:italic> is the Seebeck coefficient, <ce:italic>σ</ce:italic> and <ce:italic>κ</ce:italic> are the electrical and thermal conductivity, respectively, and <ce:italic>T</ce:italic> is the absolute temperature. High performance TE materials require large Seebeck coefficient, high electrical conductivity and low thermal conductivity. Due to the unfavorable correlation between the different quantities it is challenging to optimize <ce:italic>ZT</ce:italic>.</ce:para>
+                  <ce:para id="p0020" view="all">A general strategy in searching for TE materials with high <ce:italic>ZT</ce:italic> is to realize the phonon glass-electron crystal (PGEC) concept. It states that an ideal material possesses the combination of glass-like thermal conductivity and crystal-like electronic properties. In clathrates, rattling of the guest atoms in oversized cavities significantly reduces the lattice thermal conductivity but has only little effect on the charge carrier mobility <ce:cross-ref refid="bb0020" id="cf0060">[4]</ce:cross-ref>.</ce:para>
+                  <ce:para id="p0025" view="all">Intermetallic clathrates are periodic solids in which tetrahedrally bonded atoms form a space-filling framework of cages that enclose guest atoms. They have been classified with respect to the type of cage-forming polyhedra. Further information on the development of inorganic clathrates of different types including their crystal structures, chemical bonding, mechanical properties, TE properties, and strategies for performance enhancement has recently been surveyed <ce:cross-ref refid="bb0025" id="cf0065">[5]</ce:cross-ref>.</ce:para>
+                  <ce:para id="p0030" view="all">Intermetallic type-I clathrates A<ce:inf loc="post">8</ce:inf>E<ce:inf loc="post">46</ce:inf> that contain E<ce:inf loc="post">20</ce:inf> and E<ce:inf loc="post">24</ce:inf> polyhedra are among the most promising compounds for TE applications <ce:cross-ref refid="bb0015" id="cf0070">[3]</ce:cross-ref>. This is particularly true for Ge-based clathrates for which competitive <ce:italic>ZT</ce:italic> values have been reached. Comparably, Si-based clathrates have lower <ce:italic>ZT</ce:italic> but the advantage of lower weight and price <ce:cross-ref refid="bb0030" id="cf0075">[6]</ce:cross-ref>.</ce:para>
+                  <ce:para id="p0035" view="all">During the past several years, extensive theoretical and experimental studies have been performed to optimize and enhance the TE performance of Si-based type-I clathrates. The framework atoms can be substituted by a wide range of elements <ce:cross-refs refid="bb0035 bb0040 bb0045 bb0050 bb0055" id="cf0080">[7–11]</ce:cross-refs>. In our search for Si-based clathrates composed of cheap elements, we have investigated clathrates in the Ba–Cu–Si system <ce:cross-refs refid="bb0030 bb0060" id="cf0085">[6,12]</ce:cross-refs>. We found that the solid solubility of Cu in the clathrate phase ranges from 3.2 to 4.8 per formula unit (Ba<ce:inf loc="post">8</ce:inf>Cu<ce:inf loc="post">
+                        <ce:italic>x</ce:italic>
+                     </ce:inf>Si<ce:inf loc="post">46<ce:hsp sp="0.10"/>−<ce:hsp sp="0.10"/>x</ce:inf>) and the sample with the highest Cu content has the highest <ce:italic>ZT</ce:italic> value <ce:cross-ref refid="bb0030" id="cf0090">[6]</ce:cross-ref>. Thus, here we selected the best composition Ba<ce:inf loc="post">8</ce:inf>Cu<ce:inf loc="post">4.8</ce:inf>Si<ce:inf loc="post">41.2</ce:inf> for further investigations.</ce:para>
+                  <ce:para id="p0040" view="all">A promising strategy to improve the TE performance of a given material is to use nanostructuring <ce:cross-refs refid="bb0065 bb0070 bb0075" id="cf0095">[13–15]</ce:cross-refs>. Nanostructuring enhances the concentration of interfaces in the material which is expected to increase the phonon scattering rate and thus to lead to reduced lattice thermal conductivities <ce:cross-ref refid="bb0075" id="cf0100">[15]</ce:cross-ref>. These interfaces also scatter charge carriers thus leading to the increase of the electrical resistivity, which in some cases overcompensates the reduction of the thermal conductivity <ce:cross-ref refid="bb0080" id="cf0105">[16]</ce:cross-ref>. As the intrinsic lattice thermal conductivity of Si-based type-I clathrates is larger than that of Ge-based clathrates, nanostructuring is expected to have a larger impact here.</ce:para>
+                  <ce:para id="p0045" view="all">Among different methods to prepare nanostructured materials (for more details on bottom-up approaches for nanostructuring refer to <ce:cross-ref refid="bb0080" id="cf0110">[16]</ce:cross-ref>), ball milling is a simple, low-cost and effective top-down approach for large-scale powder production at room temperature. It has recently been much employed to refine the grain size of TE materials to nanocrystalline dimensions <ce:cross-refs refid="bb0085 bb0090 bb0095 bb0100 bb0105" id="cf0115">[17–21]</ce:cross-refs>. However, impacts from ball collisions not only lead to repeated severe plastic deformation and fracture, but also to cold welding of the powders. Cold welding results in sticking of the powders to the milling media and thus reduces the recovery fraction of materials. A lubricant or surfactant is required in order to enhance the milling efficiency by balancing the fracture and welding processes <ce:cross-ref refid="bb0085" id="cf0120">[17]</ce:cross-ref>.</ce:para>
+                  <ce:para id="p0050" view="all">Nanopowders from ball milling are consolidated to bulk sample via different methods such as spark plasma sintering, cold pressing, sintering and extrusion methods. Hot pressing of ball milled powder is an attractive fabrication route from the commercial point of view due to its ability for mass scale production. However, grain growth is a major problem during hot pressing <ce:cross-ref refid="bb0065" id="cf0125">[13]</ce:cross-ref>.</ce:para>
+                  <ce:para id="p0055" view="all">Zhang et al. <ce:cross-ref refid="bb0110" id="cf0130">[22]</ce:cross-ref> used Oleic Acid (OA) as a surfactant additive to prevent grain agglomeration during ball milling and grain growth during hot pressing of bismuth antimony telluride. Their results showed that the growth of the grains during hot pressing was suppressed, which led to increased phonon scattering and thus to a decreased lattice thermal conductivity.</ce:para>
+                  <ce:para id="p0060" view="all">Here we used Stearic Acid (SA) as a process control agent (PCA) to prepare nanopowders of clathrates in the Ba–Cu–Si system by ball milling. We present a systematic investigation of the effects of different amounts of the PCA on the phase formation and microstructure of the clathrate using X-ray diffraction, scanning electron microscopy (SEM), and transmission electron microscopy (TEM). We have also studied the effect of the PCA on the hardness and TE properties of hot-pressed samples.</ce:para>
+               </ce:section>
+               <ce:section id="s0010" view="all">
+                  <ce:label>2</ce:label>
+                  <ce:section-title id="st0030">Experimental</ce:section-title>
+                  <ce:section id="s0015" view="all">
+                     <ce:label>2.1</ce:label>
+                     <ce:section-title id="st0035">Sample preparation</ce:section-title>
+                     <ce:para id="p0065" view="all">Samples of the nominal composition Ba<ce:inf loc="post">8</ce:inf>Cu<ce:inf loc="post">4.8</ce:inf>Si<ce:inf loc="post">41.2</ce:inf> were prepared by melting high-purity elements in a high-frequency induction furnace. 0.5 mass% excess Ba was added in each sample to compensate for losses during melting. To reach composition homogeneity, the ingots were molten four times and then the as-cast alloys were vacuum sealed in quartz tubes and annealed at 800<ce:hsp sp="0.25"/>°C for 10<ce:hsp sp="0.25"/>days prior to quenching them in cold water. The annealed samples were then crushed, sieved, and loaded in tungsten carbide vessels in an argon filled glove box for ball milling. Different amounts (0, 1, 2 and 3 mass%) of SA (Stearic Acid, CH<ce:inf loc="post">3</ce:inf>(CH2)<ce:inf loc="post">16</ce:inf>CO<ce:inf loc="post">2</ce:inf>H) were added as a PCA. Ball milling was performed in a Fritsch planetary mill (Pulverisette 4) with duration of 5<ce:hsp sp="0.25"/>h and a main speed of 120<ce:hsp sp="0.25"/>rpm. Small amounts of the powder were used for analytical and structural investigations. The rest of the powder was loaded into a graphite die and hot pressed in an FCT hot-press. A pressure of 56<ce:hsp sp="0.25"/>MPa was applied during the heating process for 2<ce:hsp sp="0.25"/>h at <ce:italic>T</ce:italic>
+                        <ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>800<ce:hsp sp="0.25"/>°C.</ce:para>
+                  </ce:section>
+                  <ce:section id="s0020" view="all">
+                     <ce:label>2.2</ce:label>
+                     <ce:section-title id="st0040">Characterization and structural analysis</ce:section-title>
+                     <ce:para id="p0070" view="all">The powder yield, which is the weight ratio of collected powders after ball milling to initial loaded ingots, was used to assess the loss of powders due to the sticking on the media materials.</ce:para>
+                     <ce:para id="p0075" view="all">The phase constitutions of powders and hot-pressed samples were studied by means of X-ray diffraction (XRD) using a HUBER-Guinier image plate system (Cu Kα<ce:inf loc="post">1</ce:inf>, 8°<ce:hsp sp="0.25"/>≤<ce:hsp sp="0.25"/>2<ce:italic>θ</ce:italic>
+                        <ce:hsp sp="0.25"/>≤<ce:hsp sp="0.25"/>100°). The crystallite sizes were evaluated from the XPD patterns using the MDI jade 6.0 software. Annealed (300<ce:hsp sp="0.25"/>°C, 1<ce:hsp sp="0.25"/>day) pure Si powder was used for the evaluation of the peak broadening due to the X-ray instrument.</ce:para>
+                     <ce:para id="p0080" view="all">The size and morphology of the milled powders were analyzed using SEM (Zeiss Supra 55VP) and TEM (Zeiss EM10C). The composition of phases in the samples was determined by energy dispersive X-ray spectroscopy (EDX) operated at 20<ce:hsp sp="0.25"/>kV. The compositions were normalized to 8 Ba atoms per unit cell with an assumption of no vacancy in the framework (the uncertainty for the normalized composition is 0.5<ce:hsp sp="0.25"/>at./u.c.).</ce:para>
+                  </ce:section>
+                  <ce:section id="s0025" view="all">
+                     <ce:label>2.3</ce:label>
+                     <ce:section-title id="st0045">Hardness and density</ce:section-title>
+                     <ce:para id="p0085" view="all">The Vickers microhardness measurements were carried out on the as-polished samples of as-cast and homogenized ingots using a Buehler Micromet II microhardness tester. Vickers indenter under a test load of 200 gf and a dwell time of 10<ce:hsp sp="0.25"/>s was used to perform the microhardness tests in accordance with the ASTM standard E3 8499. Since indentation results are often influenced by unavoidable variations, each individual measurement in this study is an average of five different measurements. The bulk density (<ce:italic>D</ce:italic>) of the hot pressed samples was measured three times by the Archimedes method with a precision electronic balance with 1<ce:hsp sp="0.25"/>×<ce:hsp sp="0.25"/>10<ce:sup loc="post">−<ce:hsp sp="0.10"/>4</ce:sup>
+                        <ce:hsp sp="0.25"/>g accuracy.</ce:para>
+                  </ce:section>
+                  <ce:section id="s0030" view="all">
+                     <ce:label>2.4</ce:label>
+                     <ce:section-title id="st0050">Physical property measurements</ce:section-title>
+                     <ce:para id="p0090" view="all">To the TE property measurements, the specimens were cut into 1.5<ce:hsp sp="0.25"/>mm<ce:hsp sp="0.25"/>×<ce:hsp sp="0.25"/>1.5<ce:hsp sp="0.25"/>mm<ce:hsp sp="0.25"/>×<ce:hsp sp="0.25"/>8<ce:hsp sp="0.25"/>mm bars and into 6<ce:hsp sp="0.25"/>mm diameter discs with 1<ce:hsp sp="0.25"/>mm thickness with an uncertainty about ±<ce:hsp sp="0.10"/>5%. The bar-shaped samples were used to measure the electrical resistivity and Seebeck coefficient and the disk-shaped samples were used for the thermal conductivity measurements. The electrical resistivity and the Seebeck coefficient were simultaneously measured at temperatures between room temperature and 550<ce:hsp sp="0.25"/>°C on a computer-aided ZEM-3 (ULVAC-Riko, Japan) apparatus in argon atmosphere using a DC four probe method and differential voltage/temperature measurement technique, respectively. The thermal conductivity was calculated using the relation <ce:italic>κ</ce:italic>
+                        <ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>
+                        <ce:italic>D<ce:inf loc="post">t</ce:inf>
+                        </ce:italic>
+                        <ce:hsp sp="0.25"/>×<ce:hsp sp="0.25"/>
+                        <ce:italic>D</ce:italic>
+                        <ce:hsp sp="0.25"/>×<ce:hsp sp="0.25"/>
+                        <ce:italic>Cp</ce:italic>, where <ce:italic>D<ce:inf loc="post">t</ce:inf>
+                        </ce:italic> is the diffusivity measured by a laser flash method with a Flashline-3000 (ANTER, USA), <ce:italic>C<ce:inf loc="post">p</ce:inf>
+                        </ce:italic> is the specific heat determined via the Dulong–Petit approximation and <ce:italic>D</ce:italic> is the mass density of the samples. The uncertainty for electrical resistivity is about ±<ce:hsp sp="0.10"/>2%, for Seebeck coefficient ±<ce:hsp sp="0.10"/>2% and for thermal conductivity ±<ce:hsp sp="0.10"/>5%.</ce:para>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="s0035" view="all">
+                  <ce:label>3</ce:label>
+                  <ce:section-title id="st0055">Results and discussion</ce:section-title>
+                  <ce:section id="s0040" view="all">
+                     <ce:label>3.1</ce:label>
+                     <ce:section-title id="st0060">Powder yield</ce:section-title>
+                     <ce:para id="p0095" view="all">
+                        <ce:cross-ref refid="f0010" id="cf0135">Fig. 1</ce:cross-ref>
+                        <ce:float-anchor refid="f0010"/> shows the powder yield as a function of the SA content. The powder yield increases from 46% for the container without SA to 98% for 3 mass% of SA. Without SA, most of the powder sticks to the milling media (upper inset image), whereas with even only 1 mass% of SA, the containers and balls remain clean and shiny (Lower inset for 3 mass% of SA) and the powders can be removed easily and quickly. Using PCAs to increase the powder yield also was reported in the literature for other materials <ce:cross-refs refid="bb0115 bb0120" id="cf0140">[23,24]</ce:cross-refs>.</ce:para>
+                  </ce:section>
+                  <ce:section id="s0045" view="all">
+                     <ce:label>3.2</ce:label>
+                     <ce:section-title id="st0065">Phase and structure characterization</ce:section-title>
+                     <ce:para id="p0100" view="all">The XRD patterns of as-milled powders and hot-pressed samples with different amounts of SA are presented in <ce:cross-ref refid="f0015" id="cf0145">Fig. 2</ce:cross-ref>a and b<ce:float-anchor refid="f0015"/>, respectively. The phase constitutions of the as-milled powders are nearly the same as those of the hot-pressed samples. The main phase in all patterns can be indexed with the type-I clathrate phase. A trace of pure Si can be observed in all samples, consistent with our previous observations <ce:cross-refs refid="bb0030 bb0060" id="cf0150">[6,12]</ce:cross-refs>. No additional peaks can be detected.</ce:para>
+                     <ce:para id="p0105" view="all">The peak width of the powders milled with SA is broader than that of the sample milled without SA (<ce:cross-ref refid="f0015" id="cf0155">Fig. 2</ce:cross-ref>a), indicating that the crystallite size is smaller in the former. This is attributed to the SA minimizing the cold welding process and thus increasing the fracture process. However, the peaks of the hot-pressed samples are narrower (<ce:cross-ref refid="f0015" id="cf0160">Fig. 2</ce:cross-ref>b) than those of the as-milled powders, which is due to strain relaxation and grain growth during hot pressing. The Si impurity is still visible in the hot-pressed samples although with reduced intensity.</ce:para>
+                     <ce:para id="p0110" view="all">
+                        <ce:cross-ref refid="f0020" id="cf0165">Fig. 3</ce:cross-ref>
+                        <ce:float-anchor refid="f0020"/> shows the variation of the mean crystallite size on the SA content for the as-milled powders and the hot-pressed samples. The crystallite size of the powders milled without SA is about 70<ce:hsp sp="0.25"/>nm. For all SA contents (1 to 3 mass%), the crystallite size of the powders is about 50<ce:hsp sp="0.25"/>nm, i.e. by about 30% reduced with respect to the SA-free milling. For the hot-pressed samples, this effect is even much more pronounced. The crystallite size of the SA containing hot-pressed samples is about 115<ce:hsp sp="0.25"/>nm as opposed to 240<ce:hsp sp="0.25"/>nm in the SA-free samples, i.e. by 50% smaller. This clearly shows that the SA acts as a barrier for grain growths during the hot-pressing.</ce:para>
+                     <ce:para id="p0115" view="all">Similar observations were also made in Bi–Sb–Te nanocrystals milled with fullerene molecules <ce:cross-ref refid="bb0125" id="cf0170">[25]</ce:cross-ref>. Here, the fullerene molecules in the samples prevent Bi–Sb–Te nanocrystals from recrystallizing during sintering and subsequent annealing. In the fullerene-free sample the crystalline size increases during processing by a factor of 3 up to sub-micrometer scale.</ce:para>
+                  </ce:section>
+                  <ce:section id="s0050" view="all">
+                     <ce:label>3.3</ce:label>
+                     <ce:section-title id="st0070">Microstructure characterization</ce:section-title>
+                     <ce:section id="s0055" view="all">
+                        <ce:label>3.3.1</ce:label>
+                        <ce:section-title id="st0075">Microstructure of milled powders</ce:section-title>
+                        <ce:para id="p0120" view="all">
+                           <ce:cross-ref refid="f0025" id="cf0175">Fig. 4</ce:cross-ref>
+                           <ce:float-anchor refid="f0025"/> shows SEM images of powders milled with different amounts of SA. Since the clathrate phase in this system is very brittle, we believe that fracture is the dominant process during ball milling. It leads to a rapid size refinement during the first few hours of the milling process. After 5<ce:hsp sp="0.25"/>h, the particles have an irregularly shaped morphology. In all samples a certain degree of agglomeration of particles is evident due to the high specific surface of the nanopowders. It can be seen that the particle size decreases by increasing the SA content. On the other hand, the tendency for agglomeration increases for particles with lower sizes.</ce:para>
+                        <ce:para id="p0125" view="all">The TEM images (<ce:cross-ref refid="f0030" id="cf0180">Fig. 5</ce:cross-ref>
+                           <ce:float-anchor refid="f0030"/>) show that the nanopowders without SA are severely agglomerated (<ce:cross-ref refid="f0030" id="cf0185">Fig. 5</ce:cross-ref>a), while those with SA seem more isolated (<ce:cross-ref refid="f0030" id="cf0190">Fig. 5</ce:cross-ref>b). In addition, the particle size in the samples with SA is much smaller than that in the sample without. We attribute these to the surface energy reduction by the SA. As illustrated in <ce:cross-ref refid="f0030" id="cf0195">Fig. 5</ce:cross-ref>c and d, thin SA layers with a thickness of 4.4–6.5<ce:hsp sp="0.25"/>nm around nanoparticles are formed during ball milling. These layers might reduce the surface tensions, minimize the cold welding between particles and inhibit the agglomeration <ce:cross-ref refid="bb0110" id="cf0200">[22]</ce:cross-ref>. Consequently, small grain sizes are obtained in the samples milled with SA.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0060" view="all">
+                        <ce:label>3.3.2</ce:label>
+                        <ce:section-title id="st0080">Microstructure of bulk samples</ce:section-title>
+                        <ce:para id="p0130" view="all">Both fractured and polished surfaces of the hot-pressed samples were examined using SEM measurements to evaluate the microstructure variation with the SA content. As shown in <ce:cross-ref refid="f0035" id="cf0205">Fig. 6</ce:cross-ref>
+                           <ce:float-anchor refid="f0035"/>, large domains with flaky fractured surfaces (shown by arrows in the figure) and small domains can be observed in each image. The large domains arise from agglomerated particles as observed in the microstructure of the as-milled powders (<ce:cross-ref refid="f0030" id="cf0210">Fig. 5</ce:cross-ref>a). With increasing the SA content, the size of the large domains becomes smaller and finally the microstructure looks more uniform. This further proves that SA indeed can act as inhibitor for nanopowders agglomeration.</ce:para>
+                        <ce:para id="p0135" view="all">To see the behavior of SA in powders during hot pressing, we did EDX measurements for the hot-pressed sample with 3 mass% of SA. The SEM image (<ce:cross-ref refid="f0040" id="cf0215">Fig. 7</ce:cross-ref>
+                           <ce:float-anchor refid="f0040"/>) shows two regions of different colors, labeled A and B. The light color of region A indicates high density. Thus in this region good particle bonding is reached. The gray color of region B indicates lower density which could arise from impurity phases (e.g., Si or minor unknown phases) and/or holes, which might be produced by partial SA evaporation during the hot pressing. The EDX measurements for both regions reveal that the carbon content is higher in region B than in region A. Thus, a small amount of a carbon-containing phase exists in the hot-pressed samples although it is invisible in the XRD patterns (<ce:cross-ref refid="f0010" id="cf0220">Fig. 2</ce:cross-ref>). The carbon-containing phase is unlikely intact SA, as it starts to decompose at a relatively low temperature (around 160<ce:hsp sp="0.25"/>°C) and is thus expected to evaporate completely at about 400<ce:hsp sp="0.25"/>°C <ce:cross-ref refid="bb0130" id="cf0225">[26]</ce:cross-ref>. The carbon-containing phase could be pure carbon or phases produced from carbon reacting with the milled material. Break down of the long-chain SA during milling and hot-pressing results in the formation of short-chain molecules, or radicals. Therefore, some carbon black is also likely to be generated and to cause contamination of the powder with carbon and/or to react with milling powder. Similarly, reaction of 5 mass% of the SA with aluminum during milling and formation of Al<ce:inf loc="post">4</ce:inf>C<ce:inf loc="post">3</ce:inf> has been reported <ce:cross-ref refid="bb0135" id="cf0230">[27]</ce:cross-ref>. The contamination degree of the powder is obviously more severe for a higher SA content.</ce:para>
+                     </ce:section>
+                  </ce:section>
+                  <ce:section id="s0065" view="all">
+                     <ce:label>3.4</ce:label>
+                     <ce:section-title id="st0085">Hardness and density</ce:section-title>
+                     <ce:para id="p0140" view="all">In order to investigate the physical and mechanical properties of hot-pressed bulk specimens, the relative density and hardness were measured.</ce:para>
+                     <ce:para id="p0145" view="all">The relative bulk density decreases with increasing SA content (<ce:cross-ref refid="f0045" id="cf0235">Fig. 8</ce:cross-ref>a<ce:float-anchor refid="f0045"/>), consistent with the explanation discussed above that the evaporation of SA during hot pressing leaves holes behind and the amount of porosities are in good agreement with the SA content. Another reason could be that smaller grains decrease the compressibility of nanopowders. Zhang et al. <ce:cross-ref refid="bb0110" id="cf0240">[22]</ce:cross-ref> reported reduced relative densities due to the formation of nanopores inside the samples after evaporation of an OA additive when the temperature is higher than the boiling point of the OA (360<ce:hsp sp="0.25"/>°C) during hot pressing.</ce:para>
+                     <ce:para id="p0150" view="all">
+                        <ce:cross-ref refid="f0045" id="cf0245">Fig. 8</ce:cross-ref>b shows the results of microhardness measurements of samples with different amounts of SA. The hardness of the sample with 1 mass% of SA is higher than that of the sample without SA (<ce:cross-ref refid="f0045" id="cf0250">Fig. 8</ce:cross-ref>b), which is in accordance with the Hall–Petch law <ce:cross-ref refid="bb0140" id="cf0255">[28]</ce:cross-ref> which describes that samples with finer grains have higher hardness. However, with further increasing the SA content, the hardness decreases, indicating that the porosity which lowers the hardness plays the dominant role.</ce:para>
+                  </ce:section>
+                  <ce:section id="s0070" view="all">
+                     <ce:label>3.5</ce:label>
+                     <ce:section-title id="st0090">TE properties</ce:section-title>
+                     <ce:section id="s0075" view="all">
+                        <ce:label>3.5.1</ce:label>
+                        <ce:section-title id="st0095">Electrical properties</ce:section-title>
+                        <ce:para id="p0155" view="all">In <ce:cross-ref refid="f0050" id="cf0260">Fig. 9</ce:cross-ref>
+                           <ce:float-anchor refid="f0050"/> the results of the TE characterization of the samples milled with different contents of SA are presented. <ce:cross-ref refid="f0050" id="cf0265">Fig. 9</ce:cross-ref>a shows the temperature dependence of the electrical resistivity <ce:italic>ρ</ce:italic>(<ce:italic>T</ce:italic>) for all hot-pressed samples. All samples have metal-like behavior. With increasing SA content, the electrical resistivity increases. The sample with 2 and 3 mass% of SA have comparable <ce:italic>ρ</ce:italic>(<ce:italic>T</ce:italic>) behavior. The increase from 0 to 2 mass% SA could arise from scattering of the charge carriers by grain boundaries and interface phases (carbon-containing phase and Si) between them <ce:cross-refs refid="bb0125 bb0145" id="cf0270">[25,29]</ce:cross-refs> and/or from electron (<ce:italic>n</ce:italic>) trapping in grain boundaries, which is evidenced by the higher absolute Seebeck coefficient values (<ce:cross-ref refid="f0050" id="cf0275">Fig. 9</ce:cross-ref>b) in the samples with SA (<ce:italic>S</ce:italic> is proportional to <ce:italic>n</ce:italic>
+                           <ce:sup loc="post">−2/3</ce:sup> in a simple one-band picture). A similar resistivity increase was observed in the Bi<ce:inf loc="post">0.4</ce:inf>Sb<ce:inf loc="post">1.6</ce:inf>Te<ce:inf loc="post">3</ce:inf> and attributed a small amount of organic agent left between grains as well as nanopores created during additive evaporation <ce:cross-ref refid="bb0110" id="cf0280">[22]</ce:cross-ref>.</ce:para>
+                        <ce:para id="p0160" view="all">The negative Seebeck coefficient in all samples indicates that electrons are the dominant charge carriers. All samples with SA have a similar Seebeck coefficient which is larger by about 10% than that of the SA-free sample. However, the high electrical resistivity of the samples with SA results in lower power factors for the SA-containing samples (<ce:cross-ref refid="f0050" id="cf0285">Fig. 9</ce:cross-ref>c).</ce:para>
+                     </ce:section>
+                     <ce:section id="s0080" view="all">
+                        <ce:label>3.5.2</ce:label>
+                        <ce:section-title id="st0100">Thermal conductivity</ce:section-title>
+                        <ce:para id="p0165" view="all">In <ce:cross-ref refid="f0055" id="cf0290">Fig. 10</ce:cross-ref>
+                           <ce:float-anchor refid="f0055"/>, we show the thermal conductivity versus temperature <ce:italic>κ</ce:italic>(<ce:italic>T</ce:italic>) for all hot-pressed samples. The total thermal conductivity of all samples is almost independent of temperature. <ce:italic>κ</ce:italic>(<ce:italic>T</ce:italic>) is about 30% larger for the sample without SA than for the samples with SA. By subtracting the electronic contribution <ce:italic>κ</ce:italic>
+                           <ce:inf loc="post">e</ce:inf>, estimated using the Wiedemanne–Franz law <ce:italic>κ</ce:italic>
+                           <ce:inf loc="post">e</ce:inf>
+                           <ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>
+                           <ce:italic>L</ce:italic>
+                           <ce:inf loc="post">0</ce:inf>
+                           <ce:italic>T</ce:italic>/<ce:italic>σ</ce:italic> with <ce:italic>L</ce:italic>
+                           <ce:inf loc="post">0</ce:inf>
+                           <ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>2.44<ce:hsp sp="0.25"/>×<ce:hsp sp="0.25"/>10<ce:sup loc="post">−<ce:hsp sp="0.10"/>8</ce:sup>
+                           <ce:hsp sp="0.25"/>WΩK<ce:sup loc="post">−<ce:hsp sp="0.10"/>2</ce:sup>, the lattice contribution <ce:italic>κ</ce:italic>
+                           <ce:inf loc="post">L</ce:inf> was derived. <ce:italic>κ</ce:italic>
+                           <ce:inf loc="post">L</ce:inf>(<ce:italic>T</ce:italic>) is again about 30% lower for the SA-containing samples. This could be due to the smaller grain sizes and/or the carbon-containing interface in the SA-containing samples. Surprisingly, <ce:italic>κ</ce:italic>
+                           <ce:inf loc="post">L</ce:inf>(<ce:italic>T</ce:italic>) of the sample with 3 mass% of SA is slightly larger than that of the sample with 2 mass% of SA. Thus 2 mass% of SA appears as optimal content for lowering the lattice thermal conductivity.</ce:para>
+                        <ce:para id="p0170" view="all">Previously, the reduction of the lattice thermal conductivity of thermoelectric materials has been attributed to phonon scattering by both grain boundaries <ce:cross-refs refid="bb0065 bb0070 bb0075" id="cf0295">[13–15]</ce:cross-refs> and interfaces covered by carbon containing molecules. It is consistent with the previous reports that a fullerene layer on a nanocrystal causes phonon blocking and reduces the heat conductivity <ce:cross-refs refid="bb0125 bb0145" id="cf0300">[25,29]</ce:cross-refs>.</ce:para>
+                     </ce:section>
+                     <ce:section id="s0085" view="all">
+                        <ce:label>3.5.3</ce:label>
+                        <ce:section-title id="st0105">Figure of merit (<ce:italic>ZT</ce:italic>)</ce:section-title>
+                        <ce:para id="p0175" view="all">The dimensionless thermoelectric figure of merit <ce:italic>ZT</ce:italic> (Eq. <ce:cross-ref refid="fo0005" id="cf0305">(1)</ce:cross-ref>) is shown in <ce:cross-ref refid="f0060" id="cf0310">Fig. 11</ce:cross-ref>
+                           <ce:float-anchor refid="f0060"/>. <ce:italic>ZT</ce:italic> is enhanced by about 15% by adding the SA. The enhancement is almost independent of the amount of SA. The highest <ce:italic>ZT</ce:italic> is 0.19 at 450<ce:hsp sp="0.25"/>°C for the samples with 1 and 2 mass% of SA. In comparison with other Si-based clathrates, this value is higher than the reported values of <ce:italic>ZT</ce:italic>
+                           <ce:hsp sp="0.25"/>≈<ce:hsp sp="0.25"/>0.1 in the Ba<ce:inf loc="post">8</ce:inf>Al<ce:inf loc="post">14</ce:inf>Si<ce:inf loc="post">31</ce:inf> 
+                           <ce:cross-ref refid="bb0150" id="cf0315">[30]</ce:cross-ref>, <ce:italic>ZT</ce:italic>
+                           <ce:hsp sp="0.25"/>≈<ce:hsp sp="0.25"/>0.08 in the Boron-Doped Ba<ce:inf loc="post">8</ce:inf>Al<ce:inf loc="post">14</ce:inf>Si<ce:inf loc="post">31</ce:inf> 
+                           <ce:cross-ref refid="bb0155" id="cf0320">[31]</ce:cross-ref>, <ce:italic>ZT</ce:italic>
+                           <ce:hsp sp="0.25"/>≈<ce:hsp sp="0.25"/>0.09 in the Ba<ce:inf loc="post">8</ce:inf>Al<ce:inf loc="post">15</ce:inf>Si<ce:inf loc="post">31</ce:inf> 
+                           <ce:cross-ref refid="bb0040" id="cf0325">[8]</ce:cross-ref>, and <ce:italic>ZT</ce:italic>
+                           <ce:hsp sp="0.25"/>≈<ce:hsp sp="0.25"/>0.1 in the Ba<ce:inf loc="post">7</ce:inf>Sr<ce:inf loc="post">1</ce:inf>Al<ce:inf loc="post">14</ce:inf>Si<ce:inf loc="post">32</ce:inf> 
+                           <ce:cross-ref refid="bb0035" id="cf0330">[7]</ce:cross-ref> systems at the same temperature of 450<ce:hsp sp="0.25"/>°C.</ce:para>
+                        <ce:para id="p0180" view="all">The grain boundaries and interface phases affect both electrons and phonons; the enhancement of <ce:italic>ZT</ce:italic> indicates that the enhanced scattering of phonons dominates.</ce:para>
+                     </ce:section>
+                  </ce:section>
+               </ce:section>
+               <ce:section id="s0090" view="all">
+                  <ce:label>4</ce:label>
+                  <ce:section-title id="st0110">Conclusions</ce:section-title>
+                  <ce:para id="p0185" view="all">We fabricated nanostructured type-I clathrates in the Ba–Cu–Si system by ball milling and hot pressing, using Stearic acid (SA) as process control agent (PCA) for ball milling. Its effect on the nano- and microstructure, density, hardness and thermoelectric properties of the hot-pressed samples was analyzed in detail and the following conclusion can be drawn. The SA increased the powder yield from 46% to 98%. It also suppressed the grain growth during hot pressing due to the formation of thin SA nano-layers surrounding the clathrate nanoparticles during ball milling. As a consequence of the smaller grain sizes and the existence of a carbon-containing phase at the grain interfaces, the hot-pressed samples with the SA have higher hardness and lower thermal conductivities. As undesired side effect, the SA reduced the relative density of the hot-pressed samples, resulting from its evaporation during hot pressing. However, since its positive effect on the thermal transport dominates the negative effect on the electrical transport, the SA enhanced the dimensionless figure of merit (<ce:italic>ZT</ce:italic>) by about 15%. Other milling parameters, e.g., the main disk speed and the milling time, have not yet been fully explored. It may well be that their systematic optimization will lead to a further enhancement of <ce:italic>ZT</ce:italic>.</ce:para>
+               </ce:section>
+            </ce:sections>
+            <ce:acknowledgment id="ac0005" view="all">
+               <ce:section-title id="st0115">Acknowledgments</ce:section-title>
+               <ce:para id="p0190" view="all">The authors would like to thank M. Waas for the SEM/EDX investigation. This work was supported by the <ce:grant-sponsor id="gts0005" sponsor-id="http://dx.doi.org/10.13039/501100002428" xlink:type="simple" xlink:role="http://www.elsevier.com/xml/linking-roles/grant-sponsor">Austrian Science Fund</ce:grant-sponsor> (FWF project <ce:grant-number id="gtn0005" refid="gts0005">TRP 176-N22</ce:grant-number>) and the <ce:grant-sponsor id="gts0010" sponsor-id="http://dx.doi.org/10.13039/501100001659" xlink:type="simple" xlink:role="http://www.elsevier.com/xml/linking-roles/grant-sponsor">Deutsche Forschungsgemeinschaft</ce:grant-sponsor> (DFG project <ce:grant-number id="gtn0010" refid="gts0010">SPP 1386</ce:grant-number>, nanOcla).</ce:para>
+            </ce:acknowledgment>
+         </body>
+         <tail view="all">
+            <ce:bibliography id="bi0005" view="all">
+               <ce:section-title id="st0120">References</ce:section-title>
+               <ce:bibliography-sec id="bs0005" view="all">
+                  <ce:bib-reference id="bb0005">
+                     <ce:label>[1]</ce:label>
+                     <sb:reference id="rf0005">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Urban</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Feuerbacher</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Structurally complex alloy phases</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Non-Cryst. Solids</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>334–335</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2004</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>143</sb:first-page>
+                              <sb:last-page>150</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0010">
+                     <ce:label>[2]</ce:label>
+                     <sb:reference id="rf0010">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>Belin-Ferre</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Basics of Thermodynamics and Phase Transitions in Complex Intermetallics</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:book>
+                              <sb:date>2008</sb:date>
+                              <sb:publisher>
+                                 <sb:name>World Scientific</sb:name>
+                              </sb:publisher>
+                           </sb:book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0015">
+                     <ce:label>[3]</ce:label>
+                     <sb:reference id="rf0155">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Paschen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Godart</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Y.</ce:given-name>
+                                 <ce:surname>Grin</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Recent progress in the development of thermoelectric materials with complex crystal structures</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>J.M.</ce:given-name>
+                                    <ce:surname>Dubois</ce:surname>
+                                 </sb:editor>
+                                 <sb:editor>
+                                    <ce:given-name>E.</ce:given-name>
+                                    <ce:surname>Belin-Ferre</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Complex Metallic Alloys: Fundamental and Applications</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2011</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Wiley-VCH</sb:name>
+                              </sb:publisher>
+                           </sb:edited-book>
+                           <sb:pages>
+                              <sb:first-page>365</sb:first-page>
+                              <sb:last-page>384</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0020">
+                     <ce:label>[4]</ce:label>
+                     <sb:reference id="rf0160">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Paschen</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Thermoelectric materials</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>E.</ce:given-name>
+                                    <ce:surname>Belin-Ferre</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>Mechanical Properties of Complex Intermetallics</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2011</sb:date>
+                              <sb:publisher>
+                                 <sb:name>World Scientific</sb:name>
+                              </sb:publisher>
+                           </sb:edited-book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0025">
+                     <ce:label>[5]</ce:label>
+                     <sb:reference id="rf0165">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>G.S.</ce:given-name>
+                                 <ce:surname>Nolas</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The physics and chemistry of inorganic clathrates</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Springer Ser. Mater.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>199</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0030">
+                     <ce:label>[6]</ce:label>
+                     <sb:reference id="rf0030">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>X.</ce:given-name>
+                                 <ce:surname>Yan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.X.</ce:given-name>
+                                 <ce:surname>Chen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Laumann</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>Bauer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Rogl</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Podloucky</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Paschen</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Thermoelectric properties of Ba–Cu–Si clathrates</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Phys. Rev. B</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>85</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>165127</sb:first-page>
+                              <sb:last-page>165137</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0035">
+                     <ce:label>[7]</ce:label>
+                     <sb:reference id="rf0035">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.H.</ce:given-name>
+                                 <ce:surname>Roudebush</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>E.S.</ce:given-name>
+                                 <ce:surname>Toberer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Hope</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.J.</ce:given-name>
+                                 <ce:surname>Snyder</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.M.</ce:given-name>
+                                 <ce:surname>Kauzlarich</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Crystal structure, characterization and thermoelectric properties of the type-I clathrate Ba<ce:inf loc="post">8</ce:inf>
+                                 <ce:hsp sp="0.25"/> 
+                                 <ce:inf loc="post">−</ce:inf>
+                                 <ce:hsp sp="0.25"/> 
+                                 <ce:inf loc="post">
+                                    <ce:italic>y</ce:italic>
+                                 </ce:inf>Sr<ce:italic>
+                                    <ce:inf loc="post">y</ce:inf>
+                                 </ce:italic>Al<ce:inf loc="post">14</ce:inf>Si<ce:inf loc="post">32</ce:inf> (0.6<ce:hsp sp="0.25"/>≤<ce:hsp sp="0.25"/>
+                                 <ce:italic>y</ce:italic>
+                                 <ce:hsp sp="0.25"/>≤<ce:hsp sp="0.25"/>1.3) prepared by aluminum flux</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Solid State Chem.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>184</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2011</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1176</sb:first-page>
+                              <sb:last-page>1185</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0040">
+                     <ce:label>[8]</ce:label>
+                     <sb:reference id="rf0040">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>N.</ce:given-name>
+                                 <ce:surname>Tsujii</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.H.</ce:given-name>
+                                 <ce:surname>Roudebush</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Zevalkink</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.A.</ce:given-name>
+                                 <ce:surname>Cox-Uvarov</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.J.</ce:given-name>
+                                 <ce:surname>Snyder</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.M.</ce:given-name>
+                                 <ce:surname>Kauzlarich</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Phase stability and chemical composition dependence of the thermoelectric properties of the type-I clathrate Ba<ce:inf loc="post">8</ce:inf>Al<ce:italic>
+                                    <ce:inf loc="post">x</ce:inf>
+                                 </ce:italic>Si<ce:inf loc="post">46</ce:inf>
+                                 <ce:hsp sp="0.25"/> 
+                                 <ce:inf loc="post">−</ce:inf>
+                                 <ce:hsp sp="0.25"/> 
+                                 <ce:inf loc="post">
+                                    <ce:italic>x</ce:italic>
+                                 </ce:inf> (8<ce:hsp sp="0.25"/>≤<ce:hsp sp="0.25"/>
+                                 <ce:italic>x</ce:italic>
+                                 <ce:hsp sp="0.25"/>≤<ce:hsp sp="0.25"/>15)</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Solid State Chem.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>184</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2011</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1293</sb:first-page>
+                              <sb:last-page>1303</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0045">
+                     <ce:label>[9]</ce:label>
+                     <sb:reference id="rf0045">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.H.</ce:given-name>
+                                 <ce:surname>Roudebush</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Orellana</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Bux</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Yi</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.M.</ce:given-name>
+                                 <ce:surname>Kauzlarich</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Crystal structure and thermoelectric properties of clathrate, Ba<ce:inf loc="post">8</ce:inf>Ni<ce:inf loc="post">3.5</ce:inf>Si<ce:inf loc="post">42.0</ce:inf>: small cage volume and large disorder of the guest atom</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Solid State Chem.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>192</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>102</sb:first-page>
+                              <sb:last-page>108</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0050">
+                     <ce:label>[10]</ce:label>
+                     <sb:reference id="rf0050">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Anno</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Yamada</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Nakabayashi</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Hokazono</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>R.</ce:given-name>
+                                 <ce:surname>Shirataki</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Gallium composition dependence of crystallographic and thermoelectric properties in polycrystalline type-I Ba<ce:inf loc="post">8</ce:inf>Ga<ce:inf loc="post">
+                                    <ce:italic>x</ce:italic>
+                                 </ce:inf>Si<ce:inf loc="post">46</ce:inf>
+                                 <ce:hsp sp="0.25"/> 
+                                 <ce:inf loc="post">−</ce:inf>
+                                 <ce:hsp sp="0.25"/> 
+                                 <ce:inf loc="post">
+                                    <ce:italic>x</ce:italic>
+                                 </ce:inf> (nominal <ce:italic>x</ce:italic>
+                                 <ce:hsp sp="0.25"/>=<ce:hsp sp="0.25"/>14–18) clathrates prepared by combining arc melting and spark plasma sintering methods</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Solid State Chem.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>193</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>94</sb:first-page>
+                              <sb:last-page>104</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0055">
+                     <ce:label>[11]</ce:label>
+                     <sb:reference id="rf0055">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Liu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Li</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Y.</ce:given-name>
+                                 <ce:surname>Wei</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>N.</ce:given-name>
+                                 <ce:surname>Chen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Bi</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Qiu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.</ce:given-name>
+                                 <ce:surname>Cao</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Y.</ce:given-name>
+                                 <ce:surname>Li</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Synthesis and thermoelectric properties of rare earth Yb-doped Ba<ce:inf loc="post">8</ce:inf>
+                                 <ce:hsp sp="0.25"/> 
+                                 <ce:inf loc="post">−</ce:inf>
+                                 <ce:hsp sp="0.25"/> 
+                                 <ce:inf loc="post">
+                                    <ce:italic>x</ce:italic>
+                                 </ce:inf>Yb<ce:italic>
+                                    <ce:inf loc="post">x</ce:inf>
+                                 </ce:italic>Si<ce:inf loc="post">30</ce:inf>Ga<ce:inf loc="post">16</ce:inf> clathrates</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Alloys Compd.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>588</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>271</sb:first-page>
+                              <sb:last-page>276</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0060">
+                     <ce:label>[12]</ce:label>
+                     <sb:reference id="rf0060">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>X.</ce:given-name>
+                                 <ce:surname>Yan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.</ce:given-name>
+                                 <ce:surname>Giester</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>Bauer</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Rogl</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Paschen</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Ba–Cu–Si clathrates: phase equilibria and crystal chemistry</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Electron. Mater.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>39</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1634</sb:first-page>
+                              <sb:last-page>1639</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0065">
+                     <ce:label>[13]</ce:label>
+                     <sb:reference id="rf0065">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Alam</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Ramakrishna</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>A review on the enhancement of figure of merit from bulk to nano-thermoelectric materials</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Nano Energy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>2</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>190</sb:first-page>
+                              <sb:last-page>212</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0070">
+                     <ce:label>[14]</ce:label>
+                     <sb:reference id="rf0070">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>Y.</ce:given-name>
+                                 <ce:surname>Lan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.J.</ce:given-name>
+                                 <ce:surname>Minnich</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.</ce:given-name>
+                                 <ce:surname>Chen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Z.</ce:given-name>
+                                 <ce:surname>Ren</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Enhancement of thermoelectric figure-of-merit by a bulk nanostructuring approach</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Adv. Funct. Mater.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>20</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>357</sb:first-page>
+                              <sb:last-page>376</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0075">
+                     <ce:label>[15]</ce:label>
+                     <sb:reference id="rf0075">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>Z.</ce:given-name>
+                                 <ce:surname>Chen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.</ce:given-name>
+                                 <ce:surname>Han</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Yang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Cheng</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Zou</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Nanostructured thermoelectric materials: current research and future challenge</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Prog. Nat. Sci.: Mater. Int.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>22</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>535</sb:first-page>
+                              <sb:last-page>549</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0080">
+                     <ce:label>[16]</ce:label>
+                     <sb:reference id="rf0170">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Datta</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Popescu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Woods</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.S.</ce:given-name>
+                                 <ce:surname>Nolas</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The bottom-up approach to bulk thermoelectric materials with nano-scale domains, Chapter 14</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:edited-book>
+                              <sb:editors>
+                                 <sb:editor>
+                                    <ce:given-name>David Michael</ce:given-name>
+                                    <ce:surname>Rowe</ce:surname>
+                                 </sb:editor>
+                              </sb:editors>
+                              <sb:title>
+                                 <sb:maintitle>CRC Hand Book on Thermoelectrics and Its Energy Harvesting on Materials, Preparation and Characterization</sb:maintitle>
+                              </sb:title>
+                              <sb:date>2012</sb:date>
+                              <sb:publisher>
+                                 <sb:name>Taylor &amp; Francis</sb:name>
+                                 <sb:location>Berlin</sb:location>
+                              </sb:publisher>
+                           </sb:edited-book>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0085">
+                     <ce:label>[17]</ce:label>
+                     <sb:reference id="rf0085">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Suryanarayana</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Mechanical alloying and milling</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Prog. Mater. Sci.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>46</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2001</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>1</sb:first-page>
+                              <sb:last-page>184</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0090">
+                     <ce:label>[18]</ce:label>
+                     <sb:reference id="rf0090">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>J.H.</ce:given-name>
+                                 <ce:surname>Son</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.W.</ce:given-name>
+                                 <ce:surname>Oh</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.S.</ce:given-name>
+                                 <ce:surname>Kim</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.D.</ce:given-name>
+                                 <ce:surname>Park</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>B.K.</ce:given-name>
+                                 <ce:surname>Min</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.H.</ce:given-name>
+                                 <ce:surname>Kim</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.W.</ce:given-name>
+                                 <ce:surname>Lee</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Effect of ball milling time on the thermoelectric properties of p-type (Bi, Sb)<ce:inf loc="post">2</ce:inf>Te<ce:inf loc="post">3</ce:inf>
+                              </sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Alloys Compd.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>566</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>168</sb:first-page>
+                              <sb:last-page>174</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0095">
+                     <ce:label>[19]</ce:label>
+                     <sb:reference id="rf0095">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Katsuyama</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Kobayashi</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Effect of mechanical milling on thermoelectric properties of half-Heusler ZrNiSn<ce:inf loc="post">0.98</ce:inf>Sb<ce:inf loc="post">0.02</ce:inf> intermetallic compound</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mater. Sci. Eng. B</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>166</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>99</sb:first-page>
+                              <sb:last-page>103</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0100">
+                     <ce:label>[20]</ce:label>
+                     <sb:reference id="rf0100">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>N.</ce:given-name>
+                                 <ce:surname>Sato</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Y.</ce:given-name>
+                                 <ce:surname>Matsuura</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Kitahara</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Y.</ce:given-name>
+                                 <ce:surname>Takagiwa</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Kimura</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Thermoelectric figure of merit enhancement of intermetallic compound RuGa<ce:inf loc="post">2</ce:inf> by ball-milling</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Alloys Compd.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>585</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2014</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>455</sb:first-page>
+                              <sb:last-page>459</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0105">
+                     <ce:label>[21]</ce:label>
+                     <sb:reference id="rf0105">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Kuo</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Hwang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.</ce:given-name>
+                                 <ce:surname>Jeng</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>W.</ce:given-name>
+                                 <ce:surname>Su</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Y.</ce:given-name>
+                                 <ce:surname>Chou</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Ku</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Thermoelectric transport properties of bismuth telluride bulk materials fabricated by ball milling and spark plasma sintering</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Alloys Compd.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>496</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2010</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>687</sb:first-page>
+                              <sb:last-page>690</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0110">
+                     <ce:label>[22]</ce:label>
+                     <sb:reference id="rf0110">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>Q.</ce:given-name>
+                                 <ce:surname>Zhang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Q.</ce:given-name>
+                                 <ce:surname>Zhang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Chena</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>W.</ce:given-name>
+                                 <ce:surname>Liua</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Lukas</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>X.</ce:given-name>
+                                 <ce:surname>Yan</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Wang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.</ce:given-name>
+                                 <ce:surname>Wang</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Opeil</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.</ce:given-name>
+                                 <ce:surname>Chen</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Z.</ce:given-name>
+                                 <ce:surname>Ren</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Suppression of grain growth by additive in nanostructured p-type bismuth antimony tellurides</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Nano Energy</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>1</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>183</sb:first-page>
+                              <sb:last-page>189</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0115">
+                     <ce:label>[23]</ce:label>
+                     <sb:reference id="rf0115">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>L.</ce:given-name>
+                                 <ce:surname>Lu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>Y.F.</ce:given-name>
+                                 <ce:surname>Zhang</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Influence of process control agent on interdiffusion between Al and Mg during mechanical alloying</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Alloys Compd.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>290</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>1999</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>279</sb:first-page>
+                              <sb:last-page>283</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0120">
+                     <ce:label>[24]</ce:label>
+                     <sb:reference id="rf0120">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Machio</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.K.</ce:given-name>
+                                 <ce:surname>Chikwanda</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Chikosha</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Effect of process control agent (PCA) on the characteristics of mechanically alloyed Ti–Mg powders</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. S. Afr. I. Min. Metall.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>111</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2011</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>149</sb:first-page>
+                              <sb:last-page>153</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0125">
+                     <ce:label>[25]</ce:label>
+                     <sb:reference id="rf0125">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>V.A.</ce:given-name>
+                                 <ce:surname>Kulbachinskii</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>V.G.</ce:given-name>
+                                 <ce:surname>Kytin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>M.Y.</ce:given-name>
+                                 <ce:surname>Popov</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.G.</ce:given-name>
+                                 <ce:surname>Buga</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.B.</ce:given-name>
+                                 <ce:surname>Stepanov</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>V.D.</ce:given-name>
+                                 <ce:surname>Blank</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Composites of Bi<ce:inf loc="post">2<ce:hsp sp="0.10"/>−<ce:hsp sp="0.10"/>
+                                    <ce:italic>x</ce:italic>
+                                 </ce:inf>Sb<ce:inf loc="post">
+                                    <ce:italic>x</ce:italic>
+                                 </ce:inf>Te<ce:inf loc="post">3</ce:inf> nanocrystals and fullerene molecules for thermoelectricity</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Solid State Chem.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>193</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2012</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>64</sb:first-page>
+                              <sb:last-page>70</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0130">
+                     <ce:label>[26]</ce:label>
+                     <sb:reference id="rf0130">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>K.</ce:given-name>
+                                 <ce:surname>Jaw</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>C.</ce:given-name>
+                                 <ce:surname>Hsu</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>J.</ce:given-name>
+                                 <ce:surname>Lee</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>The thermal decomposition behaviors of stearic acid, parafin wax and polyvinyl butyral</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Thermochim. Acta</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>367–368</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2001</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>165</sb:first-page>
+                              <sb:last-page>168</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0135">
+                     <ce:label>[27]</ce:label>
+                     <sb:reference id="rf0135">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Kleiner</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Bertocco</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.A.</ce:given-name>
+                                 <ce:surname>Khalid</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>O.</ce:given-name>
+                                 <ce:surname>Beffort</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Decomposition of process control agent during mechanical milling and its influence on displacement reactions in the Al–TiO<ce:inf loc="post">2</ce:inf> system</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mater. Chem. Phys.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>89</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>362</sb:first-page>
+                              <sb:last-page>366</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0140">
+                     <ce:label>[28]</ce:label>
+                     <sb:reference id="rf0175">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>G.</ce:given-name>
+                                 <ce:surname>Saada</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Hall–Petch revisited</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Mater. Sci. Eng. A</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>400–401</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2005</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>146</sb:first-page>
+                              <sb:last-page>149</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0145">
+                     <ce:label>[29]</ce:label>
+                     <sb:reference id="rf0140">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>N.</ce:given-name>
+                                 <ce:surname>Nandihalli</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>A.</ce:given-name>
+                                 <ce:surname>Lahwal</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>D.</ce:given-name>
+                                 <ce:surname>Thompson</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.C.</ce:given-name>
+                                 <ce:surname>Holgate</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.M.</ce:given-name>
+                                 <ce:surname>Tritt</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>V.</ce:given-name>
+                                 <ce:surname>Dassylva-Raymond</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>L.I.</ce:given-name>
+                                 <ce:surname>Kiss</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>E.</ce:given-name>
+                                 <ce:surname>Sellier</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.</ce:given-name>
+                                 <ce:surname>Gorsse</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>H.</ce:given-name>
+                                 <ce:surname>Kleinke</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Thermoelectric properties of composites made of Ni<ce:inf loc="post">0.05</ce:inf>Mo<ce:inf loc="post">3</ce:inf>Sb<ce:inf loc="post">5.4</ce:inf>Te<ce:inf loc="post">1.6</ce:inf> and fullerene</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>J. Solid State Chem.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>203</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2013</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>25</sb:first-page>
+                              <sb:last-page>30</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0150">
+                     <ce:label>[30]</ce:label>
+                     <sb:reference id="rf0145">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.L.</ce:given-name>
+                                 <ce:surname>Condron</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.M.</ce:given-name>
+                                 <ce:surname>Kauzlarich</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Gascoin</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.J.</ce:given-name>
+                                 <ce:surname>Snyder</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Thermoelectric properties and microstructure of Ba<ce:inf loc="post">8</ce:inf>Al<ce:inf loc="post">14</ce:inf>Si<ce:inf loc="post">31</ce:inf> and EuBa<ce:inf loc="post">7</ce:inf>Al<ce:inf loc="post">13</ce:inf>Si<ce:inf loc="post">33</ce:inf>
+                              </sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Chem. Mater.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>18</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2006</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>4939</sb:first-page>
+                              <sb:last-page>4945</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+                  <ce:bib-reference id="bb0155">
+                     <ce:label>[31]</ce:label>
+                     <sb:reference id="rf0150">
+                        <sb:contribution langtype="en">
+                           <sb:authors>
+                              <sb:author>
+                                 <ce:given-name>C.L.</ce:given-name>
+                                 <ce:surname>Condron</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>S.M.</ce:given-name>
+                                 <ce:surname>Kauzlarich</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>T.</ce:given-name>
+                                 <ce:surname>Ikeda</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>G.J.</ce:given-name>
+                                 <ce:surname>Snyder</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>F.</ce:given-name>
+                                 <ce:surname>Haarmann</ce:surname>
+                              </sb:author>
+                              <sb:author>
+                                 <ce:given-name>P.</ce:given-name>
+                                 <ce:surname>Jeglic</ce:surname>
+                              </sb:author>
+                           </sb:authors>
+                           <sb:title>
+                              <sb:maintitle>Synthesis, structure, and high-temperature thermoelectric properties of boron-doped Ba<ce:inf loc="post">8</ce:inf>Al<ce:inf loc="post">14</ce:inf>Si<ce:inf loc="post">31</ce:inf> Clathrate I Phases</sb:maintitle>
+                           </sb:title>
+                        </sb:contribution>
+                        <sb:host>
+                           <sb:issue>
+                              <sb:series>
+                                 <sb:title>
+                                    <sb:maintitle>Inorg. Chem.</sb:maintitle>
+                                 </sb:title>
+                                 <sb:volume-nr>47</sb:volume-nr>
+                              </sb:series>
+                              <sb:date>2008</sb:date>
+                           </sb:issue>
+                           <sb:pages>
+                              <sb:first-page>8204</sb:first-page>
+                              <sb:last-page>8212</sb:last-page>
+                           </sb:pages>
+                        </sb:host>
+                     </sb:reference>
+                  </ce:bib-reference>
+               </ce:bibliography-sec>
+            </ce:bibliography>
+         </tail>
+      </article>
+   </xocs:serial-item></xocs:doc></originalText></full-text-retrieval-response>
